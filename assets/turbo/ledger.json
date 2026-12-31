@@ -1,0 +1,87 @@
+[
+  {
+    "id": "lottery",
+    "text": "",
+    "duration": 1.9
+  },
+  {
+    "id": "win",
+    "text": "",
+    "duration": 0.9
+  },
+  {
+    "id": "hit",
+    "text": "",
+    "duration": 0.65
+  },
+  {
+    "id": "miss",
+    "text": "",
+    "duration": 0.65
+  },
+  {
+    "id": "laugh",
+    "text": "",
+    "duration": 1.0
+  },
+  {
+    "id": "goat",
+    "text": "",
+    "duration": 0.55
+  },
+  {
+    "id": "scratch",
+    "text": "",
+    "duration": 0.55
+  },
+  {
+    "id": "parliament",
+    "text": "",
+    "duration": 1.1
+  },
+  {
+    "id": "applause",
+    "text": "",
+    "duration": 1.0
+  },
+  {
+    "id": "v1",
+    "text": "מי מתנדב לזה?",
+    "duration": 1.068
+  },
+  {
+    "id": "v2",
+    "text": "ההגרלה מכורה!",
+    "duration": 1.288
+  },
+  {
+    "id": "v3",
+    "text": "איזה אסון מפואר!",
+    "duration": 1.458
+  },
+  {
+    "id": "v4",
+    "text": "תכף חוזרים. הוא פחות.",
+    "duration": 1.578
+  },
+  {
+    "id": "v5",
+    "text": "שחררו את הגופה!",
+    "duration": 1.238
+  },
+  {
+    "id": "v6",
+    "text": "זאת הייתה שאלה רטורית!",
+    "duration": 1.518
+  },
+  {
+    "id": "v7",
+    "text": "זה עשה לי נזק מוחי.",
+    "duration": 1.468
+  },
+  {
+    "id": "v8",
+    "text": "מי הזמין אמבולנס בלי גלוטן?",
+    "duration": 2.161
+  }
+]

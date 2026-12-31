@@ -1,0 +1,492 @@
+[
+  {
+    "id": "G01",
+    "text": "ואז קניתי את הספר",
+    "credit": "ynet, מחוץ לפריים עם רן בוקר",
+    "source": "https://omny.fm/shows/ranbo/bc30e02f-755a-4aa8-9737-b10a008aff58",
+    "context": "ארז טל • ynet, מחוץ לפריים עם רן בוקר • ״לבכות זה לא לעשות את העבודה״: ארז טל על מלחמה וטלוויזיה",
+    "start": 301.08,
+    "file": "assets/cameos/G01.mp3",
+    "duration": 1.07
+  },
+  {
+    "id": "G02",
+    "text": "אל תעשה בעיות כלכליות במאפייה",
+    "credit": "mako, הקלט כסדרה",
+    "source": "https://omny.fm/shows/mako/591df1c8-aa9e-4530-9cc7-b07200c376eb",
+    "context": "אסי עזר • mako, הקלט כסדרה • אסי עזר (להיות איתה)",
+    "start": 305.19,
+    "file": "assets/cameos/G02.mp3",
+    "duration": 1.6
+  },
+  {
+    "id": "G03",
+    "text": "זה נשמע פחות סביר",
+    "credit": "ynet, מחוץ לפריים עם רן בוקר",
+    "source": "https://omny.fm/shows/ranbo/3d4ee2d9-13db-4099-b734-af8f00bfc2ae",
+    "context": "רותם סלע • ynet, מחוץ לפריים עם רן בוקר • מאחורי הקלעים עם רותם סלע: \"להיות מנחה לא הייתה שאיפת חיי\"",
+    "start": 312.91,
+    "file": "assets/cameos/G03.mp3",
+    "duration": 1.21
+  },
+  {
+    "id": "G04",
+    "text": "ויום אחד",
+    "credit": "מגזין מעריב",
+    "source": "https://omny.fm/shows/magazinemaariv/9505bc2a-c433-44c2-9602-b35100790cfb",
+    "context": "צדי צרפתי • מגזין מעריב • צדי צרפתי בריאיון חשוף מאי פעם",
+    "start": 308.72,
+    "file": "assets/cameos/G04.mp3",
+    "duration": 0.764
+  },
+  {
+    "id": "G05",
+    "text": "אני רוצה עוד",
+    "credit": "המעבדה להגשמת חלומות עם יובל אברמוביץ׳",
+    "source": "https://omny.fm/shows/audioteryabram/088",
+    "context": "מיכל ינאי • המעבדה להגשמת חלומות עם יובל אברמוביץ׳ • הרשימה של מיכל ינאי",
+    "start": 301.56,
+    "file": "assets/cameos/G05.mp3",
+    "duration": 1.26
+  },
+  {
+    "id": "G06",
+    "text": "לא היה דבר כזה מלוכלך",
+    "credit": "רדיו תל אביב 102FM, תכנית הספורט של ישראל",
+    "source": "https://www.102fm.co.il/sport/312050",
+    "context": "אופירה אסייג • רדיו תל אביב 102FM, תכנית הספורט של ישראל • לי נוף גזית, ONE עם הפרטים על המשבר בין בעלי מכבי ת''א רקאנטי ופדרמן והאם מישהו יזוז הצידה וימכור את חלקו, יום רביעי, 05 במרץ, 2025",
+    "start": 74.453,
+    "file": "assets/cameos/G06.mp3",
+    "duration": 2.11
+  },
+  {
+    "id": "G07",
+    "text": "איזה שקר?",
+    "credit": "103FM, סג״ל וברקו",
+    "source": "https://omny.fm/shows/103fmerelsegal/33dc0406-9aba-47c0-8fdd-b52e00a7836b",
+    "context": "אייל ברקוביץ׳ • 103FM, סג״ל וברקו • אוהדי הכדורגל ירדו לאיילון?",
+    "start": 120.575,
+    "file": "assets/cameos/G07.mp3",
+    "duration": 0.736
+  },
+  {
+    "id": "G08",
+    "text": "אני לא מאמינה בזה",
+    "credit": "ynet, הברזייה עם בר זגה",
+    "source": "https://omny.fm/shows/barzaga/100",
+    "context": "מעיין אדם • ynet, הברזייה עם בר זגה • מעיין אדם: מציעים 100 אלף שקל בחודש, מי לא תיקח? אני לא לוקחת",
+    "start": 306.86,
+    "file": "assets/cameos/G08.mp3",
+    "duration": 1.22
+  },
+  {
+    "id": "G09",
+    "text": "ואיך אני יודעת את זה?",
+    "credit": "ynet, הברזייה עם בר זגה",
+    "source": "https://omny.fm/shows/barzaga/2dedb828-78fe-4bd8-a1d9-b35f006e284c",
+    "context": "אביבית בר זוהר • ynet, הברזייה עם בר זגה • אביבית בר זוהר: \"לא קל להפיל שני תינוקות. ועדיין אני אומרת תודה לקדוש ברוך הוא. יודעת שמחכה לי משהו מדהים\"",
+    "start": 318.45,
+    "file": "assets/cameos/G09.mp3",
+    "duration": 1.4
+  },
+  {
+    "id": "G10",
+    "text": "אני אשאל אותך",
+    "credit": "הארץ, 25 שעות ביממה עם רותי רודנר",
+    "source": "https://omny.fm/shows/25hrs/8-mixdown-1",
+    "context": "גיא פינס • הארץ, 25 שעות ביממה עם רותי רודנר • גיא פינס בודק אם רותי רודנר באמת עומדת בזמנים | פרק 8",
+    "start": 534.925,
+    "file": "assets/cameos/G10.mp3",
+    "duration": 1.44
+  },
+  {
+    "id": "G11",
+    "text": "פעם אחת! פעם אחת!",
+    "credit": "לשבת לקחת • נדב בורנשטיין וכפיר ארביב",
+    "source": "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e30icrc",
+    "context": "ישראל אהרוני, חלק א׳ | לשבת לקחת",
+    "start": 938.656,
+    "file": "assets/cameos/G11.mp3",
+    "duration": 1.964
+  },
+  {
+    "id": "G12",
+    "text": "למשל, יש שמה צ׳ורבה.",
+    "credit": "לשבת לקחת • נדב בורנשטיין וכפיר ארביב",
+    "source": "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e3f5lkv",
+    "context": "חיים כהן (״יפו תל אביב״), חלק א׳ | לשבת לקחת",
+    "start": 880.6,
+    "file": "assets/cameos/G12.mp3",
+    "duration": 1.87
+  },
+  {
+    "id": "G13",
+    "text": "אני זכיתי!",
+    "credit": "ynet • הברזייה",
+    "source": "https://omny.fm/shows/barzaga/7b9e1b0a-07f2-4509-a346-b11500e98e8b",
+    "context": "מיכל אנסקי • הברזייה עם בר זגה",
+    "start": 182.448,
+    "file": "assets/cameos/G13.mp3",
+    "duration": 0.637
+  },
+  {
+    "id": "G14",
+    "text": "אז אתה מבין שאסור לך לשנות כלום",
+    "credit": "כאן, בין השמשות עם דב אלבוים",
+    "source": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%A8%D7%A9%D7%AA-%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A2%D7%9D-%D7%90%D7%99%D7%99%D7%9C-%D7%A9%D7%A0%D7%99/id1309121036?i=1000401760026&uo=4",
+    "context": "אייל שני • כאן, בין השמשות • פרשת תולדות | עם אייל שני",
+    "start": 301.506,
+    "file": "assets/cameos/G14.mp3",
+    "duration": 2.343
+  },
+  {
+    "id": "G15",
+    "text": "רק סרטוני אוכל.",
+    "credit": "mako • Eats",
+    "source": "https://omny.fm/shows/eatsmako/e629f8a1-59e6-47ae-8a9e-b466001586ce",
+    "context": "קרין גורן • mako Eats עם ריטה גולדשטיין",
+    "start": 199.992,
+    "file": "assets/cameos/G15.mp3",
+    "duration": 1.13
+  },
+  {
+    "id": "G16",
+    "text": "מה אתה קורא פה?",
+    "credit": "ynet • הברזייה",
+    "source": "https://omny.fm/shows/barzaga/29bar1",
+    "context": "מיקי בוגנים • הברזייה עם בר זגה",
+    "start": 1228.806,
+    "file": "assets/cameos/G16.mp3",
+    "duration": 0.936
+  },
+  {
+    "id": "G17",
+    "text": "רציתי שזה כבר יקרה.",
+    "credit": "ynet • הברזייה",
+    "source": "https://omny.fm/shows/barzaga/barzaga145",
+    "context": "פנינה רוזנבלום • הברזייה עם בר זגה",
+    "start": 190.339,
+    "file": "assets/cameos/G17.mp3",
+    "duration": 1.513
+  },
+  {
+    "id": "G18",
+    "text": "לאן אתה רוצה לחלץ אותי?",
+    "credit": "ישראל היום • סויסה + 1",
+    "source": "https://omny.fm/shows/swisaplusone/c88ac7dc-ce8b-428c-afe3-b30f0071d21a",
+    "context": "ניקול ראידמן • סויסה + 1 • ערן סויסה",
+    "start": 191.945,
+    "file": "assets/cameos/G18.mp3",
+    "duration": 1.274
+  },
+  {
+    "id": "G19",
+    "text": "What can we do to help?",
+    "credit": "National Geographic • The Making Of, episode 24",
+    "source": "https://omny.fm/shows/national-geographic-consider-this/episode-24-impact-with-gal-gadot-behind-the-scenes",
+    "context": "גל גדות • National Geographic • The Making Of, episode 24 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 242.24,
+    "file": "assets/cameos/G19.mp3",
+    "duration": 1.495
+  },
+  {
+    "id": "G20",
+    "text": "תרגיע, תרגיע, תרגיע!",
+    "credit": "הורים. ילדים. יחסים • מיכל דליות ושרון פאר",
+    "source": "https://podcasters.spotify.com/pod/show/sharon6632/episodes/32---e26k859",
+    "context": "יעל בר זוהר • הורים. ילדים. יחסים • מיכל דליות ושרון פאר • פרק 32, מספרת איך הרגיעה את בנה אחרי שחש צורך להגן על אחיו",
+    "start": 1862.95,
+    "file": "assets/cameos/G20.mp3",
+    "duration": 1.332
+  },
+  {
+    "id": "G24",
+    "text": "פסיכולוגית!",
+    "credit": "וואלה חדשות • ההקלטה משנת 2009",
+    "source": "https://www.walla.co.il/news/israel/3130767",
+    "context": "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 57.426,
+    "file": "assets/cameos/G24.mp3",
+    "duration": 1.939
+  },
+  {
+    "id": "G24b",
+    "text": "זהו!",
+    "credit": "וואלה חדשות • ההקלטה משנת 2009",
+    "source": "https://www.walla.co.il/news/israel/3130767",
+    "context": "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 61.065,
+    "file": "assets/cameos/G24b.mp3",
+    "duration": 0.638
+  },
+  {
+    "id": "G26k",
+    "text": "לא, בחיים לא.",
+    "credit": "הברזייה עם בר זגה • ynet",
+    "source": "https://omny.fm/shows/barzaga/44feaa91-2417-4a8d-ac78-b052011152f2",
+    "context": "עינב בובליל • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 1260.39,
+    "file": "assets/cameos/G26k.mp3",
+    "duration": 1.17
+  },
+  {
+    "id": "G27",
+    "text": "מאוד אמוציונלי",
+    "credit": "ynet • מחוץ לפריים עם רן בוקר",
+    "source": "https://omny.fm/shows/ranbo/31f486f8-c8cb-42ad-80bf-b07500f7af2e",
+    "context": "אילנית לוי • ynet • מחוץ לפריים עם רן בוקר • על החשיפה המשפחתית לצילומים",
+    "start": 458.498,
+    "file": "assets/cameos/G27.mp3",
+    "duration": 1.13
+  },
+  {
+    "id": "G28",
+    "text": "יש לי מטוס פרטי",
+    "credit": "מה קשור עושים פודקאסט",
+    "source": "https://podcasters.spotify.com/pod/show/-82377/episodes/--e2ek1l0",
+    "context": "נסרין קדרי • מה קשור עושים פודקאסט • סיפור על הצעת טיסה לחו״ל",
+    "start": 1627.674,
+    "file": "assets/cameos/G28.mp3",
+    "duration": 1.18
+  },
+  {
+    "id": "G29",
+    "text": "הם חייבים לדעת",
+    "credit": "סויסה + 1 • ערן סויסה",
+    "source": "https://omny.fm/shows/swisaplusone/7bf480c8-6aa1-4486-80ec-b27100dfdf79",
+    "context": "בר רפאלי • סויסה + 1 • ערן סויסה • על הורות משותפת",
+    "start": 793.688,
+    "file": "assets/cameos/G29.mp3",
+    "duration": 1.24
+  },
+  {
+    "id": "G30",
+    "text": "הוא שכנע אותי לרגע",
+    "credit": "קשת 12 • אינטימי עם רפי רשף",
+    "source": "https://omny.fm/shows/intimi/05f92b9d-3733-44a7-98a8-adf900e37dd6",
+    "context": "אילנה דיין • קשת 12 • אינטימי עם רפי רשף • תשובה על התמודדות עם ביקורת",
+    "start": 356.692,
+    "file": "assets/cameos/G30.mp3",
+    "duration": 1.256
+  },
+  {
+    "id": "G31",
+    "text": "נחשים מאיזה סוג?",
+    "credit": "אבא (כמעט) מושלם • חיים אתגר",
+    "source": "https://podcasters.spotify.com/pod/show/boxy5/episodes/-------2-e3n8vvu",
+    "context": "חיים אתגר • אבא (כמעט) מושלם • חיים אתגר • מראיין את צביקה הדר על חיות המחמד בביתו, פרק 2",
+    "start": 126.8,
+    "file": "assets/cameos/G31.mp3",
+    "duration": 1.17
+  },
+  {
+    "id": "G32",
+    "text": "תשמע, דסקסנו את זה ארוכות",
+    "credit": "103FM • אראל סג״ל",
+    "source": "https://103fm.cyberserve.co.il/programs/media.aspx?ZrqvnVq=IDDKDL&c41t4nzVQ=FJE&gntVQ=IDEG",
+    "context": "גיא לרר • 103FM • אראל סג״ל • על חלוקת התרומות שנאספו לצורך מענקים",
+    "start": 75.764,
+    "file": "assets/cameos/G32.mp3",
+    "duration": 1.66
+  },
+  {
+    "id": "G33",
+    "text": "מה אתם שומעים?",
+    "credit": "חדשות 12 • אחד ביום",
+    "source": "https://omny.fm/shows/ehadbeyom/04f0b9a6-c0bb-47fc-871b-b09d017b1219",
+    "context": "דני קושמרו • חדשות 12 • אחד ביום • על שאלות בזמן שידור לעדים לאירועי 7 באוקטובר",
+    "start": 460.737,
+    "file": "assets/cameos/G33.mp3",
+    "duration": 0.87
+  },
+  {
+    "id": "G35",
+    "text": "אומרים רבותיי",
+    "credit": "חדשות 12 • אחד ביום",
+    "source": "https://omny.fm/shows/ehadbeyom/206bf018-247c-4d01-b8b5-b135014b39eb",
+    "context": "מנחם הורוביץ • חדשות 12 • אחד ביום • על השיבה לקריית שמונה",
+    "start": 449.412,
+    "file": "assets/cameos/G35.mp3",
+    "duration": 0.959
+  },
+  {
+    "id": "G37",
+    "text": "הרבה, הרבה, הרבה שתייה",
+    "credit": "וואלה סלבס, ריאיון רחוב",
+    "source": "https://celebs.walla.co.il/item/3039930",
+    "context": "עדן בן זקן • וואלה סלבס, ריאיון רחוב • עדן בן זקן מדברת על הצעת הנישואים",
+    "start": 17.63,
+    "file": "assets/cameos/G37.mp3",
+    "duration": 1.72
+  },
+  {
+    "id": "G38",
+    "text": "יש ביקורות על כל דבר",
+    "credit": "ישראל היום, סויסה + 1 עם ערן סויסה",
+    "source": "https://omny.fm/shows/swisaplusone/d19dd7f3-daa0-4747-97be-b2ba00c6494a",
+    "context": "נועה קירל • ישראל היום, סויסה + 1 עם ערן סויסה • נועה קירל אצל ערן סויסה",
+    "start": 307.2,
+    "file": "assets/cameos/G38.mp3",
+    "duration": 1.356
+  },
+  {
+    "id": "G39",
+    "text": "היה איזה נתק בתקשורת",
+    "credit": "וואלה! תרבות • ועדת תרבות",
+    "source": "https://e.walla.co.il/item/3566031",
+    "context": "סטטיק • וואלה! תרבות • ועדת תרבות • על התקשורת עם הצוות האמריקאי, 14.3.2023",
+    "start": 715.198,
+    "file": "assets/cameos/G39.mp3",
+    "duration": 0.98
+  },
+  {
+    "id": "G40",
+    "text": "מה נראה לך, באתי לעשות פה?",
+    "credit": "ynet • רן בוקר, ריאיון עם רעות ברזילי",
+    "source": "https://www.ynet.co.il/articles/0%2C7340%2CL-5602193%2C00.html",
+    "context": "דנה אינטרנשיונל • ynet • רן בוקר, ריאיון עם רעות ברזילי • בשיחה עם כתבת חדשות קשת, 3.10.2019",
+    "start": 23.896,
+    "file": "assets/cameos/G40.mp3",
+    "duration": 1.345
+  },
+  {
+    "id": "G41",
+    "text": "וזה פתח לי עולם שלם.",
+    "credit": "הקלט כסדרה • mako",
+    "source": "https://omny.fm/shows/mako/5a38348b-7c70-48a3-a1ee-aea50103d5bb",
+    "context": "אדיר מילר • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 173.445,
+    "file": "assets/cameos/G41.mp3",
+    "duration": 1.7
+  },
+  {
+    "id": "G42",
+    "text": "תרגיע.",
+    "credit": "הקלט כסדרה • mako",
+    "source": "https://omny.fm/shows/mako/3fbd02cb-d31d-449c-80eb-aed90044ed97",
+    "context": "שלום אסייג • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 977.453,
+    "file": "assets/cameos/G42.mp3",
+    "duration": 0.399
+  },
+  {
+    "id": "G43",
+    "text": "Really?",
+    "credit": "StandUp4Israel עם שחר חסון ויוחאי ספונדר",
+    "source": "https://omny.fm/shows/standup4israel/lior-suchard-ez",
+    "context": "שחר חסון • StandUp4Israel עם שחר חסון ויוחאי ספונדר • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 171.3,
+    "file": "assets/cameos/G43.mp3",
+    "duration": 0.482
+  },
+  {
+    "id": "G44",
+    "text": "היה משהו פיצי וזה...",
+    "credit": "אינטימי עם רפי רשף • קשת",
+    "source": "https://omny.fm/shows/intimi/a4f2df75-5190-4509-9b2b-ae480165f942",
+    "context": "שני כהן • אינטימי עם רפי רשף • קשת • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 172.103,
+    "file": "assets/cameos/G44.mp3",
+    "duration": 2.032
+  },
+  {
+    "id": "G45",
+    "text": "באמת אין חוקים בזה.",
+    "credit": "מחוץ לפריים עם רן בוקר • ynet",
+    "source": "https://omny.fm/shows/ranbo/708a9d0e-1155-4ff4-8fc2-aff80082aa28",
+    "context": "אנה זק • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 419.96,
+    "file": "assets/cameos/G45.mp3",
+    "duration": 1.029
+  },
+  {
+    "id": "G46",
+    "text": "אולי, אולי לא יודעת, אולי נפלט לי.",
+    "credit": "שניים עד ארבע • 103FM",
+    "source": "https://omny.fm/shows/103fm-2-4/8-2026",
+    "context": "מרגלית צנעני • שניים עד ארבע • 103FM • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 216.845,
+    "file": "assets/cameos/G46.mp3",
+    "duration": 1.61
+  },
+  {
+    "id": "G47",
+    "text": "[צחוק]",
+    "credit": "אחד על אחד עם אסף ליברמן • כאן",
+    "source": "https://omny.fm/shows/1-1-one-plus-one-with-asaf-liberman/108-1-1",
+    "context": "נינט טייב • אחד על אחד עם אסף ליברמן • כאן • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 177.725,
+    "file": "assets/cameos/G47.mp3",
+    "duration": 2.0
+  },
+  {
+    "id": "G48",
+    "text": "כל המדינה בית משוגעים.",
+    "credit": "מחוץ לפריים עם רן בוקר • ynet",
+    "source": "https://omny.fm/shows/ranboker/2fded267-d113-4be2-9e2b-af0a00e107cc",
+    "context": "צביקה הדר • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 302.42,
+    "file": "assets/cameos/G48.mp3",
+    "duration": 1.63
+  },
+  {
+    "id": "G49",
+    "text": "אני לא אקורדיון.",
+    "credit": "אנה מחפשת חברים",
+    "source": "https://omny.fm/shows/anna/0569edfe-8752-4899-a435-aea400c43611",
+    "context": "מירי מסיקה • אנה מחפשת חברים • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 273.332,
+    "file": "assets/cameos/G49.mp3",
+    "duration": 1.023
+  },
+  {
+    "id": "G50",
+    "text": "לא רצו אותי.",
+    "credit": "הברזייה עם בר זגה • ynet",
+    "source": "https://omny.fm/shows/barzaga/eb672cba-c416-43a4-8ba3-b1bd00d95977",
+    "context": "יובל שם טוב • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 167.425,
+    "file": "assets/cameos/G50.mp3",
+    "duration": 0.85
+  },
+  {
+    "id": "X01",
+    "text": "אלא להפך, לשמוח",
+    "credit": "ynet, מחוץ לפריים עם רן בוקר",
+    "source": "https://omny.fm/shows/ranbo/b8fcf451-6c14-4159-a90b-b06700e7294e",
+    "context": "טל מוסרי • ynet, מחוץ לפריים עם רן בוקר • טל מוסרי: ״הייתי עם מאבטח אחרי שעזבתי את ערוץ הילדים. פחד אלוהים״",
+    "start": 304.72,
+    "file": "assets/cameos/X01.mp3",
+    "duration": 1.38
+  },
+  {
+    "id": "X02g",
+    "text": "ראבק!",
+    "credit": "הברזייה עם בר זגה • ynet",
+    "source": "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c",
+    "context": "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 1220.575,
+    "file": "assets/cameos/X02g.mp3",
+    "duration": 0.62
+  },
+  {
+    "id": "X02h",
+    "text": "מה זה?!",
+    "credit": "הברזייה עם בר זגה • ynet",
+    "source": "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c",
+    "context": "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 1231.025,
+    "file": "assets/cameos/X02h.mp3",
+    "duration": 0.494
+  },
+  {
+    "id": "X03",
+    "text": "It was very kind of weird.",
+    "credit": "MYX • MYXclusive Interview, 2004 • Internet Archive",
+    "source": "https://archive.org/details/myxclusive-interview-britney-spears-2004",
+    "context": "בריטני ספירס • MYX • MYXclusive Interview, 2004 • Internet Archive • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.",
+    "start": 62.082,
+    "file": "assets/cameos/X03.mp3",
+    "duration": 0.993
+  }
+]

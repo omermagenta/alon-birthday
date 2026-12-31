@@ -1,0 +1,32 @@
+[
+  {
+    "id": "funeral",
+    "text": "",
+    "duration": 5
+  },
+  {
+    "id": "soil",
+    "text": "",
+    "duration": 1.2
+  },
+  {
+    "id": "spring",
+    "text": "",
+    "duration": 1.1
+  },
+  {
+    "id": "wedding",
+    "text": "",
+    "duration": 2
+  },
+  {
+    "id": "clinic",
+    "text": "",
+    "duration": 1.5
+  },
+  {
+    "id": "ghost",
+    "text": "",
+    "duration": 2.4
+  }
+]
