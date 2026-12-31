@@ -6,6 +6,60 @@
   // <define:GUESTS>
   var define_GUESTS_default = [{ id: "G01", file: "assets/guests/G01.webp", name: "ארז טל" }, { id: "G02", file: "assets/guests/G02.webp", name: "אסי עזר" }, { id: "G03", file: "assets/guests/G03.webp", name: "רותם סלע" }, { id: "G04", file: "assets/guests/G04.webp", name: "צדי צרפתי" }, { id: "G05", file: "assets/guests/G05.webp", name: "מיכל ינאי" }, { id: "G06", file: "assets/guests/G06.webp", name: "אופירה אסייג" }, { id: "G07", file: "assets/guests/G07.webp", name: "אייל ברקוביץ׳" }, { id: "G08", file: "assets/guests/G08.webp", name: "מעיין אדם" }, { id: "G09", file: "assets/guests/G09.webp", name: "אביבית בר זוהר" }, { id: "G10", file: "assets/guests/G10.webp", name: "גיא פינס" }, { id: "G11", file: "assets/guests/G11.webp", name: "ישראל אהרוני" }, { id: "G12", file: "assets/guests/G12.webp", name: "חיים כהן" }, { id: "G13", file: "assets/guests/G13.webp", name: "מיכל אנסקי" }, { id: "G14", file: "assets/guests/G14.webp", name: "אייל שני" }, { id: "G15", file: "assets/guests/G15.webp", name: "קרין גורן" }, { id: "G16", file: "assets/guests/G16.webp", name: "מיקי בוגנים" }, { id: "G17", file: "assets/guests/G17.webp", name: "פנינה רוזנבלום" }, { id: "G18", file: "assets/guests/G18.webp", name: "ניקול ראידמן" }, { id: "G19", file: "assets/guests/G19.webp", name: "גל גדות" }, { id: "G20", file: "assets/guests/G20.webp", name: "יעל בר זוהר" }, { id: "G21", file: "assets/guests/G21.webp", name: "טלי גוטליב" }, { id: "G22", file: "assets/guests/G22.webp", name: "מירי רגב" }, { id: "G23", file: "assets/guests/G23.webp", name: "בנימין נתניהו" }, { id: "G24", file: "assets/guests/G24.webp", name: "שרה נתניהו" }, { id: "G25", file: "assets/guests/G25.webp", name: "אחמד טיבי" }, { id: "G26", file: "assets/guests/G26.webp", name: "עינב בובליל" }, { id: "G27", file: "assets/guests/G27.webp", name: "אילנית לוי" }, { id: "G28", file: "assets/guests/G28.webp", name: "נסרין קדרי" }, { id: "G29", file: "assets/guests/G29.webp", name: "בר רפאלי" }, { id: "G30", file: "assets/guests/G30.webp", name: "אילנה דיין" }, { id: "G31", file: "assets/guests/G31.webp", name: "חיים אתגר" }, { id: "G32", file: "assets/guests/G32.webp", name: "גיא לרר" }, { id: "G33", file: "assets/guests/G33.webp", name: "דני קושמרו" }, { id: "G34", file: "assets/guests/G34.webp", name: "יונית לוי" }, { id: "G35", file: "assets/guests/G35.webp", name: "מנחם הורוביץ" }, { id: "G36", file: "assets/guests/G36.webp", name: "עינת שרוף" }, { id: "G37", file: "assets/guests/G37.webp", name: "עדן בן זקן" }, { id: "G38", file: "assets/guests/G38.webp", name: "נועה קירל" }, { id: "G39", file: "assets/guests/G39.webp", name: "סטטיק" }, { id: "G40", file: "assets/guests/G40.webp", name: "דנה אינטרנשיונל" }, { id: "G41", file: "assets/guests/G41.webp", name: "אדיר מילר" }, { id: "G42", file: "assets/guests/G42.webp", name: "שלום אסייג" }, { id: "G43", file: "assets/guests/G43.webp", name: "שחר חסון" }, { id: "G44", file: "assets/guests/G44.webp", name: "שני כהן" }, { id: "G45", file: "assets/guests/R06.webp", name: "אנה זק" }, { id: "G46", file: "assets/guests/G46.webp", name: "מרגלית צנעני" }, { id: "G47", file: "assets/guests/G47.webp", name: "נינט טייב" }, { id: "G48", file: "assets/guests/G48.webp", name: "צביקה הדר" }, { id: "G49", file: "assets/guests/G49.webp", name: "מירי מסיקה" }, { id: "G50", file: "assets/guests/G50.webp", name: "יובל שם טוב" }, { id: "X01", file: "assets/guests/X01.webp", name: "טל מוסרי" }, { id: "X02", file: "assets/guests/X02.webp", name: "אודיה פינטו" }, { id: "X03", file: "assets/guests/X03.webp", name: "בריטני ספירס" }];
 
+  // src/portrait.ts
+  var recent = /* @__PURE__ */ new Map();
+  function read(src) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      const timer = window.setTimeout(() => finish(false), 4500);
+      function finish(ok) {
+        clearTimeout(timer);
+        img.onload = img.onerror = null;
+        if (ok && img.complete && img.naturalWidth && img.naturalHeight) resolve(img);
+        else reject(new Error("Image unavailable"));
+      }
+      img.onload = () => finish(true);
+      img.onerror = () => finish(false);
+      img.src = src;
+      if (img.complete && img.naturalWidth) finish(true);
+    });
+  }
+  async function openPortrait(id) {
+    const ziv2 = id.startsWith("Z");
+    const bytes = window.castBank?.[id];
+    if (bytes) {
+      try {
+        return await read((ziv2 ? "data:image/jpeg;base64," : "data:image/webp;base64,") + bytes);
+      } catch {
+      }
+    }
+    const file = ziv2 ? "ziv/" + id + ".jpg" : (/^\d\d$/.test(id) ? "alon/" : "guests/") + id + ".webp";
+    try {
+      return await read("assets/" + file);
+    } catch {
+      try {
+        return await read("assets/" + file + "?retry=1");
+      } catch {
+        throw new Error("Portrait unavailable: " + id);
+      }
+    }
+  }
+  function portrait(id) {
+    const pending = recent.get(id);
+    if (pending) {
+      recent.delete(id);
+      recent.set(id, pending);
+      return pending;
+    }
+    const next = openPortrait(id);
+    recent.set(id, next);
+    next.catch(() => {
+      if (recent.get(id) === next) recent.delete(id);
+    });
+    if (recent.size > 18) recent.delete(recent.keys().next().value);
+    return next;
+  }
+
   // data/opening.json
   var opening_default = [
     {
@@ -34545,10 +34599,7 @@ void main() {
     await Promise.all(
       [...new Set(ids)].map(async (id) => {
         if (!masks[id] || photos.has(id)) return;
-        const a2 = new Image();
-        a2.src = (id.startsWith("Z") ? "data:image/jpeg;base64," : "data:image/webp;base64,") + window.castBank[id];
-        await a2.decode();
-        photos.set(id, a2);
+        photos.set(id, await portrait(id));
       })
     );
   }
@@ -34590,7 +34641,7 @@ void main() {
     map.colorSpace = SRGBColorSpace;
     map.anisotropy = 8;
     map.needsUpdate = true;
-    const portrait2 = mesh(
+    const portrait3 = mesh(
       g,
       geo,
       new MeshBasicMaterial({ map, alphaTest: 0.42, toneMapped: false, side: DoubleSide }),
@@ -34598,13 +34649,13 @@ void main() {
       0,
       0.159
     );
-    portrait2.receiveShadow = false;
+    portrait3.receiveShadow = false;
     g.userData.castID = id;
     if (lips[id]) {
       const [x, y, r, angle] = lips[id];
       const jaw = { value: 0 };
       g.userData.jaw = jaw;
-      const mat = portrait2.material;
+      const mat = portrait3.material;
       mat.onBeforeCompile = (shader) => {
         shader.uniforms.jaw = jaw;
         shader.uniforms.anchor = { value: new Vector4(x / width, 1 - y / height, r / width, r / height) };
@@ -48839,7 +48890,8 @@ void main() {
   var failed = false;
   var world;
   var active = "";
-  var action;
+  var action = () => {
+  };
   var camera;
   var born = -1;
   var visages = [];
@@ -48869,6 +48921,7 @@ void main() {
         geos.add(o.geometry);
         for (const m of Array.isArray(o.material) ? o.material : [o.material]) mats.add(m);
       }
+      if (o instanceof Sprite) mats.add(o.material);
       if (o instanceof Light) o.dispose();
     });
     if (world?.background instanceof Texture) maps.add(world.background);
@@ -48879,6 +48932,8 @@ void main() {
     maps.forEach((m) => m.dispose());
     geos.forEach((m) => m.dispose());
     visages = [];
+    action = () => {
+    };
     world = void 0;
     active = "";
     freeCast();
@@ -48934,6 +48989,7 @@ void main() {
       });
       active = k;
     } catch (err) {
+      if (token !== alive) return;
       failed = true;
       console.warn("WebGL fallback", err);
       clearSet();
@@ -50399,6 +50455,11 @@ void main() {
     warm(...ids) {
       this.preload(ids.filter(Boolean).map((k) => "vo/" + k));
     }
+    introGeneration = 0;
+    releaseIntro() {
+      this.introGeneration++;
+      for (const key3 of ["vo/premiere", "fx/road", "fx/ward"]) this.cache.delete(key3);
+    }
     speechToken = 0;
     musicToken = 0;
     bed = "";
@@ -50480,11 +50541,16 @@ void main() {
       if (!c2) return Promise.resolve(void 0);
       const pending = this.waiting.get(key3);
       if (pending) return pending;
-      const job = this.bank.then(async (bank) => {
+      const request = this.introGeneration;
+      const job = (bonus[key3] ? Promise.resolve(bonus) : this.bank).then(async (bank) => {
         const encoded = bank[key3];
         if (!encoded) return void 0;
-        const bytes = Uint8Array.from(atob(encoded), (ch) => ch.charCodeAt(0));
+        const raw = atob(encoded);
+        const bytes = new Uint8Array(raw.length);
+        for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
         const data = await c2.decodeAudioData(bytes.buffer);
+        if (request !== this.introGeneration && ["vo/premiere", "fx/road", "fx/ward"].includes(key3))
+          return data;
         this.cache.set(key3, data);
         const prefix = key3.split("/")[0] + "/";
         const category = [...this.cache.keys()].filter((k) => k.startsWith(prefix));
@@ -50682,7 +50748,7 @@ void main() {
     c2.fillText(s, x, y, w);
     c2.restore();
   }
-  function portrait(c2, e, id, x, y, h) {
+  function portrait2(c2, e, id, x, y, h) {
     c2.drawImage(e.pic(id), x - h * 0.375, y, h * 0.75, h);
   }
   function turn(c2, x, y, a2, fn) {
@@ -51080,7 +51146,7 @@ void main() {
           c2.scale(1 - slip * 0.68, 1 - slip * 0.68);
           rect(c2, -236, -253, 472, 528, 12, paper3, 9);
           rect(c2, -215, -232, 430, 332, 6, "#ffcce2");
-          portrait(c2, e, d.portrait, 0, -226, 320);
+          portrait2(c2, e, d.portrait, 0, -226, 320);
           turn(c2, 0, 107, -0.08, () => {
             rect(c2, -132, -40, 264, 82, 8, ink4, 4);
             text2(c2, d.stamp, 0, 2, 54, 244, "#ff9ccc");
@@ -51290,7 +51356,7 @@ void main() {
         text2(c2, file ? "הדמיה • דלף" : "הדמיה", 0, 64, 25, 196);
         text2(c2, file?.label || "נבחר אוטומטית", 0, 94, 22, 210);
       });
-      portrait(c2, e, mourner, 1142, 8, 303);
+      portrait2(c2, e, mourner, 1142, 8, 303);
       rect(c2, 327, 25, 676, 248, 14, paper3, 9);
       text2(c2, d.guestLine, 665, 75, 35, 645);
       if (g.result) {
@@ -51682,7 +51748,7 @@ void main() {
           text2(c2, "סגרו לי את המיקרופון!", 0, 1, 39, 360);
         }
       });
-      portrait(c2, e, "07", 412, 358 + 7 * (e.reduced ? 0 : Math.sin(7 * t)), 145);
+      portrait2(c2, e, "07", 412, 358 + 7 * (e.reduced ? 0 : Math.sin(7 * t)), 145);
       rect(c2, 490, 48, 820, 425, 26, "#17272e", 8);
       rect(c2, 516, 70, 768, 94, 20, color2);
       text2(c2, stop ? "× סגור • לשחרר!" : near ? "! עוד רגע סוגרים" : "✓ פתוח • להחזיק", 900, 116, 55, 729);
@@ -51813,7 +51879,7 @@ void main() {
       turn(c2, 159, 321, -0.13, () => {
         rect(c2, -109, -147, 218, 294, 12, ink4, 7);
         rect(c2, -98, -135, 196, 228, 4, "#acbeff");
-        portrait(c2, e, photo, 0, -133, 223);
+        portrait2(c2, e, photo, 0, -133, 223);
         text2(c2, index === 9 ? "קבוצת הכיתה" : "עד מדינה", 0, 117, 27, 191, paper3);
         rect(c2, -73, -163, 146, 33, 0, "#ffc555ca");
       });
@@ -51890,7 +51956,6 @@ void main() {
   var hero = ["08", "23", "47", "66", "07", "60", "65", "12", "37", "02"];
   var selected = (n, i) => [1, 9].includes(n) ? i : [0, 4, 9][i];
   var reels = [1, 5, 1, 3, 2, 3, 2, 4, 1, 5];
-  var guestMotion = /* @__PURE__ */ new Set(["G18", "G21", "G22", "G23", "G24", "G26", "G34", "G36", "X01", "X02", "X03"]);
   var clock = () => performance.now() / 1e3;
   var sceneName = "";
   var since = clock();
@@ -51959,7 +52024,14 @@ void main() {
     nav.innerHTML = btn("mute", opts.mute ? "כבוי" : "שמע", "", opts.mute ? "mute" : "audio") + btn("full", "מסך מלא", "", "full") + (showRun ? btn("pause", "עצירה", "", "pause") + btn("host", "מנחה", "", "host") : "");
   }
   function screen(id, html, enter = "", stop = true) {
-    main2.querySelectorAll("video").forEach((v) => v.pause());
+    main2.querySelectorAll("video").forEach((video) => {
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+    });
+    main2.querySelectorAll("canvas").forEach((canvas2) => {
+      canvas2.width = canvas2.height = 0;
+    });
     confetti_module_default.reset();
     if (stop) mixer.stop();
     generation++;
@@ -51996,21 +52068,18 @@ void main() {
   }
   var cache = /* @__PURE__ */ new Map();
   function pic(id) {
-    if (!id.startsWith("Z") && !guestMotion.has(id) && !/^(?:0[1-9]|[1-5]\d|6[0-6])$/.test(id)) id = "02";
-    if (!cache.has(id)) {
-      const img = new Image();
-      img.src = id.startsWith("Z") ? "assets/ziv/" + id + ".jpg" : guestMotion.has(id) ? guest(id).file : "assets/alon/" + id + ".webp";
-      cache.set(id, img);
-    }
     return cache.get(id);
   }
   var sets = new Image();
   sets.src = "assets/sets.png";
   scenery(sets);
   async function load(ids) {
-    const keep = new Set(ids);
-    for (const key3 of cache.keys()) if (!keep.has(key3)) cache.delete(key3);
-    await Promise.all([...keep].map((id) => pic(id).decode()));
+    const token = generation;
+    const unique = [...new Set(ids)];
+    const images = await Promise.all(unique.map(portrait));
+    if (generation !== token) return;
+    cache.clear();
+    unique.forEach((id, i) => cache.set(id, images[i]));
   }
   async function lights(token) {
     if (opts.reduced) return;
@@ -52055,7 +52124,7 @@ void main() {
  <span class="tag">אליפות יום ההולדת</span><h1>מי בחדר?</h1>
  <div class="row">${btn("less", "−")}<h3>${count} ${count === 1 ? "שחקן" : "משתתפים"}</h3>${btn("more", "+")}</div>
  <p>פרק אחד לכל משתתף.<br>מי שכבר שיחק יוצא מההגרלה.</p>
- <small>${count === 10 ? "כל עשרת הפרקים ירוצו ברצף." : count === 1 ? "משחקים בפרק הראשון. לבחירת פרק אחר חזרו לתפריט." : "נשחק " + count + " פרקים, מהחידון עד הגמר."}</small>
+ <small>${count === 10 ? "בכל פרק מחכים ללחיצה על ״התחל משחק״." : count === 1 ? "משחקים בפרק הראשון. לבחירת פרק אחר חזרו לתפריט." : "נשחק " + count + " פרקים, מהחידון עד הגמר."}</small>
  ${prime("confirm", "יאללה, מתחילים", "play")}${back}</div>
  <div class="paper stack"><h3>שמות השחקנים</h3><div class="slots">${roster2.slice(0, count).map(
         (p, i) => `<label><b>${pad(i + 1)}</b><input dir="auto" autocomplete="off" maxlength="17" value="${esc(p.name)}" placeholder="שחקן ${i + 1}" aria-label="שחקן ${i + 1}"></label>`
@@ -52299,11 +52368,17 @@ void main() {
     <h1>${s.title}</h1><div class="mission">${missions[n - 1]}</div>
     <div class="directive">${s.rule}</div>
     <canvas dir="ltr" id="lesson" width="720" height="200"></canvas>
-    <p>${bidi(s.control)}</p><div class="autoStart"></div></div>
+    <p>${bidi(s.control)}</p></div>
     <div id="controls">${btn("settle", "עצירת ההגרלה", "small")}</div>
     </div>`,
       "settle"
     );
+    mixer.releaseIntro();
+    chapter = makeChapter(n);
+    for (const id of new Set(chapter.flatMap((game2) => game2.ids))) {
+      void portrait(id).catch(() => {
+      });
+    }
     const shot = $("#movie").getContext("2d", { alpha: false });
     const tutor = $("#lesson").getContext("2d");
     const titleCard = $("#feature");
@@ -52342,8 +52417,8 @@ void main() {
       setName(player().name);
       die.className = "selected";
       $("#drawTitle").textContent = rehearsal ? "משחק חופשי" : resume ? "חוזרים לאותו שחקן" : "עלה בגורל!";
-      buttonBar.innerHTML = btn("start", "דילוג למשחק", "small", "play");
-      accept = "start";
+      buttonBar.innerHTML = btn("start", "התחל משחק", "small", "play");
+      accept = "";
       if (roll) mixer.fx("t_win");
       const start = clock() - since + 0.64;
       let demoCue = 0;
@@ -52353,9 +52428,10 @@ void main() {
         tookOff = t;
         titleCard.className = "feature ready";
         $(".briefing").hidden = false;
-        $("#drawTitle").textContent = "עכשיו משחקים עם";
+        $("#drawTitle").textContent = "מחכים לך ליד המחשב";
+        accept = "start";
         subtitle.textContent = "";
-        buttonBar.innerHTML = prime("start", history().length ? "ממשיכים" : "קדימה, לשחק", "play") + (rehearsal ? btn("rehearse", "כל המשחקים", "small") : btn("rename", "שינוי שם", "small"));
+        buttonBar.innerHTML = prime("start", "התחל משחק", "play") + (rehearsal ? btn("rehearse", "כל המשחקים", "small") : btn("rename", "שינוי שם", "small"));
         mixer.fx("stamp_ok");
       }
       frame = (t) => {
@@ -52374,13 +52450,6 @@ void main() {
             demoCue = 2;
             if (punchLine && ago < 5.05) mixer.voice(punchLine);
           }
-          if (rehearsal) return;
-          const remaining = 7.8 - ago;
-          const label2 = "מתחילים בעוד " + Math.max(1, Math.ceil(remaining));
-          const el = $(".autoStart");
-          if (el.textContent !== label2) el.textContent = label2;
-          titleCard.style.setProperty("--wait", String(clamp3(remaining / 7.8)));
-          if (remaining <= 0) prepare();
           return;
         }
         if (sec < 0) return;
@@ -52505,7 +52574,7 @@ void main() {
     blurWhileLoading = false;
     active2 = history().length;
     const n = state.stage;
-    chapter = makeChapter(n);
+    if (!countIn) chapter = makeChapter(n);
     secondShout = false;
     game = chapter[active2];
     commentaryUntil = archiveUntil = 0;
@@ -52516,16 +52585,15 @@ void main() {
     try {
       await Promise.all([
         opts.reduced ? Promise.resolve() : stageSet(n, active2),
-        load(chapter.flatMap((g) => g.ids)),
-        document.fonts.load("800 42px Rubik", "אלון 2"),
-        sets.decode()
+        load(chapter.flatMap((g) => g.ids))
       ]);
-    } catch {
-      if (token === generation)
-        screen(
-          "error",
-          '<div class="center stack"><h2>חסרה תמונה או גופן בתיקיית המשחק</h2><p>חלצו את כל הקבצים מהארכיון ופתחו שוב את המשחק.</p>' + btn("start", "ניסיון נוסף") + back + "</div>"
-        );
+    } catch (err) {
+      if (token !== generation) return;
+      console.warn("Chapter preparation", n, err);
+      screen(
+        "error",
+        '<div class="center stack"><h2>הפרק עדיין לא נטען</h2><p>התור והניקוד נשמרו. אפשר לנסות שוב עם אותו שחקן.</p>' + btn("start", "ניסיון נוסף") + back + "</div>"
+      );
       return;
     }
     if (token !== generation) return;
@@ -53121,6 +53189,10 @@ void main() {
       return;
     }
     if (id === "full") {
+      if (!document.fullscreenEnabled) {
+        warn2("כדי להגדיל את המשחק בטלפון, סובבו את המסך לרוחב.");
+        return;
+      }
       ;
       (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => warn2("מסך מלא לא זמין. אפשר להמשיך בחלון הזה."));
       return;
@@ -53215,7 +53287,9 @@ void main() {
         handoff(true);
         break;
       case "start":
-        if (sceneName === "error" || sceneName === "handoff" && accept === "start") prepare();
+        if (sceneName === "error" || sceneName === "handoff" && $("#wheel.selected")) {
+          void prepare();
+        }
         break;
       case "continue":
         if (sceneName === "reveal") {
