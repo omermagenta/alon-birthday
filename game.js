@@ -1,7 +1,7 @@
 "use strict";
 (() => {
   // <define:EXTRAS>
-  var define_EXTRAS_default = [{ id: "t_lottery", text: "", duration: 1.9 }, { id: "t_win", text: "", duration: 0.9 }, { id: "t_hit", text: "", duration: 0.65 }, { id: "t_miss", text: "", duration: 0.65 }, { id: "t_laugh", text: "", duration: 1 }, { id: "t_goat", text: "", duration: 0.55 }, { id: "t_scratch", text: "", duration: 0.55 }, { id: "t_parliament", text: "", duration: 1.1 }, { id: "t_applause", text: "", duration: 1 }, { id: "v1", text: "מי מתנדב לזה?", duration: 1.068 }, { id: "v2", text: "ההגרלה מכורה!", duration: 1.288 }, { id: "v3", text: "איזה אסון מפואר!", duration: 1.458 }, { id: "v4", text: "תכף חוזרים. הוא פחות.", duration: 1.578 }, { id: "v5", text: "שחררו את הגופה!", duration: 1.238 }, { id: "v6", text: "זאת הייתה שאלה רטורית!", duration: 1.518 }, { id: "v7", text: "זה עשה לי נזק מוחי.", duration: 1.468 }, { id: "v8", text: "מי הזמין אמבולנס בלי גלוטן?", duration: 2.161 }, { id: "G21", file: "assets/voices/G21.mp3", text: "אני מכירה את השיטה שלך!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.265, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • בתגובה למירב בן ארי. לקראת הסוף נשמע גם יו״ר הוועדה.", archive: "https://vod-progressive.ynethd.com/0626/gotlib_to_ben_ari_1080p.mp4", start: 10.885 }, { id: "G23", file: "assets/voices/G23.mp3", text: "זה המפתח", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.28, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 17.67 }, { id: "G22", file: "assets/voices/G22.mp3", text: "חזקים בדיבורים!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.635, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 153.46 }, { id: "G25", file: "assets/voices/G25.mp3", text: "אה, אה, סליחה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.28, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • הערה של יו״ר הישיבה בנוגע לכללי הפנייה.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 5.4 }, { id: "G22b", file: "assets/voices/G22b.mp3", text: "ומה קרה? הוא נפל!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.644, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 135.94 }, { id: "G22c", file: "assets/voices/G22c.mp3", text: "בוא, בוא תשמע את מה שיש לי להגיד לך!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.36, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • פנייה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 129.673 }, { id: "G21b", file: "assets/voices/G21b.mp3", text: "אני מכירה ערסים!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.295, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • בתגובה למירב בן ארי, שנשמעת ברקע.", archive: "https://vod-progressive.ynethd.com/0626/gotlib_to_ben_ari_1080p.mp4", start: 18.455 }, { id: "G23b", file: "assets/voices/G23b.mp3", text: "יש שינויים בדרך, יש הפתעות.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.43, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • הערה על נוסח הנאום בפתח דבריו.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 14.357 }, { id: "G23c", file: "assets/voices/G23c.mp3", text: "יש לי שאלה אחת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.31, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • פתיח לשאלה שהפנה לממשלה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 20.8 }, { id: "G25b", file: "assets/voices/G25b.mp3", text: "יאללה, יאללה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.555, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לנואם לאחר קריאה שלישית לסדר.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 76.474 }, { id: "G26", file: "assets/voices/G26.mp3", text: "אני מאוד שמחה להיות פה.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.226, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • ברכת פתיחה לוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5071.56 }, { id: "G34", file: "assets/voices/G34.mp3", text: "שלום", credit: "ארכיון הבית הלבן • נחלת הכלל", source: "https://obamawhitehouse.archives.gov/photos-and-video/video/interview-president-yonit-levi-israeli-tv", license: "https://obamawhitehouse.archives.gov/copyright", duration: 0.432, context: "יונית לוי • פנייה בעברית בפתיחת ראיון עם נשיא ארצות הברית • 13.07.2010 • Public Domain", archive: "https://obamawhitehouse.archives.gov/videos/2010/July/071310_IsraeliTV.mp3", start: 2.841 }, { id: "G21c", file: "assets/voices/G21c.mp3", text: "אני רוצה להבין!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.014, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • במהלך הדיון בבקשת החסינות.", archive: "https://vod-progressive.ynethd.com/0626/0906261004_gotlib_vaadanew_1080p.mp4", start: 14.414 }, { id: "G21d", file: "assets/voices/G21d.mp3", text: "מה חשבת לעצמך?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.189, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • במהלך הדיון בבקשת החסינות.", archive: "https://vod-progressive.ynethd.com/0626/0906261004_gotlib_vaadanew_1080p.mp4", start: 18.017 }, { id: "G22d", file: "assets/voices/G22d.mp3", text: "באמת משעמם לו.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.4, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 134.21 }, { id: "G22e", file: "assets/voices/G22e.mp3", text: "מה הוא עושה?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.861, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 139.538 }, { id: "G22f", file: "assets/voices/G22f.mp3", text: "הדברן הגדול!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.293, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 149.587 }, { id: "G22g", file: "assets/voices/G22g.mp3", text: "רק לדבר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.057, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 152.3 }, { id: "G23d", file: "assets/voices/G23d.mp3", text: "יש דבר כזה?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.06, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 44.891 }, { id: "G23e", file: "assets/voices/G23e.mp3", text: "אני לא מכיר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.08, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 49.8 }, { id: "G23f", file: "assets/voices/G23f.mp3", text: "בוא נמתן את הוויכוח.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.826, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 70.785 }, { id: "G23g", file: "assets/voices/G23g.mp3", text: "לפני כמה עשרות שנים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.847, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 96.974 }, { id: "G23h", file: "assets/voices/G23h.mp3", text: "לא רומסים ולא נרמסים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.863, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 117.897 }, { id: "G23i", file: "assets/voices/G23i.mp3", text: "מבחינה משפטית!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.46, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 130.25 }, { id: "G23j", file: "assets/voices/G23j.mp3", text: "אני אעשה זאת, כי זה דרוש.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.71, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 133.24 }, { id: "G23k", file: "assets/voices/G23k.mp3", text: "איך הצלחתם?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.49, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 27.95 }, { id: "G23l", file: "assets/voices/G23l.mp3", text: "בזמן כל כך קצר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.02, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 30.56 }, { id: "G23m", file: "assets/voices/G23m.mp3", text: "לקלקל כל כך מהר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.93, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 82.06 }, { id: "G23n", file: "assets/voices/G23n.mp3", text: "ומה עשיתם אתם?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.967, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 133.79 }, { id: "G23o", file: "assets/voices/G23o.mp3", text: "אדוני היושב ראש.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.637, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 0.24 }, { id: "G23p", file: "assets/voices/G23p.mp3", text: "ידידיי חברי הכנסת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.657, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 4.403 }, { id: "G23q", file: "assets/voices/G23q.mp3", text: "פי מאה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.879, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 165.689 }, { id: "G23r", file: "assets/voices/G23r.mp3", text: "למען השם!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.507, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 181.03 }, { id: "G23s", file: "assets/voices/G23s.mp3", text: "מה אתם עושים?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.998, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 182.679 }, { id: "G23t", file: "assets/voices/G23t.mp3", text: "והתשובה היא...", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.408, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 211.756 }, { id: "G23u", file: "assets/voices/G23u.mp3", text: "אתם לא עושים כלום!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.446, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 213.394 }, { id: "G23v", file: "assets/voices/G23v.mp3", text: "בלימה רכה.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.608, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 220.378 }, { id: "G25c", file: "assets/voices/G25c.mp3", text: "מקובל לומר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.307, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 7.762 }, { id: "G25d", file: "assets/voices/G25d.mp3", text: "והוא נקרא שלוש פעמים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.612, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 168.264 }, { id: "G25e", file: "assets/voices/G25e.mp3", text: "אני מבקש להוציא אותו מהאולם.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.32, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 161.1 }, { id: "G25f", file: "assets/voices/G25f.mp3", text: "פעם שלישית!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.764, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 73.966 }, { id: "G26b", file: "assets/voices/G26b.mp3", text: "סוף סוף!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.942, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5096.478 }, { id: "G26c", file: "assets/voices/G26c.mp3", text: "הגעתי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.812, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5099.027 }, { id: "G26d", file: "assets/voices/G26d.mp3", text: "החתימו אותי על הטופס.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.37, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5100.82 }, { id: "G26e", file: "assets/voices/G26e.mp3", text: "כלום ושום דבר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.119, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5122.99 }, { id: "G26f", file: "assets/voices/G26f.mp3", text: "וצילמתי לסטורי שלי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.279, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5129.871 }, { id: "G26g", file: "assets/voices/G26g.mp3", text: "אני משפיענית רשת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.037, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5131.131 }, { id: "G26h", file: "assets/voices/G26h.mp3", text: "וכולם רשמו לי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.019, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5134.406 }, { id: "G26i", file: "assets/voices/G26i.mp3", text: "איך את מקפלת את הרגליים?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.659, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5135.416 }, { id: "G26j", file: "assets/voices/G26j.mp3", text: "וכולם היו בהלם.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.878, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5140.166 }, { id: "X02", file: "assets/pinto/X02.mp3", text: "בוא נראה אם אתה חי או מת.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.08, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 566.62 }, { id: "X02b", file: "assets/pinto/X02b.mp3", text: "מה, מה הלוז?", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.735, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 569.055 }, { id: "X02c", file: "assets/pinto/X02c.mp3", text: "לעולם לא.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.752, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 528.3 }, { id: "X02d", file: "assets/pinto/X02d.mp3", text: "אין לי דוד עשיר שיביא לי כספים.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.72602, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1841.679 }, { id: "X02e", file: "assets/pinto/X02e.mp3", text: "אין לי כלום.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.549, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1843.455 }, { id: "X02f", file: "assets/pinto/X02f.mp3", text: "אלוהים דואג לכולם.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.052, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1846.36 }, { id: "G36", file: "assets/einat/G36.mp3", text: "אני מתה!", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.109, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הופעה בנעליים קטנות ממידתה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3055.423, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "c5dc2fb4038566bfe32c5de2249cd18f583988d97cceecf1e8314946676bb566" }, { id: "G36b", file: "assets/einat/G36b.mp3", text: "מכינה בצק.", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.68, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הכנת בצק ופעילויות אחרות בלילה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 2742.601, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "69f55ebc12ecef810723a8e20c554b4f602e39656f3542a485addc9c06259f15" }, { id: "G36c", file: "assets/einat/G36c.mp3", text: "יאללה בלגן!", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.052, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מתארת צד רציני בדמותה לצד הדימוי של מי שעושה שמח.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3475.004, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "0c173198dbeeab9502cef1bcb612f0584a55d42acc0589abf172f1690665dfc3" }, { id: "G36d", file: "assets/einat/G36d.mp3", text: "קטן קטן.", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 0.997, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הופעה בנעליים קטנות ממידתה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3051.563, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "83fa0931ced5132c395272a42a4dc7d33f2ced41da139ceab1467eb94f67ae16" }, { id: "G36e", file: "assets/burekas/G36e.mp3", video: "assets/burekas/G36e.webm", text: "תפוח אדמה או גבינה? מה אתה אומר?", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 2.58, start: 0.43 }, { id: "G36f", file: "assets/burekas/G36f.mp3", video: "assets/burekas/G36f.webm", text: "מי רוצה בורקס?", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 1.657, start: 14.58 }, { id: "G36g", file: "assets/burekas/G36g.mp3", video: "assets/burekas/G36g.webm", text: "לא יכול להיות.", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 1.264, start: 21.88 }, { id: "G36h", file: "assets/burekas/G36h.mp3", video: "assets/burekas/G36h.webm", text: "[שיעול וצחוק]", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 2.84, start: 23.91 }, { id: "G01", text: "ואז קניתי את הספר", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/bc30e02f-755a-4aa8-9737-b10a008aff58", context: "ארז טל • ynet, מחוץ לפריים עם רן בוקר • ״לבכות זה לא לעשות את העבודה״: ארז טל על מלחמה וטלוויזיה", start: 301.08, file: "assets/cameos/G01.mp3", duration: 1.07 }, { id: "G02", text: "אל תעשה בעיות כלכליות במאפייה", credit: "mako, הקלט כסדרה", source: "https://omny.fm/shows/mako/591df1c8-aa9e-4530-9cc7-b07200c376eb", context: "אסי עזר • mako, הקלט כסדרה • אסי עזר (להיות איתה)", start: 305.19, file: "assets/cameos/G02.mp3", duration: 1.6 }, { id: "G03", text: "זה נשמע פחות סביר", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/3d4ee2d9-13db-4099-b734-af8f00bfc2ae", context: 'רותם סלע • ynet, מחוץ לפריים עם רן בוקר • מאחורי הקלעים עם רותם סלע: "להיות מנחה לא הייתה שאיפת חיי"', start: 312.91, file: "assets/cameos/G03.mp3", duration: 1.21 }, { id: "G04", text: "ויום אחד", credit: "מגזין מעריב", source: "https://omny.fm/shows/magazinemaariv/9505bc2a-c433-44c2-9602-b35100790cfb", context: "צדי צרפתי • מגזין מעריב • צדי צרפתי בריאיון חשוף מאי פעם", start: 308.72, file: "assets/cameos/G04.mp3", duration: 0.764 }, { id: "G05", text: "אני רוצה עוד", credit: "המעבדה להגשמת חלומות עם יובל אברמוביץ׳", source: "https://omny.fm/shows/audioteryabram/088", context: "מיכל ינאי • המעבדה להגשמת חלומות עם יובל אברמוביץ׳ • הרשימה של מיכל ינאי", start: 301.56, file: "assets/cameos/G05.mp3", duration: 1.26 }, { id: "G06", text: "לא היה דבר כזה מלוכלך", credit: "רדיו תל אביב 102FM, תכנית הספורט של ישראל", source: "https://www.102fm.co.il/sport/312050", context: "אופירה אסייג • רדיו תל אביב 102FM, תכנית הספורט של ישראל • לי נוף גזית, ONE עם הפרטים על המשבר בין בעלי מכבי ת''א רקאנטי ופדרמן והאם מישהו יזוז הצידה וימכור את חלקו, יום רביעי, 05 במרץ, 2025", start: 74.453, file: "assets/cameos/G06.mp3", duration: 2.11 }, { id: "G07", text: "איזה שקר?", credit: "103FM, סג״ל וברקו", source: "https://omny.fm/shows/103fmerelsegal/33dc0406-9aba-47c0-8fdd-b52e00a7836b", context: "אייל ברקוביץ׳ • 103FM, סג״ל וברקו • אוהדי הכדורגל ירדו לאיילון?", start: 120.575, file: "assets/cameos/G07.mp3", duration: 0.736 }, { id: "G08", text: "אני לא מאמינה בזה", credit: "ynet, הברזייה עם בר זגה", source: "https://omny.fm/shows/barzaga/100", context: "מעיין אדם • ynet, הברזייה עם בר זגה • מעיין אדם: מציעים 100 אלף שקל בחודש, מי לא תיקח? אני לא לוקחת", start: 306.86, file: "assets/cameos/G08.mp3", duration: 1.22 }, { id: "G09", text: "ואיך אני יודעת את זה?", credit: "ynet, הברזייה עם בר זגה", source: "https://omny.fm/shows/barzaga/2dedb828-78fe-4bd8-a1d9-b35f006e284c", context: 'אביבית בר זוהר • ynet, הברזייה עם בר זגה • אביבית בר זוהר: "לא קל להפיל שני תינוקות. ועדיין אני אומרת תודה לקדוש ברוך הוא. יודעת שמחכה לי משהו מדהים"', start: 318.45, file: "assets/cameos/G09.mp3", duration: 1.4 }, { id: "G10", text: "אני אשאל אותך", credit: "הארץ, 25 שעות ביממה עם רותי רודנר", source: "https://omny.fm/shows/25hrs/8-mixdown-1", context: "גיא פינס • הארץ, 25 שעות ביממה עם רותי רודנר • גיא פינס בודק אם רותי רודנר באמת עומדת בזמנים | פרק 8", start: 534.925, file: "assets/cameos/G10.mp3", duration: 1.44 }, { id: "G11", text: "פעם אחת! פעם אחת!", credit: "לשבת לקחת • נדב בורנשטיין וכפיר ארביב", source: "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e30icrc", context: "ישראל אהרוני, חלק א׳ | לשבת לקחת", start: 938.656, file: "assets/cameos/G11.mp3", duration: 1.964 }, { id: "G12", text: "למשל, יש שמה צ׳ורבה.", credit: "לשבת לקחת • נדב בורנשטיין וכפיר ארביב", source: "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e3f5lkv", context: "חיים כהן (״יפו תל אביב״), חלק א׳ | לשבת לקחת", start: 880.6, file: "assets/cameos/G12.mp3", duration: 1.87 }, { id: "G13", text: "אני זכיתי!", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/7b9e1b0a-07f2-4509-a346-b11500e98e8b", context: "מיכל אנסקי • הברזייה עם בר זגה", start: 182.448, file: "assets/cameos/G13.mp3", duration: 0.637 }, { id: "G14", text: "אז אתה מבין שאסור לך לשנות כלום", credit: "כאן, בין השמשות עם דב אלבוים", source: "https://podcasts.apple.com/il/podcast/%D7%A4%D7%A8%D7%A9%D7%AA-%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A2%D7%9D-%D7%90%D7%99%D7%99%D7%9C-%D7%A9%D7%A0%D7%99/id1309121036?i=1000401760026&uo=4", context: "אייל שני • כאן, בין השמשות • פרשת תולדות | עם אייל שני", start: 301.506, file: "assets/cameos/G14.mp3", duration: 2.343 }, { id: "G15", text: "רק סרטוני אוכל.", credit: "mako • Eats", source: "https://omny.fm/shows/eatsmako/e629f8a1-59e6-47ae-8a9e-b466001586ce", context: "קרין גורן • mako Eats עם ריטה גולדשטיין", start: 199.992, file: "assets/cameos/G15.mp3", duration: 1.13 }, { id: "G16", text: "מה אתה קורא פה?", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/29bar1", context: "מיקי בוגנים • הברזייה עם בר זגה", start: 1228.806, file: "assets/cameos/G16.mp3", duration: 0.936 }, { id: "G17", text: "רציתי שזה כבר יקרה.", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/barzaga145", context: "פנינה רוזנבלום • הברזייה עם בר זגה", start: 190.339, file: "assets/cameos/G17.mp3", duration: 1.513 }, { id: "G18", text: "לאן אתה רוצה לחלץ אותי?", credit: "ישראל היום • סויסה + 1", source: "https://omny.fm/shows/swisaplusone/c88ac7dc-ce8b-428c-afe3-b30f0071d21a", context: "ניקול ראידמן • סויסה + 1 • ערן סויסה", start: 191.945, file: "assets/cameos/G18.mp3", duration: 1.274 }, { id: "G19", text: "What can we do to help?", credit: "National Geographic • The Making Of, episode 24", source: "https://omny.fm/shows/national-geographic-consider-this/episode-24-impact-with-gal-gadot-behind-the-scenes", context: "גל גדות • National Geographic • The Making Of, episode 24 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 242.24, file: "assets/cameos/G19.mp3", duration: 1.495 }, { id: "G20", text: "תרגיע, תרגיע, תרגיע!", credit: "הורים. ילדים. יחסים • מיכל דליות ושרון פאר", source: "https://podcasters.spotify.com/pod/show/sharon6632/episodes/32---e26k859", context: "יעל בר זוהר • הורים. ילדים. יחסים • מיכל דליות ושרון פאר • פרק 32, מספרת איך הרגיעה את בנה אחרי שחש צורך להגן על אחיו", start: 1862.95, file: "assets/cameos/G20.mp3", duration: 1.332 }, { id: "G24", text: "פסיכולוגית!", credit: "וואלה חדשות • ההקלטה משנת 2009", source: "https://www.walla.co.il/news/israel/3130767", context: "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 57.426, file: "assets/cameos/G24.mp3", duration: 1.939 }, { id: "G24b", text: "זהו!", credit: "וואלה חדשות • ההקלטה משנת 2009", source: "https://www.walla.co.il/news/israel/3130767", context: "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 61.065, file: "assets/cameos/G24b.mp3", duration: 0.638 }, { id: "G26k", text: "לא, בחיים לא.", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/44feaa91-2417-4a8d-ac78-b052011152f2", context: "עינב בובליל • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1260.39, file: "assets/cameos/G26k.mp3", duration: 1.17 }, { id: "G27", text: "מאוד אמוציונלי", credit: "ynet • מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/31f486f8-c8cb-42ad-80bf-b07500f7af2e", context: "אילנית לוי • ynet • מחוץ לפריים עם רן בוקר • על החשיפה המשפחתית לצילומים", start: 458.498, file: "assets/cameos/G27.mp3", duration: 1.13 }, { id: "G28", text: "יש לי מטוס פרטי", credit: "מה קשור עושים פודקאסט", source: "https://podcasters.spotify.com/pod/show/-82377/episodes/--e2ek1l0", context: "נסרין קדרי • מה קשור עושים פודקאסט • סיפור על הצעת טיסה לחו״ל", start: 1627.674, file: "assets/cameos/G28.mp3", duration: 1.18 }, { id: "G29", text: "הם חייבים לדעת", credit: "סויסה + 1 • ערן סויסה", source: "https://omny.fm/shows/swisaplusone/7bf480c8-6aa1-4486-80ec-b27100dfdf79", context: "בר רפאלי • סויסה + 1 • ערן סויסה • על הורות משותפת", start: 793.688, file: "assets/cameos/G29.mp3", duration: 1.24 }, { id: "G30", text: "הוא שכנע אותי לרגע", credit: "קשת 12 • אינטימי עם רפי רשף", source: "https://omny.fm/shows/intimi/05f92b9d-3733-44a7-98a8-adf900e37dd6", context: "אילנה דיין • קשת 12 • אינטימי עם רפי רשף • תשובה על התמודדות עם ביקורת", start: 356.692, file: "assets/cameos/G30.mp3", duration: 1.256 }, { id: "G31", text: "נחשים מאיזה סוג?", credit: "אבא (כמעט) מושלם • חיים אתגר", source: "https://podcasters.spotify.com/pod/show/boxy5/episodes/-------2-e3n8vvu", context: "חיים אתגר • אבא (כמעט) מושלם • חיים אתגר • מראיין את צביקה הדר על חיות המחמד בביתו, פרק 2", start: 126.8, file: "assets/cameos/G31.mp3", duration: 1.17 }, { id: "G32", text: "תשמע, דסקסנו את זה ארוכות", credit: "103FM • אראל סג״ל", source: "https://103fm.cyberserve.co.il/programs/media.aspx?ZrqvnVq=IDDKDL&c41t4nzVQ=FJE&gntVQ=IDEG", context: "גיא לרר • 103FM • אראל סג״ל • על חלוקת התרומות שנאספו לצורך מענקים", start: 75.764, file: "assets/cameos/G32.mp3", duration: 1.66 }, { id: "G33", text: "מה אתם שומעים?", credit: "חדשות 12 • אחד ביום", source: "https://omny.fm/shows/ehadbeyom/04f0b9a6-c0bb-47fc-871b-b09d017b1219", context: "דני קושמרו • חדשות 12 • אחד ביום • על שאלות בזמן שידור לעדים לאירועי 7 באוקטובר", start: 460.737, file: "assets/cameos/G33.mp3", duration: 0.87 }, { id: "G35", text: "אומרים רבותיי", credit: "חדשות 12 • אחד ביום", source: "https://omny.fm/shows/ehadbeyom/206bf018-247c-4d01-b8b5-b135014b39eb", context: "מנחם הורוביץ • חדשות 12 • אחד ביום • על השיבה לקריית שמונה", start: 449.412, file: "assets/cameos/G35.mp3", duration: 0.959 }, { id: "G37", text: "הרבה, הרבה, הרבה שתייה", credit: "וואלה סלבס, ריאיון רחוב", source: "https://celebs.walla.co.il/item/3039930", context: "עדן בן זקן • וואלה סלבס, ריאיון רחוב • עדן בן זקן מדברת על הצעת הנישואים", start: 17.63, file: "assets/cameos/G37.mp3", duration: 1.72 }, { id: "G38", text: "יש ביקורות על כל דבר", credit: "ישראל היום, סויסה + 1 עם ערן סויסה", source: "https://omny.fm/shows/swisaplusone/d19dd7f3-daa0-4747-97be-b2ba00c6494a", context: "נועה קירל • ישראל היום, סויסה + 1 עם ערן סויסה • נועה קירל אצל ערן סויסה", start: 307.2, file: "assets/cameos/G38.mp3", duration: 1.356 }, { id: "G39", text: "היה איזה נתק בתקשורת", credit: "וואלה! תרבות • ועדת תרבות", source: "https://e.walla.co.il/item/3566031", context: "סטטיק • וואלה! תרבות • ועדת תרבות • על התקשורת עם הצוות האמריקאי, 14.3.2023", start: 715.198, file: "assets/cameos/G39.mp3", duration: 0.98 }, { id: "G40", text: "מה נראה לך, באתי לעשות פה?", credit: "ynet • רן בוקר, ריאיון עם רעות ברזילי", source: "https://www.ynet.co.il/articles/0%2C7340%2CL-5602193%2C00.html", context: "דנה אינטרנשיונל • ynet • רן בוקר, ריאיון עם רעות ברזילי • בשיחה עם כתבת חדשות קשת, 3.10.2019", start: 23.896, file: "assets/cameos/G40.mp3", duration: 1.345 }, { id: "G41", text: "וזה פתח לי עולם שלם.", credit: "הקלט כסדרה • mako", source: "https://omny.fm/shows/mako/5a38348b-7c70-48a3-a1ee-aea50103d5bb", context: "אדיר מילר • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 173.445, file: "assets/cameos/G41.mp3", duration: 1.7 }, { id: "G42", text: "תרגיע.", credit: "הקלט כסדרה • mako", source: "https://omny.fm/shows/mako/3fbd02cb-d31d-449c-80eb-aed90044ed97", context: "שלום אסייג • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 977.453, file: "assets/cameos/G42.mp3", duration: 0.399 }, { id: "G43", text: "Really?", credit: "StandUp4Israel עם שחר חסון ויוחאי ספונדר", source: "https://omny.fm/shows/standup4israel/lior-suchard-ez", context: "שחר חסון • StandUp4Israel עם שחר חסון ויוחאי ספונדר • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 171.3, file: "assets/cameos/G43.mp3", duration: 0.482 }, { id: "G44", text: "היה משהו פיצי וזה...", credit: "אינטימי עם רפי רשף • קשת", source: "https://omny.fm/shows/intimi/a4f2df75-5190-4509-9b2b-ae480165f942", context: "שני כהן • אינטימי עם רפי רשף • קשת • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 172.103, file: "assets/cameos/G44.mp3", duration: 2.032 }, { id: "G45", text: "באמת אין חוקים בזה.", credit: "מחוץ לפריים עם רן בוקר • ynet", source: "https://omny.fm/shows/ranbo/708a9d0e-1155-4ff4-8fc2-aff80082aa28", context: "אנה זק • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 419.96, file: "assets/cameos/G45.mp3", duration: 1.029 }, { id: "G46", text: "אולי, אולי לא יודעת, אולי נפלט לי.", credit: "שניים עד ארבע • 103FM", source: "https://omny.fm/shows/103fm-2-4/8-2026", context: "מרגלית צנעני • שניים עד ארבע • 103FM • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 216.845, file: "assets/cameos/G46.mp3", duration: 1.61 }, { id: "G47", text: "[צחוק]", credit: "אחד על אחד עם אסף ליברמן • כאן", source: "https://omny.fm/shows/1-1-one-plus-one-with-asaf-liberman/108-1-1", context: "נינט טייב • אחד על אחד עם אסף ליברמן • כאן • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 177.725, file: "assets/cameos/G47.mp3", duration: 2 }, { id: "G48", text: "כל המדינה בית משוגעים.", credit: "מחוץ לפריים עם רן בוקר • ynet", source: "https://omny.fm/shows/ranboker/2fded267-d113-4be2-9e2b-af0a00e107cc", context: "צביקה הדר • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 302.42, file: "assets/cameos/G48.mp3", duration: 1.63 }, { id: "G49", text: "אני לא אקורדיון.", credit: "אנה מחפשת חברים", source: "https://omny.fm/shows/anna/0569edfe-8752-4899-a435-aea400c43611", context: "מירי מסיקה • אנה מחפשת חברים • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 273.332, file: "assets/cameos/G49.mp3", duration: 1.023 }, { id: "G50", text: "לא רצו אותי.", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/eb672cba-c416-43a4-8ba3-b1bd00d95977", context: "יובל שם טוב • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 167.425, file: "assets/cameos/G50.mp3", duration: 0.85 }, { id: "X01", text: "אלא להפך, לשמוח", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/b8fcf451-6c14-4159-a90b-b06700e7294e", context: "טל מוסרי • ynet, מחוץ לפריים עם רן בוקר • טל מוסרי: ״הייתי עם מאבטח אחרי שעזבתי את ערוץ הילדים. פחד אלוהים״", start: 304.72, file: "assets/cameos/X01.mp3", duration: 1.38 }, { id: "X02g", text: "ראבק!", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", context: "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1220.575, file: "assets/cameos/X02g.mp3", duration: 0.62 }, { id: "X02h", text: "מה זה?!", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", context: "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1231.025, file: "assets/cameos/X02h.mp3", duration: 0.494 }, { id: "X03", text: "It was very kind of weird.", credit: "MYX • MYXclusive Interview, 2004 • Internet Archive", source: "https://archive.org/details/myxclusive-interview-britney-spears-2004", context: "בריטני ספירס • MYX • MYXclusive Interview, 2004 • Internet Archive • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 62.082, file: "assets/cameos/X03.mp3", duration: 0.993 }, { id: "funeral", text: "", duration: 5 }, { id: "soil", text: "", duration: 1.2 }, { id: "spring", text: "", duration: 1.1 }, { id: "wedding", text: "", duration: 2 }, { id: "clinic", text: "", duration: 1.5 }, { id: "ghost", text: "", duration: 2.4 }, { id: "story1", text: "הגיע החשבון. אלון העדיף למות.", duration: 2.572, folder: "plot" }, { id: "story2", text: "אמא פתחה לו את הטלפון. הלך עליו.", duration: 2.688, folder: "plot" }, { id: "story3", text: "איפה הבורקס? אנחנו פה מהבוקר!", duration: 2.548, folder: "plot" }, { id: "story4", text: "פרצוף חדש, אותו מינוס.", duration: 1.975, folder: "plot" }, { id: "story5", text: "מי משלם על החרא הזה?", duration: 2.038, folder: "plot" }, { id: "story6", text: "אמא שלחה לב. תברחו.", duration: 2.07, folder: "plot" }, { id: "story7", text: "המנוח נתפס גונב מהסופר.", duration: 2.138, folder: "plot" }, { id: "story8", text: "מי הזמין את המת לחתונה?", duration: 2.033, folder: "plot" }, { id: "story9", text: "גם בגיהינום משלמים ועד בית.", duration: 2.377, folder: "plot" }, { id: "story10", text: "מזל טוב אלון! הטיפ עליך.", duration: 2.338, folder: "plot" }, { id: "zfirst", text: "זיו, בעלו של אלון, מסר בתגובה.", duration: 2.922, folder: "zivvo" }, { id: "zmid", text: "זיו מצא את המנוח מחובר בווטסאפ.", duration: 2.816, folder: "zivvo" }, { id: "zbig", text: "זיו שילם. בכרטיס המשותף!", duration: 2.705, folder: "zivvo" }, { id: "zend", text: "אלון, זיו אוהב אותך. גם בתשלומים.", duration: 3.486, folder: "zivvo" }, { id: "crumbs", duration: 1.8, text: "", folder: "comedy" }, { id: "cash", duration: 0.85, text: "", folder: "comedy" }, { id: "honk", duration: 0.7, text: "", folder: "comedy" }, { id: "zcut1", text: "אני זיו, בעלו של המנוח. הוא ביקש שאבכה רק אחרי שמוודאים שיש חניה.", duration: 6.72, folder: "confession" }, { id: "zcut2", text: "רגע, אמא שלו בפנים. אם היא רואה מה שמור תחת ״בדיקות דם״, קוברים גם אותי.", duration: 6.93, folder: "confession" }, { id: "zcut3", text: "בקושי סגרו את הקבר, וכבר קיבלתי הודעה מאלון. תשמור לי שניים מהפינה.", duration: 6.95, folder: "confession" }, { id: "zcut4", text: "עקבתי אחרי הפירורים עד איסטנבול. הוא שילם על אף חדש בצ׳קים מהשבעה.", duration: 7, folder: "confession" }, { id: "zcut5", text: "ביקשתי דקת דומייה. אחרי ארבע שניות קיבלתי טלפון. תבוא לקחת את בעלך, הוא מפריע.", duration: 6.84, folder: "confession" }, { id: "zcut6", text: "אמא שלו כתבה לי ״תיהנו״. בלי סימן קריאה. אני אורז תיק ובורח מהארץ.", duration: 6.81, folder: "confession" }, { id: "zcut7", text: "המניאק נעלם לשבוע. את מי הוא שם כאיש קשר בקופה העצמית? את האלמן שלו.", duration: 7.46, folder: "confession" }, { id: "zcut8", text: "הוא נשבע שזה מישהו שדומה לו. כפרה, יש לנו מגנט שלך מחזיק את הזר של עצמך.", duration: 6.87, folder: "confession" }, { id: "zcut9", text: "עשינו סיאנס. שאלתי אם הוא איתי. הכוס זזה עד הכיור. גם בתור רוח הוא משאיר לי כלים.", duration: 7.01, folder: "confession" }, { id: "zcut10", text: "שישים ושישה אלונים, ורק אחד השאיר לי פתק. חיים שלי, תחזיק לי שנייה את הארנק.", duration: 7.01, folder: "confession" }, { id: "cutaway1", text: "רגע לפני שכיסו אותו, הטלפון של אלון נפתח בזיהוי פנים. אמא לקחה אותו. עכשיו הוא באמת מת.", duration: 7.25, folder: "script" }, { id: "cutaway2", text: "בתיקייה הסודית אמא מצאה סרטון של אלון, מזמין מגשי אירוח לשבעה של עצמו.", duration: 7.15, folder: "script" }, { id: "cutaway3", text: "זיו נתן ביס בבורקס. בפנים היה כרטיס טיסה לאיסטנבול. על שם המנוח.", duration: 7.44, folder: "script" }, { id: "cutaway4", text: "בביקורת הדרכונים היו לאלון שני אפים ושום הסבר. הוקמה ועדת חקירה.", duration: 7.38, folder: "script" }, { id: "cutaway5", text: "הדיון נסגר מחוסר ראיות. ואז הגיעה הודעה אחת מאמא. כולם חזרו לשבת.", duration: 7.09, folder: "script" }, { id: "cutaway6", text: "להודעה צורפה קבלה מהסופר. אלון קנה נר נשמה, וצבר נקודות במועדון.", duration: 6.98, folder: "script" }, { id: "cutaway7", text: "המצלמות תפסו אותו יוצא עם זר פרחים. זיו עקב אחריו עד אולם אירועים.", duration: 7.14, folder: "script" }, { id: "cutaway8", text: "על גב המגנט נכתב, אם אתם רוצים לדבר איתי, תביאו כוס ותכבו את האור.", duration: 7.26, folder: "script" }, { id: "cutaway9", text: "הכוס זזה לבד וכתבה, אני כאן. ואז נשמעו שישים ושש דפיקות בדלת.", duration: 7.32, folder: "script" }, { id: "cutaway10", text: "בסוף כולם הגיעו ליום ההולדת. זיו ביקש חשבון. אלון, אפילו אל תחשוב על זה.", duration: 7.28, folder: "script" }, { id: "premiere", text: "יום הולדת לאלון. זיו הזמין את כולם למסעדה. המלצר הביא חשבון. אלון ביקש לחלק. לשניים? לא. לעולם הזה ולעולם הבא. האמבולנס טס לבית החולים. אתם שומעים את זה? הפגנה. כל מי ששילם על אלון אי פעם, הגיע. המשטרה ספרה עשרים אלף איש. זיו אומר שזה רק השולחן שלהם. במיון חתכו לו את החולצה. זיו ביקש שישמרו את הפתק להחלפה. אין דופק. רגע. לזיו יש רעיון אחרון. אלון! על חשבון הבית! טיפ לא כלול. הלך. זיו בטוח שאלון מזייף. הוא צריך אתכם כדי להוכיח את זה. עשרה פרקים. אחד על העכבר. כל השאר מומחים בדיעבד. קוראים את ההוראות, וכשמוכנים לוחצים על ״התחל משחק״. ועכשיו, שקט בבקשה. המנוח מקליט הודעה קולית.", duration: 61.33, folder: "script" }, { id: "road", text: "", duration: 14, folder: "script" }, { id: "ward", text: "", duration: 16, folder: "script" }];
+  var define_EXTRAS_default = [{ id: "t_lottery", text: "", duration: 1.9 }, { id: "t_win", text: "", duration: 0.9 }, { id: "t_hit", text: "", duration: 0.65 }, { id: "t_miss", text: "", duration: 0.65 }, { id: "t_laugh", text: "", duration: 1 }, { id: "t_goat", text: "", duration: 0.55 }, { id: "t_scratch", text: "", duration: 0.55 }, { id: "t_parliament", text: "", duration: 1.1 }, { id: "t_applause", text: "", duration: 1 }, { id: "v1", text: "מי מתנדב לזה?", duration: 1.068 }, { id: "v2", text: "ההגרלה מכורה!", duration: 1.288 }, { id: "v3", text: "איזה אסון מפואר!", duration: 1.458 }, { id: "v4", text: "תכף חוזרים. הוא פחות.", duration: 1.578 }, { id: "v5", text: "שחררו את הגופה!", duration: 1.238 }, { id: "v6", text: "זאת הייתה שאלה רטורית!", duration: 1.518 }, { id: "v7", text: "זה עשה לי נזק מוחי.", duration: 1.468 }, { id: "v8", text: "מי הזמין אמבולנס בלי גלוטן?", duration: 2.161 }, { id: "G21", file: "assets/voices/G21.mp3", text: "אני מכירה את השיטה שלך!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.265, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • בתגובה למירב בן ארי. לקראת הסוף נשמע גם יו״ר הוועדה.", archive: "https://vod-progressive.ynethd.com/0626/gotlib_to_ben_ari_1080p.mp4", start: 10.885 }, { id: "G23", file: "assets/voices/G23.mp3", text: "זה המפתח", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.28, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 17.67 }, { id: "G22", file: "assets/voices/G22.mp3", text: "חזקים בדיבורים!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.635, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 153.46 }, { id: "G25", file: "assets/voices/G25.mp3", text: "אה, אה, סליחה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.28, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • הערה של יו״ר הישיבה בנוגע לכללי הפנייה.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 5.4 }, { id: "G22b", file: "assets/voices/G22b.mp3", text: "ומה קרה? הוא נפל!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.644, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 135.94 }, { id: "G22c", file: "assets/voices/G22c.mp3", text: "בוא, בוא תשמע את מה שיש לי להגיד לך!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.36, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • פנייה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 129.673 }, { id: "G21b", file: "assets/voices/G21b.mp3", text: "אני מכירה ערסים!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.295, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • בתגובה למירב בן ארי, שנשמעת ברקע.", archive: "https://vod-progressive.ynethd.com/0626/gotlib_to_ben_ari_1080p.mp4", start: 18.455 }, { id: "G23b", file: "assets/voices/G23b.mp3", text: "יש שינויים בדרך, יש הפתעות.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.43, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • הערה על נוסח הנאום בפתח דבריו.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 14.357 }, { id: "G23c", file: "assets/voices/G23c.mp3", text: "יש לי שאלה אחת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.31, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • פתיח לשאלה שהפנה לממשלה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 20.8 }, { id: "G25b", file: "assets/voices/G25b.mp3", text: "יאללה, יאללה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.555, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לנואם לאחר קריאה שלישית לסדר.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 76.474 }, { id: "G26", file: "assets/voices/G26.mp3", text: "אני מאוד שמחה להיות פה.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.226, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • ברכת פתיחה לוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5071.56 }, { id: "G34", file: "assets/voices/G34.mp3", text: "שלום", credit: "ארכיון הבית הלבן • נחלת הכלל", source: "https://obamawhitehouse.archives.gov/photos-and-video/video/interview-president-yonit-levi-israeli-tv", license: "https://obamawhitehouse.archives.gov/copyright", duration: 0.432, context: "יונית לוי • פנייה בעברית בפתיחת ראיון עם נשיא ארצות הברית • 13.07.2010 • Public Domain", archive: "https://obamawhitehouse.archives.gov/videos/2010/July/071310_IsraeliTV.mp3", start: 2.841 }, { id: "G21c", file: "assets/voices/G21c.mp3", text: "אני רוצה להבין!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.014, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • במהלך הדיון בבקשת החסינות.", archive: "https://vod-progressive.ynethd.com/0626/0906261004_gotlib_vaadanew_1080p.mp4", start: 14.414 }, { id: "G21d", file: "assets/voices/G21d.mp3", text: "מה חשבת לעצמך?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.189, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • במהלך הדיון בבקשת החסינות.", archive: "https://vod-progressive.ynethd.com/0626/0906261004_gotlib_vaadanew_1080p.mp4", start: 18.017 }, { id: "G22d", file: "assets/voices/G22d.mp3", text: "באמת משעמם לו.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.4, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 134.21 }, { id: "G22e", file: "assets/voices/G22e.mp3", text: "מה הוא עושה?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.861, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 139.538 }, { id: "G22f", file: "assets/voices/G22f.mp3", text: "הדברן הגדול!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.293, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 149.587 }, { id: "G22g", file: "assets/voices/G22g.mp3", text: "רק לדבר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.057, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 152.3 }, { id: "G23d", file: "assets/voices/G23d.mp3", text: "יש דבר כזה?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.06, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 44.891 }, { id: "G23e", file: "assets/voices/G23e.mp3", text: "אני לא מכיר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.08, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 49.8 }, { id: "G23f", file: "assets/voices/G23f.mp3", text: "בוא נמתן את הוויכוח.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.826, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 70.785 }, { id: "G23g", file: "assets/voices/G23g.mp3", text: "לפני כמה עשרות שנים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.847, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 96.974 }, { id: "G23h", file: "assets/voices/G23h.mp3", text: "לא רומסים ולא נרמסים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.863, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 117.897 }, { id: "G23i", file: "assets/voices/G23i.mp3", text: "מבחינה משפטית!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.46, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 130.25 }, { id: "G23j", file: "assets/voices/G23j.mp3", text: "אני אעשה זאת, כי זה דרוש.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.71, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 133.24 }, { id: "G23k", file: "assets/voices/G23k.mp3", text: "איך הצלחתם?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.49, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 27.95 }, { id: "G23l", file: "assets/voices/G23l.mp3", text: "בזמן כל כך קצר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.02, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 30.56 }, { id: "G23m", file: "assets/voices/G23m.mp3", text: "לקלקל כל כך מהר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.93, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 82.06 }, { id: "G23n", file: "assets/voices/G23n.mp3", text: "ומה עשיתם אתם?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.967, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 133.79 }, { id: "G23o", file: "assets/voices/G23o.mp3", text: "אדוני היושב ראש.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.637, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 0.24 }, { id: "G23p", file: "assets/voices/G23p.mp3", text: "ידידיי חברי הכנסת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.657, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 4.403 }, { id: "G23q", file: "assets/voices/G23q.mp3", text: "פי מאה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.879, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 165.689 }, { id: "G23r", file: "assets/voices/G23r.mp3", text: "למען השם!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.507, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 181.03 }, { id: "G23s", file: "assets/voices/G23s.mp3", text: "מה אתם עושים?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.998, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 182.679 }, { id: "G23t", file: "assets/voices/G23t.mp3", text: "והתשובה היא...", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.408, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 211.756 }, { id: "G23u", file: "assets/voices/G23u.mp3", text: "אתם לא עושים כלום!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.446, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 213.394 }, { id: "G23v", file: "assets/voices/G23v.mp3", text: "בלימה רכה.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.608, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 220.378 }, { id: "G25c", file: "assets/voices/G25c.mp3", text: "מקובל לומר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.307, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 7.762 }, { id: "G25d", file: "assets/voices/G25d.mp3", text: "והוא נקרא שלוש פעמים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.612, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 168.264 }, { id: "G25e", file: "assets/voices/G25e.mp3", text: "אני מבקש להוציא אותו מהאולם.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.32, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 161.1 }, { id: "G25f", file: "assets/voices/G25f.mp3", text: "פעם שלישית!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.764, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 73.966 }, { id: "G26b", file: "assets/voices/G26b.mp3", text: "סוף סוף!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.942, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5096.478 }, { id: "G26c", file: "assets/voices/G26c.mp3", text: "הגעתי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.812, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5099.027 }, { id: "G26d", file: "assets/voices/G26d.mp3", text: "החתימו אותי על הטופס.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.37, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5100.82 }, { id: "G26e", file: "assets/voices/G26e.mp3", text: "כלום ושום דבר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.119, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5122.99 }, { id: "G26f", file: "assets/voices/G26f.mp3", text: "וצילמתי לסטורי שלי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.279, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5129.871 }, { id: "G26g", file: "assets/voices/G26g.mp3", text: "אני משפיענית רשת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.037, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5131.131 }, { id: "G26h", file: "assets/voices/G26h.mp3", text: "וכולם רשמו לי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.019, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5134.406 }, { id: "G26i", file: "assets/voices/G26i.mp3", text: "איך את מקפלת את הרגליים?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.659, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5135.416 }, { id: "G26j", file: "assets/voices/G26j.mp3", text: "וכולם היו בהלם.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.878, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5140.166 }, { id: "X02", file: "assets/pinto/X02.mp3", text: "בוא נראה אם אתה חי או מת.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.08, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 566.62 }, { id: "X02b", file: "assets/pinto/X02b.mp3", text: "מה, מה הלוז?", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.735, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 569.055 }, { id: "X02c", file: "assets/pinto/X02c.mp3", text: "לעולם לא.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.752, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 528.3 }, { id: "X02d", file: "assets/pinto/X02d.mp3", text: "אין לי דוד עשיר שיביא לי כספים.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.72602, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1841.679 }, { id: "X02e", file: "assets/pinto/X02e.mp3", text: "אין לי כלום.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.549, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1843.455 }, { id: "X02f", file: "assets/pinto/X02f.mp3", text: "אלוהים דואג לכולם.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.052, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1846.36 }, { id: "G36", file: "assets/einat/G36.mp3", text: "אני מתה!", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.109, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הופעה בנעליים קטנות ממידתה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3055.423, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "c5dc2fb4038566bfe32c5de2249cd18f583988d97cceecf1e8314946676bb566" }, { id: "G36b", file: "assets/einat/G36b.mp3", text: "מכינה בצק.", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.68, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הכנת בצק ופעילויות אחרות בלילה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 2742.601, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "69f55ebc12ecef810723a8e20c554b4f602e39656f3542a485addc9c06259f15" }, { id: "G36c", file: "assets/einat/G36c.mp3", text: "יאללה בלגן!", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.052, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מתארת צד רציני בדמותה לצד הדימוי של מי שעושה שמח.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3475.004, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "0c173198dbeeab9502cef1bcb612f0584a55d42acc0589abf172f1690665dfc3" }, { id: "G36d", file: "assets/einat/G36d.mp3", text: "קטן קטן.", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 0.997, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הופעה בנעליים קטנות ממידתה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3051.563, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "83fa0931ced5132c395272a42a4dc7d33f2ced41da139ceab1467eb94f67ae16" }, { id: "G36e", file: "assets/burekas/G36e.mp3", video: "assets/burekas/G36e.webm", text: "תפוח אדמה או גבינה? מה אתה אומר?", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 2.58, start: 0.43 }, { id: "G36f", file: "assets/burekas/G36f.mp3", video: "assets/burekas/G36f.webm", text: "מי רוצה בורקס?", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 1.657, start: 14.58 }, { id: "G36g", file: "assets/burekas/G36g.mp3", video: "assets/burekas/G36g.webm", text: "לא יכול להיות.", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 1.264, start: 21.88 }, { id: "G36h", file: "assets/burekas/G36h.mp3", video: "assets/burekas/G36h.webm", text: "[שיעול וצחוק]", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 2.84, start: 23.91 }, { id: "G01", text: "ואז קניתי את הספר", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/bc30e02f-755a-4aa8-9737-b10a008aff58", context: "ארז טל • ynet, מחוץ לפריים עם רן בוקר • ״לבכות זה לא לעשות את העבודה״: ארז טל על מלחמה וטלוויזיה", start: 301.08, file: "assets/cameos/G01.mp3", duration: 1.07 }, { id: "G02", text: "אל תעשה בעיות כלכליות במאפייה", credit: "mako, הקלט כסדרה", source: "https://omny.fm/shows/mako/591df1c8-aa9e-4530-9cc7-b07200c376eb", context: "אסי עזר • mako, הקלט כסדרה • אסי עזר (להיות איתה)", start: 305.19, file: "assets/cameos/G02.mp3", duration: 1.6 }, { id: "G03", text: "זה נשמע פחות סביר", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/3d4ee2d9-13db-4099-b734-af8f00bfc2ae", context: 'רותם סלע • ynet, מחוץ לפריים עם רן בוקר • מאחורי הקלעים עם רותם סלע: "להיות מנחה לא הייתה שאיפת חיי"', start: 312.91, file: "assets/cameos/G03.mp3", duration: 1.21 }, { id: "G04", text: "ויום אחד", credit: "מגזין מעריב", source: "https://omny.fm/shows/magazinemaariv/9505bc2a-c433-44c2-9602-b35100790cfb", context: "צדי צרפתי • מגזין מעריב • צדי צרפתי בריאיון חשוף מאי פעם", start: 308.72, file: "assets/cameos/G04.mp3", duration: 0.764 }, { id: "G05", text: "אני רוצה עוד", credit: "המעבדה להגשמת חלומות עם יובל אברמוביץ׳", source: "https://omny.fm/shows/audioteryabram/088", context: "מיכל ינאי • המעבדה להגשמת חלומות עם יובל אברמוביץ׳ • הרשימה של מיכל ינאי", start: 301.56, file: "assets/cameos/G05.mp3", duration: 1.26 }, { id: "G06", text: "לא היה דבר כזה מלוכלך", credit: "רדיו תל אביב 102FM, תכנית הספורט של ישראל", source: "https://www.102fm.co.il/sport/312050", context: "אופירה אסייג • רדיו תל אביב 102FM, תכנית הספורט של ישראל • לי נוף גזית, ONE עם הפרטים על המשבר בין בעלי מכבי ת''א רקאנטי ופדרמן והאם מישהו יזוז הצידה וימכור את חלקו, יום רביעי, 05 במרץ, 2025", start: 74.453, file: "assets/cameos/G06.mp3", duration: 2.11 }, { id: "G07", text: "איזה שקר?", credit: "103FM, סג״ל וברקו", source: "https://omny.fm/shows/103fmerelsegal/33dc0406-9aba-47c0-8fdd-b52e00a7836b", context: "אייל ברקוביץ׳ • 103FM, סג״ל וברקו • אוהדי הכדורגל ירדו לאיילון?", start: 120.575, file: "assets/cameos/G07.mp3", duration: 0.736 }, { id: "G08", text: "אני לא מאמינה בזה", credit: "ynet, הברזייה עם בר זגה", source: "https://omny.fm/shows/barzaga/100", context: "מעיין אדם • ynet, הברזייה עם בר זגה • מעיין אדם: מציעים 100 אלף שקל בחודש, מי לא תיקח? אני לא לוקחת", start: 306.86, file: "assets/cameos/G08.mp3", duration: 1.22 }, { id: "G09", text: "ואיך אני יודעת את זה?", credit: "ynet, הברזייה עם בר זגה", source: "https://omny.fm/shows/barzaga/2dedb828-78fe-4bd8-a1d9-b35f006e284c", context: 'אביבית בר זוהר • ynet, הברזייה עם בר זגה • אביבית בר זוהר: "לא קל להפיל שני תינוקות. ועדיין אני אומרת תודה לקדוש ברוך הוא. יודעת שמחכה לי משהו מדהים"', start: 318.45, file: "assets/cameos/G09.mp3", duration: 1.4 }, { id: "G10", text: "אני אשאל אותך", credit: "הארץ, 25 שעות ביממה עם רותי רודנר", source: "https://omny.fm/shows/25hrs/8-mixdown-1", context: "גיא פינס • הארץ, 25 שעות ביממה עם רותי רודנר • גיא פינס בודק אם רותי רודנר באמת עומדת בזמנים | פרק 8", start: 534.925, file: "assets/cameos/G10.mp3", duration: 1.44 }, { id: "G11", text: "פעם אחת! פעם אחת!", credit: "לשבת לקחת • נדב בורנשטיין וכפיר ארביב", source: "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e30icrc", context: "ישראל אהרוני, חלק א׳ | לשבת לקחת", start: 938.656, file: "assets/cameos/G11.mp3", duration: 1.964 }, { id: "G12", text: "למשל, יש שמה צ׳ורבה.", credit: "לשבת לקחת • נדב בורנשטיין וכפיר ארביב", source: "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e3f5lkv", context: "חיים כהן (״יפו תל אביב״), חלק א׳ | לשבת לקחת", start: 880.6, file: "assets/cameos/G12.mp3", duration: 1.87 }, { id: "G13", text: "אני זכיתי!", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/7b9e1b0a-07f2-4509-a346-b11500e98e8b", context: "מיכל אנסקי • הברזייה עם בר זגה", start: 182.448, file: "assets/cameos/G13.mp3", duration: 0.637 }, { id: "G14", text: "אז אתה מבין שאסור לך לשנות כלום", credit: "כאן, בין השמשות עם דב אלבוים", source: "https://podcasts.apple.com/il/podcast/%D7%A4%D7%A8%D7%A9%D7%AA-%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A2%D7%9D-%D7%90%D7%99%D7%99%D7%9C-%D7%A9%D7%A0%D7%99/id1309121036?i=1000401760026&uo=4", context: "אייל שני • כאן, בין השמשות • פרשת תולדות | עם אייל שני", start: 301.506, file: "assets/cameos/G14.mp3", duration: 2.343 }, { id: "G15", text: "רק סרטוני אוכל.", credit: "mako • Eats", source: "https://omny.fm/shows/eatsmako/e629f8a1-59e6-47ae-8a9e-b466001586ce", context: "קרין גורן • mako Eats עם ריטה גולדשטיין", start: 199.992, file: "assets/cameos/G15.mp3", duration: 1.13 }, { id: "G16", text: "מה אתה קורא פה?", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/29bar1", context: "מיקי בוגנים • הברזייה עם בר זגה", start: 1228.806, file: "assets/cameos/G16.mp3", duration: 0.936 }, { id: "G17", text: "רציתי שזה כבר יקרה.", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/barzaga145", context: "פנינה רוזנבלום • הברזייה עם בר זגה", start: 190.339, file: "assets/cameos/G17.mp3", duration: 1.513 }, { id: "G18", text: "לאן אתה רוצה לחלץ אותי?", credit: "ישראל היום • סויסה + 1", source: "https://omny.fm/shows/swisaplusone/c88ac7dc-ce8b-428c-afe3-b30f0071d21a", context: "ניקול ראידמן • סויסה + 1 • ערן סויסה", start: 191.945, file: "assets/cameos/G18.mp3", duration: 1.274 }, { id: "G19", text: "What can we do to help?", credit: "National Geographic • The Making Of, episode 24", source: "https://omny.fm/shows/national-geographic-consider-this/episode-24-impact-with-gal-gadot-behind-the-scenes", context: "גל גדות • National Geographic • The Making Of, episode 24 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 242.24, file: "assets/cameos/G19.mp3", duration: 1.495 }, { id: "G20", text: "תרגיע, תרגיע, תרגיע!", credit: "הורים. ילדים. יחסים • מיכל דליות ושרון פאר", source: "https://podcasters.spotify.com/pod/show/sharon6632/episodes/32---e26k859", context: "יעל בר זוהר • הורים. ילדים. יחסים • מיכל דליות ושרון פאר • פרק 32, מספרת איך הרגיעה את בנה אחרי שחש צורך להגן על אחיו", start: 1862.95, file: "assets/cameos/G20.mp3", duration: 1.332 }, { id: "G24", text: "פסיכולוגית!", credit: "וואלה חדשות • ההקלטה משנת 2009", source: "https://www.walla.co.il/news/israel/3130767", context: "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 57.426, file: "assets/cameos/G24.mp3", duration: 1.939 }, { id: "G24b", text: "זהו!", credit: "וואלה חדשות • ההקלטה משנת 2009", source: "https://www.walla.co.il/news/israel/3130767", context: "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 61.065, file: "assets/cameos/G24b.mp3", duration: 0.638 }, { id: "G26k", text: "לא, בחיים לא.", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/44feaa91-2417-4a8d-ac78-b052011152f2", context: "עינב בובליל • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1260.39, file: "assets/cameos/G26k.mp3", duration: 1.17 }, { id: "G27", text: "מאוד אמוציונלי", credit: "ynet • מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/31f486f8-c8cb-42ad-80bf-b07500f7af2e", context: "אילנית לוי • ynet • מחוץ לפריים עם רן בוקר • על החשיפה המשפחתית לצילומים", start: 458.498, file: "assets/cameos/G27.mp3", duration: 1.13 }, { id: "G28", text: "יש לי מטוס פרטי", credit: "מה קשור עושים פודקאסט", source: "https://podcasters.spotify.com/pod/show/-82377/episodes/--e2ek1l0", context: "נסרין קדרי • מה קשור עושים פודקאסט • סיפור על הצעת טיסה לחו״ל", start: 1627.674, file: "assets/cameos/G28.mp3", duration: 1.18 }, { id: "G29", text: "הם חייבים לדעת", credit: "סויסה + 1 • ערן סויסה", source: "https://omny.fm/shows/swisaplusone/7bf480c8-6aa1-4486-80ec-b27100dfdf79", context: "בר רפאלי • סויסה + 1 • ערן סויסה • על הורות משותפת", start: 793.688, file: "assets/cameos/G29.mp3", duration: 1.24 }, { id: "G30", text: "הוא שכנע אותי לרגע", credit: "קשת 12 • אינטימי עם רפי רשף", source: "https://omny.fm/shows/intimi/05f92b9d-3733-44a7-98a8-adf900e37dd6", context: "אילנה דיין • קשת 12 • אינטימי עם רפי רשף • תשובה על התמודדות עם ביקורת", start: 356.692, file: "assets/cameos/G30.mp3", duration: 1.256 }, { id: "G31", text: "נחשים מאיזה סוג?", credit: "אבא (כמעט) מושלם • חיים אתגר", source: "https://podcasters.spotify.com/pod/show/boxy5/episodes/-------2-e3n8vvu", context: "חיים אתגר • אבא (כמעט) מושלם • חיים אתגר • מראיין את צביקה הדר על חיות המחמד בביתו, פרק 2", start: 126.8, file: "assets/cameos/G31.mp3", duration: 1.17 }, { id: "G32", text: "תשמע, דסקסנו את זה ארוכות", credit: "103FM • אראל סג״ל", source: "https://103fm.cyberserve.co.il/programs/media.aspx?ZrqvnVq=IDDKDL&c41t4nzVQ=FJE&gntVQ=IDEG", context: "גיא לרר • 103FM • אראל סג״ל • על חלוקת התרומות שנאספו לצורך מענקים", start: 75.764, file: "assets/cameos/G32.mp3", duration: 1.66 }, { id: "G33", text: "מה אתם שומעים?", credit: "חדשות 12 • אחד ביום", source: "https://omny.fm/shows/ehadbeyom/04f0b9a6-c0bb-47fc-871b-b09d017b1219", context: "דני קושמרו • חדשות 12 • אחד ביום • על שאלות בזמן שידור לעדים לאירועי 7 באוקטובר", start: 460.737, file: "assets/cameos/G33.mp3", duration: 0.87 }, { id: "G35", text: "אומרים רבותיי", credit: "חדשות 12 • אחד ביום", source: "https://omny.fm/shows/ehadbeyom/206bf018-247c-4d01-b8b5-b135014b39eb", context: "מנחם הורוביץ • חדשות 12 • אחד ביום • על השיבה לקריית שמונה", start: 449.412, file: "assets/cameos/G35.mp3", duration: 0.959 }, { id: "G37", text: "הרבה, הרבה, הרבה שתייה", credit: "וואלה סלבס, ריאיון רחוב", source: "https://celebs.walla.co.il/item/3039930", context: "עדן בן זקן • וואלה סלבס, ריאיון רחוב • עדן בן זקן מדברת על הצעת הנישואים", start: 17.63, file: "assets/cameos/G37.mp3", duration: 1.72 }, { id: "G38", text: "יש ביקורות על כל דבר", credit: "ישראל היום, סויסה + 1 עם ערן סויסה", source: "https://omny.fm/shows/swisaplusone/d19dd7f3-daa0-4747-97be-b2ba00c6494a", context: "נועה קירל • ישראל היום, סויסה + 1 עם ערן סויסה • נועה קירל אצל ערן סויסה", start: 307.2, file: "assets/cameos/G38.mp3", duration: 1.356 }, { id: "G39", text: "היה איזה נתק בתקשורת", credit: "וואלה! תרבות • ועדת תרבות", source: "https://e.walla.co.il/item/3566031", context: "סטטיק • וואלה! תרבות • ועדת תרבות • על התקשורת עם הצוות האמריקאי, 14.3.2023", start: 715.198, file: "assets/cameos/G39.mp3", duration: 0.98 }, { id: "G40", text: "מה נראה לך, באתי לעשות פה?", credit: "ynet • רן בוקר, ריאיון עם רעות ברזילי", source: "https://www.ynet.co.il/articles/0%2C7340%2CL-5602193%2C00.html", context: "דנה אינטרנשיונל • ynet • רן בוקר, ריאיון עם רעות ברזילי • בשיחה עם כתבת חדשות קשת, 3.10.2019", start: 23.896, file: "assets/cameos/G40.mp3", duration: 1.345 }, { id: "G41", text: "וזה פתח לי עולם שלם.", credit: "הקלט כסדרה • mako", source: "https://omny.fm/shows/mako/5a38348b-7c70-48a3-a1ee-aea50103d5bb", context: "אדיר מילר • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 173.445, file: "assets/cameos/G41.mp3", duration: 1.7 }, { id: "G42", text: "תרגיע.", credit: "הקלט כסדרה • mako", source: "https://omny.fm/shows/mako/3fbd02cb-d31d-449c-80eb-aed90044ed97", context: "שלום אסייג • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 977.453, file: "assets/cameos/G42.mp3", duration: 0.399 }, { id: "G43", text: "Really?", credit: "StandUp4Israel עם שחר חסון ויוחאי ספונדר", source: "https://omny.fm/shows/standup4israel/lior-suchard-ez", context: "שחר חסון • StandUp4Israel עם שחר חסון ויוחאי ספונדר • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 171.3, file: "assets/cameos/G43.mp3", duration: 0.482 }, { id: "G44", text: "היה משהו פיצי וזה...", credit: "אינטימי עם רפי רשף • קשת", source: "https://omny.fm/shows/intimi/a4f2df75-5190-4509-9b2b-ae480165f942", context: "שני כהן • אינטימי עם רפי רשף • קשת • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 172.103, file: "assets/cameos/G44.mp3", duration: 2.032 }, { id: "G45", text: "באמת אין חוקים בזה.", credit: "מחוץ לפריים עם רן בוקר • ynet", source: "https://omny.fm/shows/ranbo/708a9d0e-1155-4ff4-8fc2-aff80082aa28", context: "אנה זק • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 419.96, file: "assets/cameos/G45.mp3", duration: 1.029 }, { id: "G46", text: "אולי, אולי לא יודעת, אולי נפלט לי.", credit: "שניים עד ארבע • 103FM", source: "https://omny.fm/shows/103fm-2-4/8-2026", context: "מרגלית צנעני • שניים עד ארבע • 103FM • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 216.845, file: "assets/cameos/G46.mp3", duration: 1.61 }, { id: "G47", text: "[צחוק]", credit: "אחד על אחד עם אסף ליברמן • כאן", source: "https://omny.fm/shows/1-1-one-plus-one-with-asaf-liberman/108-1-1", context: "נינט טייב • אחד על אחד עם אסף ליברמן • כאן • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 177.725, file: "assets/cameos/G47.mp3", duration: 2 }, { id: "G48", text: "כל המדינה בית משוגעים.", credit: "מחוץ לפריים עם רן בוקר • ynet", source: "https://omny.fm/shows/ranboker/2fded267-d113-4be2-9e2b-af0a00e107cc", context: "צביקה הדר • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 302.42, file: "assets/cameos/G48.mp3", duration: 1.63 }, { id: "G49", text: "אני לא אקורדיון.", credit: "אנה מחפשת חברים", source: "https://omny.fm/shows/anna/0569edfe-8752-4899-a435-aea400c43611", context: "מירי מסיקה • אנה מחפשת חברים • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 273.332, file: "assets/cameos/G49.mp3", duration: 1.023 }, { id: "G50", text: "לא רצו אותי.", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/eb672cba-c416-43a4-8ba3-b1bd00d95977", context: "יובל שם טוב • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 167.425, file: "assets/cameos/G50.mp3", duration: 0.85 }, { id: "X01", text: "אלא להפך, לשמוח", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/b8fcf451-6c14-4159-a90b-b06700e7294e", context: "טל מוסרי • ynet, מחוץ לפריים עם רן בוקר • טל מוסרי: ״הייתי עם מאבטח אחרי שעזבתי את ערוץ הילדים. פחד אלוהים״", start: 304.72, file: "assets/cameos/X01.mp3", duration: 1.38 }, { id: "X02g", text: "ראבק!", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", context: "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1220.575, file: "assets/cameos/X02g.mp3", duration: 0.62 }, { id: "X02h", text: "מה זה?!", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", context: "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1231.025, file: "assets/cameos/X02h.mp3", duration: 0.494 }, { id: "X03", text: "It was very kind of weird.", credit: "MYX • MYXclusive Interview, 2004 • Internet Archive", source: "https://archive.org/details/myxclusive-interview-britney-spears-2004", context: "בריטני ספירס • MYX • MYXclusive Interview, 2004 • Internet Archive • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 62.082, file: "assets/cameos/X03.mp3", duration: 0.993 }, { id: "funeral", text: "", duration: 5 }, { id: "soil", text: "", duration: 1.2 }, { id: "spring", text: "", duration: 1.1 }, { id: "wedding", text: "", duration: 2 }, { id: "clinic", text: "", duration: 1.5 }, { id: "ghost", text: "", duration: 2.4 }, { id: "story1", text: "הגיע החשבון. אלון העדיף למות.", duration: 2.572, folder: "plot" }, { id: "story2", text: "אמא פתחה לו את הטלפון. הלך עליו.", duration: 2.688, folder: "plot" }, { id: "story3", text: "איפה הבורקס? אנחנו פה מהבוקר!", duration: 2.548, folder: "plot" }, { id: "story4", text: "פרצוף חדש, אותו מינוס.", duration: 1.975, folder: "plot" }, { id: "story5", text: "מי משלם על החרא הזה?", duration: 2.038, folder: "plot" }, { id: "story6", text: "אמא שלחה לב. תברחו.", duration: 2.07, folder: "plot" }, { id: "story7", text: "המנוח נתפס גונב מהסופר.", duration: 2.138, folder: "plot" }, { id: "story8", text: "מי הזמין את המת לחתונה?", duration: 2.033, folder: "plot" }, { id: "story9", text: "גם בגיהינום משלמים ועד בית.", duration: 2.377, folder: "plot" }, { id: "story10", text: "מזל טוב אלון! הטיפ עליך.", duration: 2.338, folder: "plot" }, { id: "zfirst", text: "זיו, בעלו של אלון, מסר בתגובה.", duration: 2.922, folder: "zivvo" }, { id: "zmid", text: "זיו מצא את המנוח מחובר בווטסאפ.", duration: 2.816, folder: "zivvo" }, { id: "zbig", text: "זיו שילם. בכרטיס המשותף!", duration: 2.705, folder: "zivvo" }, { id: "zend", text: "אלון, זיו אוהב אותך. גם בתשלומים.", duration: 3.486, folder: "zivvo" }, { id: "crumbs", duration: 1.8, text: "", folder: "comedy" }, { id: "cash", duration: 0.85, text: "", folder: "comedy" }, { id: "honk", duration: 0.7, text: "", folder: "comedy" }, { id: "zcut1", text: "אני זיו, בעלו של המנוח. הוא ביקש שאבכה רק אחרי שמוודאים שיש חניה.", duration: 6.72, folder: "confession" }, { id: "zcut2", text: "רגע, אמא שלו בפנים. אם היא רואה מה שמור תחת ״בדיקות דם״, קוברים גם אותי.", duration: 6.93, folder: "confession" }, { id: "zcut3", text: "בקושי סגרו את הקבר, וכבר קיבלתי הודעה מאלון. תשמור לי שניים מהפינה.", duration: 6.95, folder: "confession" }, { id: "zcut4", text: "עקבתי אחרי הפירורים עד איסטנבול. הוא שילם על אף חדש בצ׳קים מהשבעה.", duration: 7, folder: "confession" }, { id: "zcut5", text: "ביקשתי דקת דומייה. אחרי ארבע שניות קיבלתי טלפון. תבוא לקחת את בעלך, הוא מפריע.", duration: 6.84, folder: "confession" }, { id: "zcut6", text: "אמא שלו כתבה לי ״תיהנו״. בלי סימן קריאה. אני אורז תיק ובורח מהארץ.", duration: 6.81, folder: "confession" }, { id: "zcut7", text: "המניאק נעלם לשבוע. את מי הוא שם כאיש קשר בקופה העצמית? את האלמן שלו.", duration: 7.46, folder: "confession" }, { id: "zcut8", text: "הוא נשבע שזה מישהו שדומה לו. כפרה, יש לנו מגנט שלך מחזיק את הזר של עצמך.", duration: 6.87, folder: "confession" }, { id: "zcut9", text: "עשינו סיאנס. שאלתי אם הוא איתי. הכוס זזה עד הכיור. גם בתור רוח הוא משאיר לי כלים.", duration: 7.01, folder: "confession" }, { id: "zcut10", text: "שישים ושישה אלונים, ורק אחד השאיר לי פתק. חיים שלי, תחזיק לי שנייה את הארנק.", duration: 7.01, folder: "confession" }, { id: "cutaway1", text: "רגע לפני שכיסו אותו, הטלפון של אלון נפתח בזיהוי פנים. אמא לקחה אותו. עכשיו הוא באמת מת.", duration: 7.25, folder: "script" }, { id: "cutaway2", text: "בתיקייה הסודית אמא מצאה סרטון של אלון, מזמין מגשי אירוח לשבעה של עצמו.", duration: 7.15, folder: "script" }, { id: "cutaway3", text: "זיו נתן ביס בבורקס. בפנים היה כרטיס טיסה לאיסטנבול. על שם המנוח.", duration: 7.44, folder: "script" }, { id: "cutaway4", text: "בביקורת הדרכונים היו לאלון שני אפים ושום הסבר. הוקמה ועדת חקירה.", duration: 7.38, folder: "script" }, { id: "cutaway5", text: "הדיון נסגר מחוסר ראיות. ואז הגיעה הודעה אחת מאמא. כולם חזרו לשבת.", duration: 7.09, folder: "script" }, { id: "cutaway6", text: "להודעה צורפה קבלה מהסופר. אלון קנה נר נשמה, וצבר נקודות במועדון.", duration: 6.98, folder: "script" }, { id: "cutaway7", text: "המצלמות תפסו אותו יוצא עם זר פרחים. זיו עקב אחריו עד אולם אירועים.", duration: 7.14, folder: "script" }, { id: "cutaway8", text: "על גב המגנט נכתב, אם אתם רוצים לדבר איתי, תביאו כוס ותכבו את האור.", duration: 7.26, folder: "script" }, { id: "cutaway9", text: "הכוס זזה לבד וכתבה, אני כאן. ואז נשמעו שישים ושש דפיקות בדלת.", duration: 7.32, folder: "script" }, { id: "cutaway10", text: "בסוף כולם הגיעו ליום ההולדת. זיו ביקש חשבון. אלון, אפילו אל תחשוב על זה.", duration: 7.28, folder: "script" }, { id: "premiere", text: "יום הולדת לאלון. זיו הזמין את כולם למסעדה. המלצר הביא חשבון. אלון ביקש לחלק. לשניים? לא. לעולם הזה ולעולם הבא. האמבולנס טס לבית החולים. אתם שומעים את זה? הפגנה. כל מי ששילם על אלון אי פעם, הגיע. המשטרה ספרה עשרים אלף איש. זיו אומר שזה רק השולחן שלהם. במיון חתכו לו את החולצה. זיו ביקש שישמרו את הפתק להחלפה. אין דופק. רגע. לזיו יש רעיון אחרון. אלון! על חשבון הבית! טיפ לא כלול. הלך. זיו בטוח שאלון מזייף. הוא צריך אתכם כדי להוכיח את זה. עשרה פרקים. אחד על העכבר. כל השאר מומחים בדיעבד. קוראים את ההוראות, וכשמוכנים לוחצים על ״התחל משחק״. ועכשיו, שקט בבקשה. המנוח מקליט הודעה קולית.", duration: 61.33, folder: "script" }, { id: "road", text: "", duration: 14, folder: "script" }, { id: "ward", text: "", duration: 16, folder: "script" }, { id: "line1", text: "שלום, הגעתם למחלקת החזרת נפטרים. מקומכם בתור הוא שישים ושבע. אם המנוח עומד לידכם, בבקשה תושיבו אותו. זה יוצר פה אי נעימות.", duration: 10.11, captions: [{ start: 0, end: 4.63, text: "שלום, הגעתם למחלקת החזרת נפטרים. מקומכם בתור הוא שישים ושבע." }, { start: 4.63, end: 10.11, text: "אם המנוח עומד לידכם, בבקשה תושיבו אותו. זה יוצר פה אי נעימות." }], folder: "extended" }, { id: "line2", text: "כדי לשחרר את הטלפון של המנוח, נדרש זיהוי פנים. שימו לב, עיניים עצומות זו לא תקלה. ככה קיבלנו אותו.", duration: 9.12, captions: [{ start: 0, end: 4.15, text: "כדי לשחרר את הטלפון של המנוח, נדרש זיהוי פנים." }, { start: 4.15, end: 9.12, text: "שימו לב, עיניים עצומות זו לא תקלה. ככה קיבלנו אותו." }], folder: "extended" }, { id: "line3", text: "שלום זיו. המנוח הזמין לשבעה שני מגשים על חשבון העבודה. המשרד מבקש לדעת אם הוא מגיע. יש לו פה גם יום בחירה.", duration: 8.82, captions: [{ start: 0, end: 4.55, text: "שלום זיו. המנוח הזמין לשבעה שני מגשים על חשבון העבודה." }, { start: 4.55, end: 8.82, text: "המשרד מבקש לדעת אם הוא מגיע. יש לו פה גם יום בחירה." }], folder: "extended" }, { id: "line4", text: "נציגינו באיסטנבול מצאו את בעלך. לצערנו, האף שלו כבר עלה למטוס. האם לארוז לך אותו בנפרד, או שתסתדר עם מה שנשאר?", duration: 9.91, captions: [{ start: 0, end: 5.7, text: "נציגינו באיסטנבול מצאו את בעלך. לצערנו, האף שלו כבר עלה למטוס." }, { start: 5.7, end: 9.91, text: "האם לארוז לך אותו בנפרד, או שתסתדר עם מה שנשאר?" }], folder: "extended" }, { id: "line5", text: "לידיעתך, בקשתך לדקת דומייה הועברה לדיון במליאה. הוקצו לך שישים שניות. חמישים ותשע מהן כבר נוצלו לצעקות על השעון.", duration: 9.85, captions: [{ start: 0, end: 4.33, text: "לידיעתך, בקשתך לדקת דומייה הועברה לדיון במליאה." }, { start: 4.33, end: 9.85, text: "הוקצו לך שישים שניות. חמישים ותשע מהן כבר נוצלו לצעקות על השעון." }], folder: "extended" }, { id: "line6", text: "קיבלנו עבורך הודעה מאמא של אלון. היא כתבה, תבואו מתי שנוח. לפי המערכת, הזמן שנוח היה אתמול. תתחיל להתנצל אחרי הצליל.", duration: 9.95, captions: [{ start: 0, end: 4.98, text: "קיבלנו עבורך הודעה מאמא של אלון. היא כתבה, תבואו מתי שנוח." }, { start: 4.98, end: 9.95, text: "לפי המערכת, הזמן שנוח היה אתמול. תתחיל להתנצל אחרי הצליל." }], folder: "extended" }, { id: "line7", text: "לקוח יקר, בעלך הונח באזור האריזה. האם ברצונך לרכוש שקית בעשר אגורות, או שתיקח אותו ככה, בידיים, כמו בחתונה?", duration: 9.78, captions: [{ start: 0, end: 3.5, text: "לקוח יקר, בעלך הונח באזור האריזה." }, { start: 3.5, end: 9.78, text: "האם ברצונך לרכוש שקית בעשר אגורות, או שתיקח אותו ככה, בידיים, כמו בחתונה?" }], folder: "extended" }, { id: "line8", text: "התקבלה תלונה מהצלם. אלון עבר שולחן שולחן וביקש למחוק את כל התמונות שלו. הוא מוכן להשאיר אחת, בתנאי שתשמש גם למצבה.", duration: 10.22, captions: [{ start: 0, end: 5.9, text: "התקבלה תלונה מהצלם. אלון עבר שולחן שולחן וביקש למחוק את כל התמונות שלו." }, { start: 5.9, end: 10.22, text: "הוא מוכן להשאיר אחת, בתנאי שתשמש גם למצבה." }], folder: "extended" }, { id: "line9", text: "השיחה עשויה להיות מוקלטת לצורכי שיפור השירות בעולם הבא. כדי לדבר עם בעלך, הנח אצבע על הכוס. לניתוק, תשטוף אותה.", duration: 9.65, captions: [{ start: 0, end: 4.16, text: "השיחה עשויה להיות מוקלטת לצורכי שיפור השירות בעולם הבא." }, { start: 4.16, end: 9.65, text: "כדי לדבר עם בעלך, הנח אצבע על הכוס. לניתוק, תשטוף אותה." }], folder: "extended" }, { id: "line10", text: "זיו, בקשתך אושרה. מטעמי נוחות החזרנו לך את כל שישים ושש הגרסאות של בעלך. עליך לבחור אחת עד חצות. השאר יישלחו לאמא שלו.", duration: 10.76, captions: [{ start: 0, end: 6.18, text: "זיו, בקשתך אושרה. מטעמי נוחות החזרנו לך את כל שישים ושש הגרסאות של בעלך." }, { start: 6.18, end: 10.76, text: "עליך לבחור אחת עד חצות. השאר יישלחו לאמא שלו." }], folder: "extended" }, { id: "zreply1", text: "הושבתי אותו. קראתם מספר שישים ושש, הוא קם וצעק, הייתי פה קודם! אמרתי לו, אלון, שב. עוד רגע מגיע תורך למות.", duration: 9.77, captions: [{ start: 0, end: 5.49, text: "הושבתי אותו. קראתם מספר שישים ושש, הוא קם וצעק, הייתי פה קודם!" }, { start: 5.49, end: 9.77, text: "אמרתי לו, אלון, שב. עוד רגע מגיע תורך למות." }], folder: "extended" }, { id: "zreply2", text: "הצמדתי לו את הטלפון לפרצוף. נפתח ישר. ואז אמא שלו שאלה מה הקוד. נשבע לכם, בפעם הראשונה בחיים ראיתי בן אדם מת מזיע.", duration: 10.72, captions: [{ start: 0, end: 5.7, text: "הצמדתי לו את הטלפון לפרצוף. נפתח ישר. ואז אמא שלו שאלה מה הקוד." }, { start: 5.7, end: 10.72, text: "נשבע לכם, בפעם הראשונה בחיים ראיתי בן אדם מת מזיע." }], folder: "extended" }, { id: "zreply3", text: "הוא עוד שאל אם יש חניה לאורחים. אמרתי לו, חיים, אתה האורח היחיד שנשאר לישון. רגע. מי פה נתן לו לקחת בורקס חם לקבר?", duration: 11.22, captions: [{ start: 0, end: 6.53, text: "הוא עוד שאל אם יש חניה לאורחים. אמרתי לו, חיים, אתה האורח היחיד שנשאר לישון." }, { start: 6.53, end: 11.22, text: "רגע. מי פה נתן לו לקחת בורקס חם לקבר?" }], folder: "extended" }, { id: "zreply4", text: "אני נשוי לבן אדם הזה שנים. בחיים הוא לא עלה למטוס בלי לבדוק שאני לידו. פתאום האף שלו בביזנס, ואני עם הנחיר השני ליד השירותים.", duration: 10.58, captions: [{ start: 0, end: 5.55, text: "אני נשוי לבן אדם הזה שנים. בחיים הוא לא עלה למטוס בלי לבדוק שאני לידו." }, { start: 5.55, end: 10.58, text: "פתאום האף שלו בביזנס, ואני עם הנחיר השני ליד השירותים." }], folder: "extended" }, { id: "zreply5", text: "ביקשתי לומר כמה מילים לזכרו. פתאום אני שומע מהיציע, דבר קרוב למיקרופון! אני מסתכל למעלה. הבן זונה מצלם לי את ההספד לאורך.", duration: 10.32, captions: [{ start: 0, end: 7, text: "ביקשתי לומר כמה מילים לזכרו. פתאום אני שומע מהיציע, דבר קרוב למיקרופון!" }, { start: 7, end: 10.32, text: "אני מסתכל למעלה. הבן זונה מצלם לי את ההספד לאורך." }], folder: "extended" }, { id: "zreply6", text: "אני כבר עם המזוודה במעלית. היא שלחה עוד הודעה. אל תביאו כלום. עצרתי בקומה שלוש. לשכנה יש עוגה בפריזר, היא מבינה את המצב.", duration: 10.72, captions: [{ start: 0, end: 5.52, text: "אני כבר עם המזוודה במעלית. היא שלחה עוד הודעה. אל תביאו כלום." }, { start: 5.52, end: 10.72, text: "עצרתי בקומה שלוש. לשכנה יש עוגה בפריזר, היא מבינה את המצב." }], folder: "extended" }, { id: "zreply7", text: "אתם לא מבינים. בקופה שאלו אותי אם הוא חבר מועדון. אמרתי, הוא כבר לא איתנו. הקופאית התכופפה אליו ולחשה, חבל, יש לך יומיים לממש.", duration: 11.22, captions: [{ start: 0, end: 6.56, text: "אתם לא מבינים. בקופה שאלו אותי אם הוא חבר מועדון. אמרתי, הוא כבר לא איתנו." }, { start: 6.56, end: 11.22, text: "הקופאית התכופפה אליו ולחשה, חבל, יש לך יומיים לממש." }], folder: "extended" }, { id: "zreply8", text: "תשאירו את התמונה מהחופה. שם לפחות שנינו מחייכים. רק עכשיו שמתי לב. כשהרב שאל אם הוא מסכים, הוא עשה לי עם הראש, תשלם אתה.", duration: 11.52, captions: [{ start: 0, end: 4.25, text: "תשאירו את התמונה מהחופה. שם לפחות שנינו מחייכים." }, { start: 4.25, end: 11.52, text: "רק עכשיו שמתי לב. כשהרב שאל אם הוא מסכים, הוא עשה לי עם הראש, תשלם אתה." }], folder: "extended" }, { id: "zreply9", text: "שאלתי אותו, אתה רואה אור בקצה המנהרה? הכוס זזה לכיוון כן. ואז היא התחילה לאיית, תכבה, מי משלם פה חשמל?", duration: 9.69, captions: [{ start: 0, end: 4.98, text: "שאלתי אותו, אתה רואה אור בקצה המנהרה? הכוס זזה לכיוון כן." }, { start: 4.98, end: 9.69, text: "ואז היא התחילה לאיית, תכבה, מי משלם פה חשמל?" }], folder: "extended" }, { id: "zreply10", text: "אני רוצה את ההוא שקם בלילה, מכסה אותי בשמיכה וחושב שאני ישן. הנה הוא. מאמי, בוא הביתה. ותוציא את הכרטיס מהפה. אני ראיתי.", duration: 10.85, captions: [{ start: 0, end: 5.42, text: "אני רוצה את ההוא שקם בלילה, מכסה אותי בשמיכה וחושב שאני ישן." }, { start: 5.42, end: 10.85, text: "הנה הוא. מאמי, בוא הביתה. ותוציא את הכרטיס מהפה. אני ראיתי." }], folder: "extended" }, { id: "file1", text: "שחזור מצלמת החניון. רואים את זיו יוצא לבד. ואז, מתחת לסדין, יד יוצאת מהחלון ומעבירה כרטיס נכה.", duration: 8.87, captions: [{ start: 0, end: 4.34, text: "שחזור מצלמת החניון. רואים את זיו יוצא לבד." }, { start: 4.34, end: 8.87, text: "ואז, מתחת לסדין, יד יוצאת מהחלון ומעבירה כרטיס נכה." }], folder: "extended" }, { id: "file2", text: "בתיקיית בדיקות דם נמצאו שלוש מאות תמונות של אותה ארוחה. בתמונה האחרונה אלון עם המלצר. עושים תיאום גרסאות.", duration: 9.2, captions: [{ start: 0, end: 4.6, text: "בתיקיית בדיקות דם נמצאו שלוש מאות תמונות של אותה ארוחה." }, { start: 4.6, end: 9.2, text: "בתמונה האחרונה אלון עם המלצר. עושים תיאום גרסאות." }], folder: "extended" }, { id: "file3", text: "המעבדה זיהתה על המגש טביעת שיניים אחת. זה לקח זמן. השיניים בארץ, הבעלים כבר בדיוטי פרי.", duration: 8.92, captions: [{ start: 0, end: 4.28, text: "המעבדה זיהתה על המגש טביעת שיניים אחת." }, { start: 4.28, end: 8.92, text: "זה לקח זמן. השיניים בארץ, הבעלים כבר בדיוטי פרי." }], folder: "extended" }, { id: "file4", text: "בביקורת הגבולות עצרו את האף לחקירה. הוא נשבר מיד. מתברר שאלון נכנס לארץ דרך המסלול הירוק, בתור עציץ.", duration: 8.67, captions: [{ start: 0, end: 2.99, text: "בביקורת הגבולות עצרו את האף לחקירה." }, { start: 2.99, end: 8.67, text: "הוא נשבר מיד. מתברר שאלון נכנס לארץ דרך המסלול הירוק, בתור עציץ." }], folder: "extended" }, { id: "file5", text: "לפי הפרוטוקול, שלושים ושניים בעד, אחד נגד, ואחד מת. סליחה, תיקון לפרוטוקול. המת ביקש להיחשב כנמנע מטעמי בריאות.", duration: 8.98, captions: [{ start: 0, end: 4.04, text: "לפי הפרוטוקול, שלושים ושניים בעד, אחד נגד, ואחד מת." }, { start: 4.04, end: 8.98, text: "סליחה, תיקון לפרוטוקול. המת ביקש להיחשב כנמנע מטעמי בריאות." }], folder: "extended" }, { id: "file6", text: "התקבלה הודעה קולית מאמא. ארבעים ושבע דקות. הרצנו אותה פי שניים. עשרים ושלוש דקות היא מחפשת את המשקפיים בשביל לקרוא לנו משהו.", duration: 11.12, captions: [{ start: 0, end: 4.17, text: "התקבלה הודעה קולית מאמא. ארבעים ושבע דקות." }, { start: 4.17, end: 11.12, text: "הרצנו אותה פי שניים. עשרים ושלוש דקות היא מחפשת את המשקפיים בשביל לקרוא לנו משהו." }], folder: "extended" }, { id: "file7", text: "הקופה זיהתה פריט בלתי צפוי באזור השקילה. שמונים קילו של אלון. העובדת לחצה על ירקות בתפזורת ושחררה אותו בשקל תשעים.", duration: 10.05, captions: [{ start: 0, end: 3.77, text: "הקופה זיהתה פריט בלתי צפוי באזור השקילה." }, { start: 3.77, end: 10.05, text: "שמונים קילו של אלון. העובדת לחצה על ירקות בתפזורת ושחררה אותו בשקל תשעים." }], folder: "extended" }, { id: "file8", text: "הגדלנו את המגנט פי ארבע. תסתכלו מאחורה. אלון תופס את הזר. זיו תופס את אלון. והצלם כבר פותח להם תיקייה של חתונה שנייה.", duration: 11.73, captions: [{ start: 0, end: 3.98, text: "הגדלנו את המגנט פי ארבע. תסתכלו מאחורה." }, { start: 3.98, end: 11.73, text: "אלון תופס את הזר. זיו תופס את אלון. והצלם כבר פותח להם תיקייה של חתונה שנייה." }], folder: "extended" }, { id: "file9", text: "הנה התמלול המלא של הסיאנס. זיו שאל אם יש חיים אחרי המוות. הכוס כתבה, חכה שנייה. ואז הופיעו שלוש נקודות. עד הבוקר.", duration: 11, captions: [{ start: 0, end: 5.38, text: "הנה התמלול המלא של הסיאנס. זיו שאל אם יש חיים אחרי המוות." }, { start: 5.38, end: 11, text: "הכוס כתבה, חכה שנייה. ואז הופיעו שלוש נקודות. עד הבוקר." }], folder: "extended" }, { id: "file10", text: "הסתיימה ספירת האורחים. שישים ושישה אלונים, זיו אחד. המלצר שאל אם לחלק את החשבון. פתאום נהיה שקט כמו בהתחלה. זיו נעל את הדלת.", duration: 11.32, captions: [{ start: 0, end: 4.24, text: "הסתיימה ספירת האורחים. שישים ושישה אלונים, זיו אחד." }, { start: 4.24, end: 11.32, text: "המלצר שאל אם לחלק את החשבון. פתאום נהיה שקט כמו בהתחלה. זיו נעל את הדלת." }], folder: "extended" }, { id: "einat", duration: 39.8, text: "השבעה • תקרית הבורקס", sourceOffset: 0.4, credit: "האח הגדול • רשת 13 • מתוך הסרטון שצירף עומר", captions: [{ start: 0.06, end: 1.75, text: "תפוחי אדמה או גבינה?" }, { start: 1.79, end: 2.92, text: "מה אתה אומר?" }, { start: 3.49, end: 5.97, text: "אני מתחילה עם ה... תפוח אדמה." }, { start: 6.74, end: 8.75, text: "[לוקחת ביס ומהמהמת]" }, { start: 9.82, end: 10.62, text: "אוי!" }, { start: 11.81, end: 12.91, text: "אוי, זה טוב." }, { start: 13.05, end: 14, text: "מי רוצה?" }, { start: 14.28, end: 15.91, text: "מי רוצה בורקס?" }, { start: 16.19, end: 17.05, text: "הממ?" }, { start: 18.01, end: 18.86, text: "תפוח..." }, { start: 19.63, end: 20.88, text: "[משתעלת]" }, { start: 21.56, end: 22.58, text: "לא יכול להיות." }, { start: 23.31, end: 24.34, text: "[משתעלת שוב]" }, { start: 24.5, end: 26.23, text: "[צחוק ברקע]" }, { start: 26.5, end: 28.22, text: "[מנסה להסדיר נשימה]" }, { start: 28.47, end: 31.25, text: "[צחוק ושיעול]" }, { start: 32.37, end: 35.27, text: "[משתעלת ונחנקת מצחוק]" }, { start: 35.39, end: 36.52, text: "אני מתה!" }, { start: 36.93, end: 38.02, text: "אני מתה!" }, { start: 38.08, end: 39.79, text: "[צחוק מתגלגל]" }], folder: "extended" }, { id: "water", duration: 4.11, text: "תביא לי מים! תביא לי מים! אין לכם רחמים!", sourceOffset: 64.88, credit: "האח הגדול • רשת 13 • מתוך הסרטון שצירף עומר", captions: [{ start: 0, end: 4.11, text: "תביא לי מים! תביא לי מים! אין לכם רחמים!" }], folder: "extended" }, { id: "ambulance", duration: 2.19, text: "אני ארשום למד״א, חוצפנים!", sourceOffset: 111.88, credit: "האח הגדול • רשת 13 • מתוך הסרטון שצירף עומר", captions: [{ start: 0, end: 2.19, text: "אני ארשום למד״א, חוצפנים!" }], folder: "extended" }];
 
   // <define:GUESTS>
   var define_GUESTS_default = [{ id: "G01", file: "assets/guests/G01.webp", name: "ארז טל" }, { id: "G02", file: "assets/guests/G02.webp", name: "אסי עזר" }, { id: "G03", file: "assets/guests/G03.webp", name: "רותם סלע" }, { id: "G04", file: "assets/guests/G04.webp", name: "צדי צרפתי" }, { id: "G05", file: "assets/guests/G05.webp", name: "מיכל ינאי" }, { id: "G06", file: "assets/guests/G06.webp", name: "אופירה אסייג" }, { id: "G07", file: "assets/guests/G07.webp", name: "אייל ברקוביץ׳" }, { id: "G08", file: "assets/guests/G08.webp", name: "מעיין אדם" }, { id: "G09", file: "assets/guests/G09.webp", name: "אביבית בר זוהר" }, { id: "G10", file: "assets/guests/G10.webp", name: "גיא פינס" }, { id: "G11", file: "assets/guests/G11.webp", name: "ישראל אהרוני" }, { id: "G12", file: "assets/guests/G12.webp", name: "חיים כהן" }, { id: "G13", file: "assets/guests/G13.webp", name: "מיכל אנסקי" }, { id: "G14", file: "assets/guests/G14.webp", name: "אייל שני" }, { id: "G15", file: "assets/guests/G15.webp", name: "קרין גורן" }, { id: "G16", file: "assets/guests/G16.webp", name: "מיקי בוגנים" }, { id: "G17", file: "assets/guests/G17.webp", name: "פנינה רוזנבלום" }, { id: "G18", file: "assets/guests/G18.webp", name: "ניקול ראידמן" }, { id: "G19", file: "assets/guests/G19.webp", name: "גל גדות" }, { id: "G20", file: "assets/guests/G20.webp", name: "יעל בר זוהר" }, { id: "G21", file: "assets/guests/G21.webp", name: "טלי גוטליב" }, { id: "G22", file: "assets/guests/G22.webp", name: "מירי רגב" }, { id: "G23", file: "assets/guests/G23.webp", name: "בנימין נתניהו" }, { id: "G24", file: "assets/guests/G24.webp", name: "שרה נתניהו" }, { id: "G25", file: "assets/guests/G25.webp", name: "אחמד טיבי" }, { id: "G26", file: "assets/guests/G26.webp", name: "עינב בובליל" }, { id: "G27", file: "assets/guests/G27.webp", name: "אילנית לוי" }, { id: "G28", file: "assets/guests/G28.webp", name: "נסרין קדרי" }, { id: "G29", file: "assets/guests/G29.webp", name: "בר רפאלי" }, { id: "G30", file: "assets/guests/G30.webp", name: "אילנה דיין" }, { id: "G31", file: "assets/guests/G31.webp", name: "חיים אתגר" }, { id: "G32", file: "assets/guests/G32.webp", name: "גיא לרר" }, { id: "G33", file: "assets/guests/G33.webp", name: "דני קושמרו" }, { id: "G34", file: "assets/guests/G34.webp", name: "יונית לוי" }, { id: "G35", file: "assets/guests/G35.webp", name: "מנחם הורוביץ" }, { id: "G36", file: "assets/guests/G36.webp", name: "עינת שרוף" }, { id: "G37", file: "assets/guests/G37.webp", name: "עדן בן זקן" }, { id: "G38", file: "assets/guests/G38.webp", name: "נועה קירל" }, { id: "G39", file: "assets/guests/G39.webp", name: "סטטיק" }, { id: "G40", file: "assets/guests/G40.webp", name: "דנה אינטרנשיונל" }, { id: "G41", file: "assets/guests/G41.webp", name: "אדיר מילר" }, { id: "G42", file: "assets/guests/G42.webp", name: "שלום אסייג" }, { id: "G43", file: "assets/guests/G43.webp", name: "שחר חסון" }, { id: "G44", file: "assets/guests/G44.webp", name: "שני כהן" }, { id: "G45", file: "assets/guests/R06.webp", name: "אנה זק" }, { id: "G46", file: "assets/guests/G46.webp", name: "מרגלית צנעני" }, { id: "G47", file: "assets/guests/G47.webp", name: "נינט טייב" }, { id: "G48", file: "assets/guests/G48.webp", name: "צביקה הדר" }, { id: "G49", file: "assets/guests/G49.webp", name: "מירי מסיקה" }, { id: "G50", file: "assets/guests/G50.webp", name: "יובל שם טוב" }, { id: "X01", file: "assets/guests/X01.webp", name: "טל מוסרי" }, { id: "X02", file: "assets/guests/X02.webp", name: "אודיה פינטו" }, { id: "X03", file: "assets/guests/X03.webp", name: "בריטני ספירס" }];
@@ -58,1328 +58,6 @@
     });
     if (recent.size > 18) recent.delete(recent.keys().next().value);
     return next;
-  }
-
-  // data/opening.json
-  var opening_default = [
-    {
-      start: 0.22,
-      end: 3.33,
-      text: "יום הולדת לאלון. זיו הזמין את כולם למסעדה."
-    },
-    {
-      start: 3.8,
-      end: 7.27,
-      text: "המלצר הביא חשבון."
-    },
-    {
-      start: 7.87,
-      end: 11.34,
-      text: "אלון ביקש לחלק. לשניים? לא. לעולם הזה ולעולם הבא."
-    },
-    {
-      start: 12.5,
-      end: 16.66,
-      text: "האמבולנס טס לבית החולים. אתם שומעים את זה?"
-    },
-    {
-      start: 17.12,
-      end: 20.9,
-      text: "הפגנה. כל מי ששילם על אלון אי פעם, הגיע."
-    },
-    {
-      start: 21.54,
-      end: 25.48,
-      text: "המשטרה ספרה עשרים אלף איש. זיו אומר שזה רק השולחן שלהם."
-    },
-    {
-      start: 26.33,
-      end: 29.89,
-      text: "במיון חתכו לו את החולצה. זיו ביקש שישמרו את הפתק להחלפה."
-    },
-    {
-      start: 30.44,
-      end: 33.98,
-      text: "אין דופק. רגע. לזיו יש רעיון אחרון."
-    },
-    {
-      start: 34.95,
-      end: 36.86,
-      text: "אלון! על חשבון הבית!"
-    },
-    {
-      start: 38.06,
-      end: 39.36,
-      text: "טיפ לא כלול."
-    },
-    {
-      start: 40.22,
-      end: 41.77,
-      text: "הלך."
-    },
-    {
-      start: 42.34,
-      end: 47.71,
-      text: "זיו בטוח שאלון מזייף. הוא צריך אתכם כדי להוכיח את זה."
-    },
-    {
-      start: 48,
-      end: 49.72,
-      text: "עשרה פרקים. אחד על העכבר."
-    },
-    {
-      start: 49.86,
-      end: 52.11,
-      text: "כל השאר מומחים בדיעבד."
-    },
-    {
-      start: 52.38,
-      end: 56.49,
-      text: "קוראים את ההוראות, וכשמוכנים לוחצים על ״התחל משחק״."
-    },
-    {
-      start: 57,
-      end: 60.94,
-      text: "ועכשיו, שקט בבקשה. המנוח מקליט הודעה קולית."
-    }
-  ];
-
-  // node_modules/canvas-confetti/dist/confetti.module.mjs
-  var module = {};
-  (function main(global, module2, isWorker, workerSize) {
-    var canUseWorker = !!(global.Worker && global.Blob && global.Promise && global.OffscreenCanvas && global.OffscreenCanvasRenderingContext2D && global.HTMLCanvasElement && global.HTMLCanvasElement.prototype.transferControlToOffscreen && global.URL && global.URL.createObjectURL);
-    var canUsePaths = typeof Path2D === "function" && typeof DOMMatrix === "function";
-    var canDrawBitmap = (function() {
-      if (!global.OffscreenCanvas) {
-        return false;
-      }
-      try {
-        var canvas2 = new OffscreenCanvas(1, 1);
-        var ctx2 = canvas2.getContext("2d");
-        ctx2.fillRect(0, 0, 1, 1);
-        var bitmap = canvas2.transferToImageBitmap();
-        ctx2.createPattern(bitmap, "no-repeat");
-      } catch (e) {
-        return false;
-      }
-      return true;
-    })();
-    function noop() {
-    }
-    function promise(func) {
-      var ModulePromise = module2.exports.Promise;
-      var Prom = ModulePromise !== void 0 ? ModulePromise : global.Promise;
-      if (typeof Prom === "function") {
-        return new Prom(func);
-      }
-      func(noop, noop);
-      return null;
-    }
-    var bitmapMapper = /* @__PURE__ */ (function(skipTransform, map) {
-      return {
-        transform: function(bitmap) {
-          if (skipTransform) {
-            return bitmap;
-          }
-          if (map.has(bitmap)) {
-            return map.get(bitmap);
-          }
-          var canvas2 = new OffscreenCanvas(bitmap.width, bitmap.height);
-          var ctx2 = canvas2.getContext("2d");
-          ctx2.drawImage(bitmap, 0, 0);
-          map.set(bitmap, canvas2);
-          return canvas2;
-        },
-        clear: function() {
-          map.clear();
-        }
-      };
-    })(canDrawBitmap, /* @__PURE__ */ new Map());
-    var raf = (function() {
-      var TIME = Math.floor(1e3 / 60);
-      var frame2, cancel;
-      var frames = {};
-      var lastFrameTime = 0;
-      if (typeof requestAnimationFrame === "function" && typeof cancelAnimationFrame === "function") {
-        frame2 = function(cb2) {
-          var id = Math.random();
-          frames[id] = requestAnimationFrame(function onFrame(time) {
-            if (lastFrameTime === time || lastFrameTime + TIME - 1 < time) {
-              lastFrameTime = time;
-              delete frames[id];
-              cb2();
-            } else {
-              frames[id] = requestAnimationFrame(onFrame);
-            }
-          });
-          return id;
-        };
-        cancel = function(id) {
-          if (frames[id]) {
-            cancelAnimationFrame(frames[id]);
-          }
-        };
-      } else {
-        frame2 = function(cb2) {
-          return setTimeout(cb2, TIME);
-        };
-        cancel = function(timer) {
-          return clearTimeout(timer);
-        };
-      }
-      return { frame: frame2, cancel };
-    })();
-    var getWorker = /* @__PURE__ */ (function() {
-      var worker;
-      var prom;
-      var resolves = {};
-      function decorate(worker2) {
-        function execute(options, callback) {
-          worker2.postMessage({ options: options || {}, callback });
-        }
-        worker2.init = function initWorker(canvas2) {
-          var offscreen = canvas2.transferControlToOffscreen();
-          worker2.postMessage({ canvas: offscreen }, [offscreen]);
-        };
-        worker2.fire = function fireWorker(options, size, done) {
-          if (prom) {
-            execute(options, null);
-            return prom;
-          }
-          var id = Math.random().toString(36).slice(2);
-          prom = promise(function(resolve) {
-            function workerDone(msg) {
-              if (msg.data.callback !== id) {
-                return;
-              }
-              delete resolves[id];
-              worker2.removeEventListener("message", workerDone);
-              prom = null;
-              bitmapMapper.clear();
-              done();
-              resolve();
-            }
-            worker2.addEventListener("message", workerDone);
-            execute(options, id);
-            resolves[id] = workerDone.bind(null, { data: { callback: id } });
-          });
-          return prom;
-        };
-        worker2.reset = function resetWorker() {
-          worker2.postMessage({ reset: true });
-          for (var id in resolves) {
-            resolves[id]();
-            delete resolves[id];
-          }
-        };
-      }
-      return function() {
-        if (worker) {
-          return worker;
-        }
-        if (!isWorker && canUseWorker) {
-          var code = [
-            "var CONFETTI, SIZE = {}, module = {};",
-            "(" + main.toString() + ")(this, module, true, SIZE);",
-            "onmessage = function(msg) {",
-            "  if (msg.data.options) {",
-            "    CONFETTI(msg.data.options).then(function () {",
-            "      if (msg.data.callback) {",
-            "        postMessage({ callback: msg.data.callback });",
-            "      }",
-            "    });",
-            "  } else if (msg.data.reset) {",
-            "    CONFETTI && CONFETTI.reset();",
-            "  } else if (msg.data.resize) {",
-            "    SIZE.width = msg.data.resize.width;",
-            "    SIZE.height = msg.data.resize.height;",
-            "  } else if (msg.data.canvas) {",
-            "    SIZE.width = msg.data.canvas.width;",
-            "    SIZE.height = msg.data.canvas.height;",
-            "    CONFETTI = module.exports.create(msg.data.canvas);",
-            "  }",
-            "}"
-          ].join("\n");
-          try {
-            worker = new Worker(URL.createObjectURL(new Blob([code])));
-          } catch (e) {
-            typeof console !== "undefined" && typeof console.warn === "function" ? console.warn("🎊 Could not load worker", e) : null;
-            return null;
-          }
-          decorate(worker);
-        }
-        return worker;
-      };
-    })();
-    var defaults = {
-      particleCount: 50,
-      angle: 90,
-      spread: 45,
-      startVelocity: 45,
-      decay: 0.9,
-      gravity: 1,
-      drift: 0,
-      ticks: 200,
-      x: 0.5,
-      y: 0.5,
-      shapes: ["square", "circle"],
-      zIndex: 100,
-      colors: [
-        "#26ccff",
-        "#a25afd",
-        "#ff5e7e",
-        "#88ff5a",
-        "#fcff42",
-        "#ffa62d",
-        "#ff36ff"
-      ],
-      // probably should be true, but back-compat
-      disableForReducedMotion: false,
-      scalar: 1
-    };
-    function convert(val, transform) {
-      return transform ? transform(val) : val;
-    }
-    function isOk(val) {
-      return !(val === null || val === void 0);
-    }
-    function prop(options, name, transform) {
-      return convert(
-        options && isOk(options[name]) ? options[name] : defaults[name],
-        transform
-      );
-    }
-    function onlyPositiveInt(number) {
-      return number < 0 ? 0 : Math.floor(number);
-    }
-    function randomInt(min, max) {
-      return Math.floor(Math.random() * (max - min)) + min;
-    }
-    function toDecimal(str) {
-      return parseInt(str, 16);
-    }
-    function colorsToRgb(colors) {
-      return colors.map(hexToRgb);
-    }
-    function hexToRgb(str) {
-      var val = String(str).replace(/[^0-9a-f]/gi, "");
-      if (val.length < 6) {
-        val = val[0] + val[0] + val[1] + val[1] + val[2] + val[2];
-      }
-      return {
-        r: toDecimal(val.substring(0, 2)),
-        g: toDecimal(val.substring(2, 4)),
-        b: toDecimal(val.substring(4, 6))
-      };
-    }
-    function getOrigin(options) {
-      var origin = prop(options, "origin", Object);
-      origin.x = prop(origin, "x", Number);
-      origin.y = prop(origin, "y", Number);
-      return origin;
-    }
-    function setCanvasWindowSize(canvas2) {
-      canvas2.width = document.documentElement.clientWidth;
-      canvas2.height = document.documentElement.clientHeight;
-    }
-    function setCanvasRectSize(canvas2) {
-      var rect2 = canvas2.getBoundingClientRect();
-      canvas2.width = rect2.width;
-      canvas2.height = rect2.height;
-    }
-    function getCanvas(zIndex) {
-      var canvas2 = document.createElement("canvas");
-      canvas2.style.position = "fixed";
-      canvas2.style.top = "0px";
-      canvas2.style.left = "0px";
-      canvas2.style.pointerEvents = "none";
-      canvas2.style.zIndex = zIndex;
-      return canvas2;
-    }
-    function ellipse(context, x, y, radiusX, radiusY, rotation, startAngle, endAngle, antiClockwise) {
-      context.save();
-      context.translate(x, y);
-      context.rotate(rotation);
-      context.scale(radiusX, radiusY);
-      context.arc(0, 0, 1, startAngle, endAngle, antiClockwise);
-      context.restore();
-    }
-    function randomPhysics(opts2) {
-      var radAngle = opts2.angle * (Math.PI / 180);
-      var radSpread = opts2.spread * (Math.PI / 180);
-      return {
-        x: opts2.x,
-        y: opts2.y,
-        wobble: Math.random() * 10,
-        wobbleSpeed: Math.min(0.11, Math.random() * 0.1 + 0.05),
-        velocity: opts2.startVelocity * 0.5 + Math.random() * opts2.startVelocity,
-        angle2D: -radAngle + (0.5 * radSpread - Math.random() * radSpread),
-        tiltAngle: (Math.random() * (0.75 - 0.25) + 0.25) * Math.PI,
-        color: opts2.color,
-        shape: opts2.shape,
-        tick: 0,
-        totalTicks: opts2.ticks,
-        decay: opts2.decay,
-        drift: opts2.drift,
-        random: Math.random() + 2,
-        tiltSin: 0,
-        tiltCos: 0,
-        wobbleX: 0,
-        wobbleY: 0,
-        gravity: opts2.gravity * 3,
-        ovalScalar: 0.6,
-        scalar: opts2.scalar,
-        flat: opts2.flat
-      };
-    }
-    function updateFetti(context, fetti) {
-      fetti.x += Math.cos(fetti.angle2D) * fetti.velocity + fetti.drift;
-      fetti.y += Math.sin(fetti.angle2D) * fetti.velocity + fetti.gravity;
-      fetti.velocity *= fetti.decay;
-      if (fetti.flat) {
-        fetti.wobble = 0;
-        fetti.wobbleX = fetti.x + 10 * fetti.scalar;
-        fetti.wobbleY = fetti.y + 10 * fetti.scalar;
-        fetti.tiltSin = 0;
-        fetti.tiltCos = 0;
-        fetti.random = 1;
-      } else {
-        fetti.wobble += fetti.wobbleSpeed;
-        fetti.wobbleX = fetti.x + 10 * fetti.scalar * Math.cos(fetti.wobble);
-        fetti.wobbleY = fetti.y + 10 * fetti.scalar * Math.sin(fetti.wobble);
-        fetti.tiltAngle += 0.1;
-        fetti.tiltSin = Math.sin(fetti.tiltAngle);
-        fetti.tiltCos = Math.cos(fetti.tiltAngle);
-        fetti.random = Math.random() + 2;
-      }
-      var progress = fetti.tick++ / fetti.totalTicks;
-      var x1 = fetti.x + fetti.random * fetti.tiltCos;
-      var y1 = fetti.y + fetti.random * fetti.tiltSin;
-      var x2 = fetti.wobbleX + fetti.random * fetti.tiltCos;
-      var y2 = fetti.wobbleY + fetti.random * fetti.tiltSin;
-      context.fillStyle = "rgba(" + fetti.color.r + ", " + fetti.color.g + ", " + fetti.color.b + ", " + (1 - progress) + ")";
-      context.beginPath();
-      if (canUsePaths && fetti.shape.type === "path" && typeof fetti.shape.path === "string" && Array.isArray(fetti.shape.matrix)) {
-        context.fill(transformPath2D(
-          fetti.shape.path,
-          fetti.shape.matrix,
-          fetti.x,
-          fetti.y,
-          Math.abs(x2 - x1) * 0.1,
-          Math.abs(y2 - y1) * 0.1,
-          Math.PI / 10 * fetti.wobble
-        ));
-      } else if (fetti.shape.type === "bitmap") {
-        var rotation = Math.PI / 10 * fetti.wobble;
-        var scaleX = Math.abs(x2 - x1) * 0.1;
-        var scaleY = Math.abs(y2 - y1) * 0.1;
-        var width = fetti.shape.bitmap.width * fetti.scalar;
-        var height = fetti.shape.bitmap.height * fetti.scalar;
-        var matrix = new DOMMatrix([
-          Math.cos(rotation) * scaleX,
-          Math.sin(rotation) * scaleX,
-          -Math.sin(rotation) * scaleY,
-          Math.cos(rotation) * scaleY,
-          fetti.x,
-          fetti.y
-        ]);
-        matrix.multiplySelf(new DOMMatrix(fetti.shape.matrix));
-        var pattern = context.createPattern(bitmapMapper.transform(fetti.shape.bitmap), "no-repeat");
-        pattern.setTransform(matrix);
-        context.globalAlpha = 1 - progress;
-        context.fillStyle = pattern;
-        context.fillRect(
-          fetti.x - width / 2,
-          fetti.y - height / 2,
-          width,
-          height
-        );
-        context.globalAlpha = 1;
-      } else if (fetti.shape === "circle") {
-        context.ellipse ? context.ellipse(fetti.x, fetti.y, Math.abs(x2 - x1) * fetti.ovalScalar, Math.abs(y2 - y1) * fetti.ovalScalar, Math.PI / 10 * fetti.wobble, 0, 2 * Math.PI) : ellipse(context, fetti.x, fetti.y, Math.abs(x2 - x1) * fetti.ovalScalar, Math.abs(y2 - y1) * fetti.ovalScalar, Math.PI / 10 * fetti.wobble, 0, 2 * Math.PI);
-      } else if (fetti.shape === "star") {
-        var rot = Math.PI / 2 * 3;
-        var innerRadius = 4 * fetti.scalar;
-        var outerRadius = 8 * fetti.scalar;
-        var x = fetti.x;
-        var y = fetti.y;
-        var spikes = 5;
-        var step = Math.PI / spikes;
-        while (spikes--) {
-          x = fetti.x + Math.cos(rot) * outerRadius;
-          y = fetti.y + Math.sin(rot) * outerRadius;
-          context.lineTo(x, y);
-          rot += step;
-          x = fetti.x + Math.cos(rot) * innerRadius;
-          y = fetti.y + Math.sin(rot) * innerRadius;
-          context.lineTo(x, y);
-          rot += step;
-        }
-      } else {
-        context.moveTo(Math.floor(fetti.x), Math.floor(fetti.y));
-        context.lineTo(Math.floor(fetti.wobbleX), Math.floor(y1));
-        context.lineTo(Math.floor(x2), Math.floor(y2));
-        context.lineTo(Math.floor(x1), Math.floor(fetti.wobbleY));
-      }
-      context.closePath();
-      context.fill();
-      return fetti.tick < fetti.totalTicks;
-    }
-    function animate(canvas2, fettis, resizer, size, done) {
-      var animatingFettis = fettis.slice();
-      var context = canvas2.getContext("2d");
-      var animationFrame;
-      var destroy;
-      var prom = promise(function(resolve) {
-        function onDone() {
-          animationFrame = destroy = null;
-          context.clearRect(0, 0, size.width, size.height);
-          bitmapMapper.clear();
-          done();
-          resolve();
-        }
-        function update() {
-          if (isWorker && !(size.width === workerSize.width && size.height === workerSize.height)) {
-            size.width = canvas2.width = workerSize.width;
-            size.height = canvas2.height = workerSize.height;
-          }
-          if (!size.width && !size.height) {
-            resizer(canvas2);
-            size.width = canvas2.width;
-            size.height = canvas2.height;
-          }
-          context.clearRect(0, 0, size.width, size.height);
-          animatingFettis = animatingFettis.filter(function(fetti) {
-            return updateFetti(context, fetti);
-          });
-          if (animatingFettis.length) {
-            animationFrame = raf.frame(update);
-          } else {
-            onDone();
-          }
-        }
-        animationFrame = raf.frame(update);
-        destroy = onDone;
-      });
-      return {
-        addFettis: function(fettis2) {
-          animatingFettis = animatingFettis.concat(fettis2);
-          return prom;
-        },
-        canvas: canvas2,
-        promise: prom,
-        reset: function() {
-          if (animationFrame) {
-            raf.cancel(animationFrame);
-          }
-          if (destroy) {
-            destroy();
-          }
-        }
-      };
-    }
-    function confettiCannon(canvas2, globalOpts) {
-      var isLibCanvas = !canvas2;
-      var allowResize = !!prop(globalOpts || {}, "resize");
-      var hasResizeEventRegistered = false;
-      var globalDisableForReducedMotion = prop(globalOpts, "disableForReducedMotion", Boolean);
-      var shouldUseWorker = canUseWorker && !!prop(globalOpts || {}, "useWorker");
-      var worker = shouldUseWorker ? getWorker() : null;
-      var resizer = isLibCanvas ? setCanvasWindowSize : setCanvasRectSize;
-      var initialized = canvas2 && worker ? !!canvas2.__confetti_initialized : false;
-      var preferLessMotion = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion)").matches;
-      var animationObj;
-      function fireLocal(options, size, done) {
-        var particleCount = prop(options, "particleCount", onlyPositiveInt);
-        var angle = prop(options, "angle", Number);
-        var spread = prop(options, "spread", Number);
-        var startVelocity = prop(options, "startVelocity", Number);
-        var decay = prop(options, "decay", Number);
-        var gravity = prop(options, "gravity", Number);
-        var drift = prop(options, "drift", Number);
-        var colors = prop(options, "colors", colorsToRgb);
-        var ticks = prop(options, "ticks", Number);
-        var shapes = prop(options, "shapes");
-        var scalar = prop(options, "scalar");
-        var flat = !!prop(options, "flat");
-        var origin = getOrigin(options);
-        var temp = particleCount;
-        var fettis = [];
-        var startX = canvas2.width * origin.x;
-        var startY = canvas2.height * origin.y;
-        while (temp--) {
-          fettis.push(
-            randomPhysics({
-              x: startX,
-              y: startY,
-              angle,
-              spread,
-              startVelocity,
-              color: colors[temp % colors.length],
-              shape: shapes[randomInt(0, shapes.length)],
-              ticks,
-              decay,
-              gravity,
-              drift,
-              scalar,
-              flat
-            })
-          );
-        }
-        if (animationObj) {
-          return animationObj.addFettis(fettis);
-        }
-        animationObj = animate(canvas2, fettis, resizer, size, done);
-        return animationObj.promise;
-      }
-      function fire(options) {
-        var disableForReducedMotion = globalDisableForReducedMotion || prop(options, "disableForReducedMotion", Boolean);
-        var zIndex = prop(options, "zIndex", Number);
-        if (disableForReducedMotion && preferLessMotion) {
-          return promise(function(resolve) {
-            resolve();
-          });
-        }
-        if (isLibCanvas && animationObj) {
-          canvas2 = animationObj.canvas;
-        } else if (isLibCanvas && !canvas2) {
-          canvas2 = getCanvas(zIndex);
-          document.body.appendChild(canvas2);
-        }
-        if (allowResize && !initialized) {
-          resizer(canvas2);
-        }
-        var size = {
-          width: canvas2.width,
-          height: canvas2.height
-        };
-        if (worker && !initialized) {
-          worker.init(canvas2);
-        }
-        initialized = true;
-        if (worker) {
-          canvas2.__confetti_initialized = true;
-        }
-        function onResize() {
-          if (worker) {
-            var obj = {
-              getBoundingClientRect: function() {
-                if (!isLibCanvas) {
-                  return canvas2.getBoundingClientRect();
-                }
-              }
-            };
-            resizer(obj);
-            worker.postMessage({
-              resize: {
-                width: obj.width,
-                height: obj.height
-              }
-            });
-            return;
-          }
-          size.width = size.height = null;
-        }
-        function done() {
-          animationObj = null;
-          if (allowResize) {
-            hasResizeEventRegistered = false;
-            global.removeEventListener("resize", onResize);
-          }
-          if (isLibCanvas && canvas2) {
-            if (document.body.contains(canvas2)) {
-              document.body.removeChild(canvas2);
-            }
-            canvas2 = null;
-            initialized = false;
-          }
-        }
-        if (allowResize && !hasResizeEventRegistered) {
-          hasResizeEventRegistered = true;
-          global.addEventListener("resize", onResize, false);
-        }
-        if (worker) {
-          return worker.fire(options, size, done);
-        }
-        return fireLocal(options, size, done);
-      }
-      fire.reset = function() {
-        if (worker) {
-          worker.reset();
-        }
-        if (animationObj) {
-          animationObj.reset();
-        }
-      };
-      return fire;
-    }
-    var defaultFire;
-    function getDefaultFire() {
-      if (!defaultFire) {
-        defaultFire = confettiCannon(null, { useWorker: true, resize: true });
-      }
-      return defaultFire;
-    }
-    function transformPath2D(pathString, pathMatrix, x, y, scaleX, scaleY, rotation) {
-      var path2d = new Path2D(pathString);
-      var t1 = new Path2D();
-      t1.addPath(path2d, new DOMMatrix(pathMatrix));
-      var t2 = new Path2D();
-      t2.addPath(t1, new DOMMatrix([
-        Math.cos(rotation) * scaleX,
-        Math.sin(rotation) * scaleX,
-        -Math.sin(rotation) * scaleY,
-        Math.cos(rotation) * scaleY,
-        x,
-        y
-      ]));
-      return t2;
-    }
-    function shapeFromPath(pathData) {
-      if (!canUsePaths) {
-        throw new Error("path confetti are not supported in this browser");
-      }
-      var path, matrix;
-      if (typeof pathData === "string") {
-        path = pathData;
-      } else {
-        path = pathData.path;
-        matrix = pathData.matrix;
-      }
-      var path2d = new Path2D(path);
-      var tempCanvas = document.createElement("canvas");
-      var tempCtx = tempCanvas.getContext("2d");
-      if (!matrix) {
-        var maxSize = 1e3;
-        var minX = maxSize;
-        var minY = maxSize;
-        var maxX = 0;
-        var maxY = 0;
-        var width, height;
-        for (var x = 0; x < maxSize; x += 2) {
-          for (var y = 0; y < maxSize; y += 2) {
-            if (tempCtx.isPointInPath(path2d, x, y, "nonzero")) {
-              minX = Math.min(minX, x);
-              minY = Math.min(minY, y);
-              maxX = Math.max(maxX, x);
-              maxY = Math.max(maxY, y);
-            }
-          }
-        }
-        width = maxX - minX;
-        height = maxY - minY;
-        var maxDesiredSize = 10;
-        var scale = Math.min(maxDesiredSize / width, maxDesiredSize / height);
-        matrix = [
-          scale,
-          0,
-          0,
-          scale,
-          -Math.round(width / 2 + minX) * scale,
-          -Math.round(height / 2 + minY) * scale
-        ];
-      }
-      return {
-        type: "path",
-        path,
-        matrix
-      };
-    }
-    function shapeFromText(textData) {
-      var text3, scalar = 1, color2 = "#000000", fontFamily = '"Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", "EmojiOne Color", "Android Emoji", "Twemoji Mozilla", "system emoji", sans-serif';
-      if (typeof textData === "string") {
-        text3 = textData;
-      } else {
-        text3 = textData.text;
-        scalar = "scalar" in textData ? textData.scalar : scalar;
-        fontFamily = "fontFamily" in textData ? textData.fontFamily : fontFamily;
-        color2 = "color" in textData ? textData.color : color2;
-      }
-      var fontSize = 10 * scalar;
-      var font = "" + fontSize + "px " + fontFamily;
-      var canvas2 = new OffscreenCanvas(fontSize, fontSize);
-      var ctx2 = canvas2.getContext("2d");
-      ctx2.font = font;
-      var size = ctx2.measureText(text3);
-      var width = Math.ceil(size.actualBoundingBoxRight + size.actualBoundingBoxLeft);
-      var height = Math.ceil(size.actualBoundingBoxAscent + size.actualBoundingBoxDescent);
-      var padding = 2;
-      var x = size.actualBoundingBoxLeft + padding;
-      var y = size.actualBoundingBoxAscent + padding;
-      width += padding + padding;
-      height += padding + padding;
-      canvas2 = new OffscreenCanvas(width, height);
-      ctx2 = canvas2.getContext("2d");
-      ctx2.font = font;
-      ctx2.fillStyle = color2;
-      ctx2.fillText(text3, x, y);
-      var scale = 1 / scalar;
-      return {
-        type: "bitmap",
-        // TODO these probably need to be transfered for workers
-        bitmap: canvas2.transferToImageBitmap(),
-        matrix: [scale, 0, 0, scale, -width * scale / 2, -height * scale / 2]
-      };
-    }
-    module2.exports = function() {
-      return getDefaultFire().apply(this, arguments);
-    };
-    module2.exports.reset = function() {
-      getDefaultFire().reset();
-    };
-    module2.exports.create = confettiCannon;
-    module2.exports.shapeFromPath = shapeFromPath;
-    module2.exports.shapeFromText = shapeFromText;
-  })((function() {
-    if (typeof window !== "undefined") {
-      return window;
-    }
-    if (typeof self !== "undefined") {
-      return self;
-    }
-    return this || {};
-  })(), module, false);
-  var confetti_module_default = module.exports;
-  var create = module.exports.create;
-
-  // data/broadcast.json
-  var broadcast_default = [
-    [
-      "X02",
-      "G19",
-      "G22b",
-      "G34",
-      "G27",
-      "G23d",
-      "G30",
-      "",
-      "G35",
-      "G04",
-      "G22c",
-      ""
-    ],
-    [
-      "G26g",
-      "G29",
-      "G26f",
-      "G26h",
-      "G26j",
-      "G09",
-      "G21d",
-      "G36",
-      "G10",
-      "G06",
-      "G07",
-      "G15"
-    ],
-    [
-      "G36f",
-      "G26",
-      "G36h",
-      "G36b",
-      "G26b",
-      "G36d",
-      "G23r",
-      "G36e",
-      "G13",
-      "G02",
-      "G11",
-      ""
-    ],
-    [
-      "G26d",
-      "G28",
-      "G22e",
-      "G44",
-      "G23m",
-      "G18",
-      "G23k",
-      "G36g",
-      "G43",
-      "G14",
-      "G38",
-      "G03"
-    ],
-    [
-      "G21c",
-      "G21",
-      "G21b",
-      "G23p",
-      "G23o",
-      "G22f",
-      "G25e",
-      "G22",
-      "G25",
-      "G24",
-      "G20",
-      "G48"
-    ],
-    [
-      "G23c",
-      "G16",
-      "X02c",
-      "G23t",
-      "G26e",
-      "G42",
-      "G26k",
-      "",
-      "G01",
-      "G08",
-      "G32",
-      "X02h"
-    ],
-    [
-      "G26c",
-      "G12",
-      "G23f",
-      "G22d",
-      "G23e",
-      "G25f",
-      "G23h",
-      "X02e",
-      "G23",
-      "G31",
-      "G17",
-      "G50"
-    ],
-    [
-      "G36c",
-      "G26i",
-      "G23l",
-      "G22g",
-      "G25b",
-      "G23b",
-      "",
-      "X02b",
-      "G37",
-      "G49",
-      "X03",
-      "G47"
-    ],
-    [
-      "G23g",
-      "G25c",
-      "G25d",
-      "G33",
-      "G23s",
-      "G39",
-      "X02f",
-      "G23u",
-      "",
-      "G41",
-      "G46",
-      "X02g"
-    ],
-    [
-      "X02d",
-      "G23j",
-      "G23q",
-      "G23i",
-      "G23v",
-      "G05",
-      "G23n",
-      "X01",
-      "G40",
-      "G45",
-      "",
-      "G24b"
-    ]
-  ];
-
-  // src/lesson.ts
-  var paper = "#fff4e3";
-  var lime = "#dfff38";
-  var pink = "#ff6598";
-  var mint = "#66efdf";
-  var ink = "#181127";
-  var panel = "#362854";
-  var edge = "#765b99";
-  var gold = "#ffc653";
-  var unit = (a2) => Math.max(0, Math.min(1, a2));
-  function ease(a2) {
-    const k = unit(a2);
-    return k * k * (3 - 2 * k);
-  }
-  function box(c2, x, y, w, h, r, color2) {
-    c2.fillStyle = color2;
-    c2.beginPath();
-    c2.roundRect(x - w / 2, y - h / 2, w, h, r);
-    c2.fill();
-  }
-  function dot(c2, x, y, r, color2) {
-    c2.fillStyle = color2;
-    c2.beginPath();
-    c2.arc(x, y, r, 0, 2 * Math.PI);
-    c2.fill();
-  }
-  function line(c2, color2, w, ...points2) {
-    c2.beginPath();
-    points2.forEach(([x, y], i) => i ? c2.lineTo(x, y) : c2.moveTo(x, y));
-    c2.strokeStyle = color2;
-    c2.lineWidth = w;
-    c2.stroke();
-  }
-  function text(c2, word, x, y, size, color2) {
-    c2.fillStyle = color2;
-    c2.font = "900 " + size + "px Rubik, Arial, sans-serif";
-    c2.fillText(word, x, y + 1);
-  }
-  function tick(c2, x, y) {
-    dot(c2, x, y, 21, ink);
-    dot(c2, x, y, 17, lime);
-    line(c2, ink, 5, [x - 8, y], [x - 2, y + 6], [x + 9, y - 7]);
-  }
-  function arrow(c2, x, y, angle, color2) {
-    c2.save();
-    c2.translate(x, y);
-    c2.rotate(angle);
-    line(c2, color2, 5, [-13, 0], [13, 0]);
-    line(c2, color2, 5, [3, -10], [13, 0], [3, 10]);
-    c2.restore();
-  }
-  function key(c2, x, y, label2, pressed2, w = 62) {
-    const k = y + (pressed2 ? 5 : -2);
-    box(c2, x, y + 7, w, 49, 11, pressed2 ? "#8a9d21" : edge);
-    box(c2, x, k, w, 49, 11, pressed2 ? lime : paper);
-    if (typeof label2 === "number") arrow(c2, x, k, label2 * Math.PI / 2, ink);
-    else text(c2, label2, x, k, label2.length > 1 ? 26 : 32, ink);
-    if (pressed2)
-      for (const i of [-1, 1]) line(c2, lime, 4, [x + i * (w / 2 - 8), k - 30], [x + i * (w / 2 - 1), k - 38]);
-  }
-  function hand(c2, x, y, pressed2) {
-    c2.save();
-    c2.translate(x, y);
-    c2.rotate(-0.24);
-    if (pressed2) {
-      for (const a2 of [2.9, 3.7, 4.7, 5.7, 6.4])
-        line(c2, lime, 4, [Math.cos(a2) * 14, Math.sin(a2) * 14], [Math.cos(a2) * 22, Math.sin(a2) * 22]);
-    }
-    c2.scale(pressed2 ? 0.88 : 1, pressed2 ? 0.88 : 1);
-    c2.beginPath();
-    c2.moveTo(-6, 24);
-    c2.lineTo(-6, 6);
-    c2.bezierCurveTo(-6, -2, 6, -2, 6, 6);
-    c2.lineTo(6, 18);
-    c2.quadraticCurveTo(13, 14, 17, 20);
-    c2.quadraticCurveTo(24, 18, 27, 24);
-    c2.quadraticCurveTo(44, 21, 34, 50);
-    c2.lineTo(30, 56);
-    c2.lineTo(3, 56);
-    c2.lineTo(-17, 33);
-    c2.bezierCurveTo(-23, 25, -16, 19, -6, 27);
-    c2.closePath();
-    c2.strokeStyle = ink;
-    c2.lineWidth = 7;
-    c2.stroke();
-    c2.fillStyle = paper;
-    c2.fill();
-    for (const i of [6, 17, 27]) line(c2, ink, 2, [i, Math.max(19, i - 4)], [i, 29]);
-    box(c2, 17, 57, 36, 13, 4, ink);
-    box(c2, 17, 57, 30, 7, 2, pressed2 ? lime : pink);
-    c2.restore();
-  }
-  function face(c2, x, y, r, style = 1) {
-    c2.save();
-    c2.translate(x, y);
-    c2.scale(r / 30, r / 30);
-    dot(c2, 0, 0, 32, ink);
-    dot(c2, 0, 0, 28, [pink, gold, mint][style]);
-    if (style === 1) {
-      box(c2, -10, -4, 17, 14, 5, ink);
-      box(c2, 10, -4, 17, 14, 5, ink);
-      line(c2, ink, 4, [-6, -5], [6, -5]);
-      line(c2, paper, 2, [-14, -4], [-10, -8]);
-    } else for (const dir of [-1, 1]) dot(c2, 10 * dir, -5, 4, ink);
-    if (style === 0) dot(c2, 0, 12, 6, ink);
-    else if (style === 2) line(c2, ink, 5, [-10, 13], [10, 13]);
-    else {
-      c2.beginPath();
-      c2.arc(0, 5, 11, 0.22, 2.92);
-      c2.lineWidth = 4;
-      c2.strokeStyle = ink;
-      c2.stroke();
-    }
-    c2.restore();
-  }
-  function choice(c2, n, t) {
-    const four = n === 7, pick = four ? 2 : 1, selected2 = t >= 1.72, hit = t >= 1.72 && t < 2.19;
-    const shift = ease((t - 0.94) / 0.78);
-    for (let i = 0; i < (four ? 4 : 3); i++) {
-      const win = selected2 && i === pick;
-      const y = four ? 56 + 84 * Math.floor(i / 2) : 100;
-      key(c2, four ? 113 + 77 * (i % 2) : 83 + 75 * i, y, String(i + 1), win && hit);
-      const x = four ? 405 + 153 * (i % 2) : n === 6 ? 484 : 355 + 128 * i;
-      const cy = n === 6 ? 42 + i * 57 : y;
-      const w = four ? 144 : n === 6 ? 311 : 111, h = four ? 75 : n === 6 ? 47 : 143;
-      box(c2, x, cy, w, h, 13, win ? lime : edge);
-      box(c2, x, cy, w - 8, h - 8, 9, win ? "#294644" : panel);
-      if (four) {
-        if (t > 0.82 && i === pick) face(c2, x + 12, cy, 28);
-        else {
-          line(c2, edge, 6, [x - 31, cy + 15], [x - 10, cy - 6], [x + 11, cy + 14], [x + 29, cy - 4]);
-          dot(c2, x + 35, cy - 16, 6, t > 0.65 && t < 0.82 ? paper : pink);
-        }
-      } else if (n === 6) {
-        for (const j of [0, 1])
-          box(
-            c2,
-            x + 102 - (137 + i * 19 + j * 27) / 2,
-            cy - 6 + j * 13,
-            137 + i * 19 + j * 27,
-            6,
-            3,
-            win ? mint : paper
-          );
-      } else face(c2, x, cy + 6, 37, i);
-      const badgeX = x - w / 2 + 22, badgeY = cy - h / 2 + 21;
-      dot(c2, badgeX, badgeY, 15, win ? lime : paper);
-      text(c2, String(i + 1), badgeX, badgeY, 22, ink);
-      if (win) tick(c2, x + w / 2 - 9, cy - h / 2 + 7);
-    }
-    hand(c2, (four ? 451 : 520) + (1 - shift) * 91, (four ? 126 : 110) + (1 - shift) * 12, hit);
-  }
-  function gallery(c2, t) {
-    const dir = t < 3.4 ? -1 : 1, a2 = t % 3.4;
-    const drag = ease((a2 - 0.51) / 1.35), done = a2 >= 1.86;
-    for (const side of [-1, 1]) {
-      const x2 = 360 + side * 216, active3 = dir === side;
-      const color2 = active3 ? done ? lime : mint : edge;
-      box(c2, x2, 70, 110, 97, 16, color2);
-      box(c2, x2, 70, 100, 87, 12, panel);
-      if (side < 0) {
-        dot(c2, x2, 70, 28, color2);
-        dot(c2, x2, 70, 21, panel);
-        for (const i of [-1, 1]) line(c2, color2, 6, [x2 - 14, 70 + 14 * i], [x2 + 14, 70 - 14 * i]);
-        dot(c2, x2, 70, 9, color2);
-      } else {
-        box(c2, x2, 69, 71, 53, 5, color2);
-        box(c2, x2, 69, 63, 45, 3, panel);
-        dot(c2, x2 + 15, 60, 7, color2);
-        line(c2, color2, 6, [x2 - 25, 83], [x2 - 10, 65], [x2 + 11, 85], [x2 + 19, 77], [x2 + 25, 83]);
-      }
-      key(c2, x2, 156, side < 0 ? 2 : 0, active3 && a2 > 0.45 && a2 < 0.96);
-      arrow(c2, 360 + side * 122, 71, side < 0 ? Math.PI : 0, color2);
-    }
-    const x = 360 + dir * 216 * drag;
-    c2.save();
-    c2.translate(x, 75);
-    c2.rotate(dir * 0.1 * Math.sin(Math.PI * drag));
-    const s = 1 - drag * 0.4;
-    c2.scale(s, s);
-    box(c2, 0, 0, 95, 116, 9, paper);
-    box(c2, 0, -7, 82, 86, 5, pink);
-    face(c2, 0, -7, 31);
-    c2.restore();
-    if (done) tick(c2, x + 41, 37);
-    hand(c2, x + 6, 92, a2 > 0.42 && a2 < 1.92);
-  }
-  function food(c2, t) {
-    const order = [1, 3, 0], preview = t < 1.68;
-    const step = preview ? t / 0.52 : (t - 1.68) / 0.6;
-    const active3 = order[Math.floor(step)];
-    for (let i = 0; i < 4; i++) {
-      const x = 148 + i * 141, lit = i === active3 && step % 1 < 0.8;
-      dot(c2, x, 65, 52, lit ? preview ? mint : lime : edge);
-      dot(c2, x, 65, 45, panel);
-      if (i === 0) {
-        c2.beginPath();
-        c2.moveTo(x - 32, 83);
-        c2.lineTo(x + 3, 35);
-        c2.lineTo(x + 33, 83);
-        c2.fillStyle = gold;
-        c2.fill();
-        for (let j = 0; j < 3; j++) line(c2, "#ac511f", 4, [x - 12 + 9 * j, 65], [x - 7 + 9 * j, 72]);
-      } else if (i === 3) {
-        dot(c2, x, 65, 31, gold);
-        for (const [a2, b2] of [
-          [10, 13],
-          [-10, -13],
-          [-13, 11],
-          [13, -9],
-          [0, 0]
-        ])
-          dot(c2, x + a2, 65 + b2, 5, ink);
-      } else {
-        if (i === 2) {
-          dot(c2, x + 21, 64, 15, paper);
-          dot(c2, x + 21, 64, 9, panel);
-        }
-        box(c2, x, 65, 43, 54, 8, paper);
-        box(c2, x, 69, 35, 36, 5, i === 1 ? mint : "#9f5428");
-        if (i === 2) box(c2, x, 93, 64, 6, 3, paper);
-      }
-      key(c2, x, 156, String(i + 1), lit && !preview);
-    }
-    if (preview) {
-      c2.beginPath();
-      c2.ellipse(55, 65, 28, 17, 0, 0, Math.PI * 2);
-      c2.fillStyle = paper;
-      c2.fill();
-      dot(c2, 55, 65, 13, mint);
-      dot(c2, 55, 65, 8, ink);
-    } else {
-      const index = Math.min(2, Math.floor(step));
-      const previous = order[Math.max(0, index - 1)];
-      const to = previous + (order[index] - previous) * ease(step % 1 / 0.38);
-      hand(c2, 169 + 141 * to, 83, step % 1 > 0.38 && step % 1 < 0.8);
-      if (step > 2.85) tick(c2, 658, 67);
-    }
-  }
-  function clinic(c2, t) {
-    const stopped = t >= 1.78, hit = stopped && t < 2.27;
-    key(c2, 151, 91, "רווח", hit, 181);
-    hand(c2, 170, 101 + 12 * ease(t / 1.72), hit);
-    const x = 480 + 119 * Math.sin(2 * Math.PI * unit(t / 1.78));
-    box(c2, 480, 100, 340, 131, 23, panel);
-    box(c2, 480, 100, 88, 131, 0, "#355648");
-    for (const y of [65, 131]) {
-      line(c2, edge, 4, [327, y], [633, y]);
-      for (const a2 of [436, 524]) line(c2, paper, 6, [a2, y - 15], [a2, y + 15]);
-    }
-    face(c2, x, 99, 31);
-    dot(c2, x, 65, 7, Math.abs(x - 480) < 44 ? lime : pink);
-    if (stopped) tick(c2, 551, 41);
-  }
-  function mic(c2, t) {
-    const held = t < 1.81, warning = t >= 1.57 && t < 1.92, color2 = warning ? gold : held ? lime : pink;
-    key(c2, 162, 86, "רווח", held, 198);
-    hand(c2, held ? 185 : 224, held ? 111 : 18, held);
-    const x = 466;
-    for (const sign2 of [-1, 1])
-      for (let i = 0; i < 6; i++) {
-        const height = held ? 25 + 64 * Math.abs(Math.sin(i * 0.81 + t * 7)) : 8;
-        box(c2, x + sign2 * (73 + 18 * i), 95, 10, height, 5, color2);
-      }
-    box(c2, x, 77, 62, 94, 31, color2);
-    for (const j of [0, 1, 2]) box(c2, x, 56 + 12 * j, 31, 5, 3, ink);
-    c2.beginPath();
-    c2.arc(x, 95, 44, 0, Math.PI);
-    c2.lineWidth = 9;
-    c2.strokeStyle = paper;
-    c2.stroke();
-    line(c2, paper, 9, [x, 139], [x, 165]);
-    line(c2, paper, 9, [x - 26, 165], [x + 26, 165]);
-    if (!held) {
-      line(c2, ink, 19, [x - 49, 136], [x + 48, 34]);
-      line(c2, pink, 10, [x - 49, 136], [x + 48, 34]);
-    }
-    text(c2, held ? "להחזיק" : "לשחרר", 151, held ? 34 : 156, 24, color2);
-  }
-  function wedding(c2, t) {
-    const inside = t < 3.32, phase = t % 3.32, k = ease((phase - 0.55) / 1.35), move = k > 0 && k < 1;
-    const x = inside ? 309 + 173 * k : 482 - 173 * k;
-    const flash = phase > 2.12;
-    for (const sign2 of [-1, 1]) key(c2, 125 + sign2 * 40, 101, sign2 < 0 ? 2 : 0, move && sign2 > 0 === inside);
-    box(c2, 485, 97, 198, 144, 17, panel);
-    for (const s of [-1, 1])
-      for (const v of [-1, 1]) {
-        const px2 = 485 + s * 98, py2 = 97 + v * 72;
-        line(c2, flash ? lime : paper, 7, [px2 - s * 26, py2], [px2, py2], [px2, py2 - v * 26]);
-      }
-    if (!flash) arrow(c2, 391, 96, inside ? 0 : Math.PI, mint);
-    face(c2, x, 94, 40);
-    dot(c2, x, 43, 8, pink);
-    if (flash) tick(c2, 580, 38);
-    hand(c2, x + 15, 115, move);
-    text(c2, inside ? "פנימה" : "החוצה", 641, 102, 26, mint);
-  }
-  function glass(c2, t) {
-    const p = [
-      [304, 132],
-      [385, 132],
-      [385, 60],
-      [490, 60],
-      [490, 132],
-      [603, 132]
-    ];
-    const f = unit((t - 0.23) / 2.97) * 5, j = Math.min(4, Math.floor(f));
-    const [a2, b2] = p[j], [u, v] = p[j + 1], x = a2 + (u - a2) * (f - j), y = b2 + (v - b2) * (f - j);
-    const direction = [0, -1, 0, 1, 0][j];
-    for (const k of [2, -1, 1, 0])
-      key(
-        c2,
-        133 + (k === 2 ? -70 : k === 0 ? 70 : 0),
-        k === -1 ? 57 : 129,
-        k,
-        direction === k && f > 0 && f < 5
-      );
-    line(c2, edge, 65, ...p);
-    line(c2, panel, 55, ...p);
-    c2.setLineDash([3, 10]);
-    line(c2, paper, 4, ...p);
-    c2.setLineDash([]);
-    line(c2, mint, 6, ...p.slice(0, j + 1), [x, y]);
-    dot(c2, 603, 132, 29, lime);
-    text(c2, "א", 603, 132, 33, ink);
-    dot(c2, x, y, 25, paper);
-    dot(c2, x, y, 21, "#55adcc");
-    dot(c2, x, y, 16, ink);
-    if (f < 5) {
-      dot(c2, x - 9, y - 11, 4, paper);
-      hand(c2, x + 2, y - 1, f > 0);
-    } else tick(c2, x, y);
-  }
-  function gate(c2, t) {
-    const k = ease((t - 1.34) / 0.52), angle = (k - 1) * Math.PI / 2;
-    key(c2, 115, 93, 2, false);
-    key(c2, 194, 93, 0, t >= 1.34 && t < 1.88);
-    const x = 460, y = 100;
-    dot(c2, x, y, 69, panel);
-    face(c2, x, y, 29);
-    c2.beginPath();
-    c2.arc(x, y, 61, angle + 0.46, angle + Math.PI * 2 - 0.46);
-    c2.strokeStyle = k === 1 ? lime : paper;
-    c2.lineWidth = 13;
-    c2.stroke();
-    for (const i of [0, 1, 2, 3]) {
-      const a2 = Math.PI * i / 2, px2 = x + Math.cos(a2) * 87, py2 = y + Math.sin(a2) * 87;
-      c2.save();
-      c2.translate(px2, py2);
-      c2.rotate(a2);
-      line(c2, i === 0 ? lime : edge, 7, [5, -13], [-5, 0], [5, 13]);
-      c2.restore();
-    }
-    if (k === 1) tick(c2, 608, 67);
-    hand(c2, 553 + 78 * (1 - ease(t / 1.34)), 110, t >= 1.34 && t < 1.88);
-  }
-  function lesson(c2, n, t, reduced) {
-    c2.save();
-    c2.clearRect(0, 0, 720, 200);
-    c2.lineCap = "round";
-    c2.lineJoin = "round";
-    c2.direction = "ltr";
-    c2.textAlign = "center";
-    c2.textBaseline = "middle";
-    const time = reduced ? [1.9, 0.91, 2.01, 1.87, 0.8, 1.9, 1.9, 1.55, 1.64, 1.71][n - 1] : Math.max(0, t);
-    switch (n) {
-      case 1:
-      case 6:
-      case 7:
-        choice(c2, n, time % 3.23);
-        break;
-      case 2:
-        gallery(c2, time % 6.8);
-        break;
-      case 3:
-        food(c2, time % 3.89);
-        break;
-      case 4:
-        clinic(c2, time % 3.18);
-        break;
-      case 5:
-        mic(c2, time % 2.81);
-        break;
-      case 8:
-        wedding(c2, time % 6.64);
-        break;
-      case 9:
-        glass(c2, time % 3.89);
-        break;
-      case 10:
-        gate(c2, time % 3.32);
-        break;
-    }
-    c2.restore();
   }
 
   // node_modules/three/build/three.core.js
@@ -1573,16 +251,16 @@
   var _cache = {};
   var _setConsoleFunction = null;
   function log(...params) {
-    const message = "THREE." + params.shift();
+    const message2 = "THREE." + params.shift();
     if (_setConsoleFunction) {
-      _setConsoleFunction("log", message, ...params);
+      _setConsoleFunction("log", message2, ...params);
     } else {
-      console.log(message, ...params);
+      console.log(message2, ...params);
     }
   }
   function enhanceLogMessage(params) {
-    const message = params[0];
-    if (typeof message === "string" && message.startsWith("TSL:")) {
+    const message2 = params[0];
+    if (typeof message2 === "string" && message2.startsWith("TSL:")) {
       const stackTrace = params[1];
       if (stackTrace && stackTrace.isStackTrace) {
         params[0] += " " + stackTrace.getLocation();
@@ -1594,36 +272,36 @@
   }
   function warn(...params) {
     params = enhanceLogMessage(params);
-    const message = "THREE." + params.shift();
+    const message2 = "THREE." + params.shift();
     if (_setConsoleFunction) {
-      _setConsoleFunction("warn", message, ...params);
+      _setConsoleFunction("warn", message2, ...params);
     } else {
       const stackTrace = params[0];
       if (stackTrace && stackTrace.isStackTrace) {
-        console.warn(stackTrace.getError(message));
+        console.warn(stackTrace.getError(message2));
       } else {
-        console.warn(message, ...params);
+        console.warn(message2, ...params);
       }
     }
   }
   function error(...params) {
     params = enhanceLogMessage(params);
-    const message = "THREE." + params.shift();
+    const message2 = "THREE." + params.shift();
     if (_setConsoleFunction) {
-      _setConsoleFunction("error", message, ...params);
+      _setConsoleFunction("error", message2, ...params);
     } else {
       const stackTrace = params[0];
       if (stackTrace && stackTrace.isStackTrace) {
-        console.error(stackTrace.getError(message));
+        console.error(stackTrace.getError(message2));
       } else {
-        console.error(message, ...params);
+        console.error(message2, ...params);
       }
     }
   }
   function warnOnce(...params) {
-    const message = params.join(" ");
-    if (message in _cache) return;
-    _cache[message] = true;
+    const message2 = params.join(" ");
+    if (message2 in _cache) return;
+    _cache[message2] = true;
     warn(...params);
   }
   function probeAsync(gl, sync, interval) {
@@ -1762,15 +440,15 @@
   }
   function denormalize(value, array) {
     if (array.constructor === Float32Array || typeof Float16Array !== "undefined" && array.constructor === Float16Array) return value;
-    const scale = getNormalizationScale(array);
-    if (scale === void 0) throw new Error("THREE.MathUtils: Invalid component type.");
-    return Math.max(value / scale, -1);
+    const scale2 = getNormalizationScale(array);
+    if (scale2 === void 0) throw new Error("THREE.MathUtils: Invalid component type.");
+    return Math.max(value / scale2, -1);
   }
   function normalize(value, array) {
     if (array.constructor === Float32Array || typeof Float16Array !== "undefined" && array.constructor === Float16Array) return value;
-    const scale = getNormalizationScale(array);
-    if (scale === void 0) throw new Error("THREE.MathUtils: Invalid component type.");
-    return Math.round(value * scale);
+    const scale2 = getNormalizationScale(array);
+    if (scale2 === void 0) throw new Error("THREE.MathUtils: Invalid component type.");
+    return Math.round(value * scale2);
   }
   var Vector2 = class {
     static {
@@ -2426,9 +1104,9 @@
         let s = 1 - t;
         if (dot2 < 0.9995) {
           const theta = Math.acos(dot2);
-          const sin8 = Math.sin(theta);
-          s = Math.sin(s * theta) / sin8;
-          t = Math.sin(t * theta) / sin8;
+          const sin10 = Math.sin(theta);
+          s = Math.sin(s * theta) / sin10;
+          t = Math.sin(t * theta) / sin10;
           x0 = x0 * s + x1 * t;
           y0 = y0 * s + y1 * t;
           z0 = z0 * s + z1 * t;
@@ -2579,14 +1257,14 @@
      */
     setFromEuler(euler, update = true) {
       const x = euler._x, y = euler._y, z = euler._z, order = euler._order;
-      const cos8 = Math.cos;
-      const sin8 = Math.sin;
-      const c1 = cos8(x / 2);
-      const c2 = cos8(y / 2);
-      const c3 = cos8(z / 2);
-      const s1 = sin8(x / 2);
-      const s2 = sin8(y / 2);
-      const s3 = sin8(z / 2);
+      const cos10 = Math.cos;
+      const sin10 = Math.sin;
+      const c1 = cos10(x / 2);
+      const c2 = cos10(y / 2);
+      const c3 = cos10(z / 2);
+      const s1 = sin10(x / 2);
+      const s2 = sin10(y / 2);
+      const s3 = sin10(z / 2);
       switch (order) {
         case "XYZ":
           this._x = s1 * c2 * c3 + c1 * s2 * s3;
@@ -2876,9 +1554,9 @@
       let s = 1 - t;
       if (dot2 < 0.9995) {
         const theta = Math.acos(dot2);
-        const sin8 = Math.sin(theta);
-        s = Math.sin(s * theta) / sin8;
-        t = Math.sin(t * theta) / sin8;
+        const sin10 = Math.sin(theta);
+        s = Math.sin(s * theta) / sin10;
+        t = Math.sin(t * theta) / sin10;
         this._x = this._x * s + x * t;
         this._y = this._y * s + y * t;
         this._z = this._z * s + z * t;
@@ -7003,14 +5681,14 @@
      * @param {Vector3} scale - The scale vector.
      * @return {Matrix4} A reference to this matrix.
      */
-    compose(position, quaternion, scale) {
+    compose(position, quaternion, scale2) {
       const te = this.elements;
       const x = quaternion._x, y = quaternion._y, z = quaternion._z, w = quaternion._w;
       const x2 = x + x, y2 = y + y, z2 = z + z;
       const xx = x * x2, xy = x * y2, xz = x * z2;
       const yy = y * y2, yz = y * z2, zz = z * z2;
       const wx = w * x2, wy = w * y2, wz = w * z2;
-      const sx = scale.x, sy = scale.y, sz = scale.z;
+      const sx = scale2.x, sy = scale2.y, sz = scale2.z;
       te[0] = (1 - (yy + zz)) * sx;
       te[1] = (xy + wz) * sx;
       te[2] = (xz - wy) * sx;
@@ -7042,14 +5720,14 @@
      * @param {Vector3} scale - The scale vector.
      * @return {Matrix4} A reference to this matrix.
      */
-    decompose(position, quaternion, scale) {
+    decompose(position, quaternion, scale2) {
       const te = this.elements;
       position.x = te[12];
       position.y = te[13];
       position.z = te[14];
       const det = this.determinantAffine();
       if (det === 0) {
-        scale.set(1, 1, 1);
+        scale2.set(1, 1, 1);
         quaternion.identity();
         return this;
       }
@@ -7071,9 +5749,9 @@
       _m1$2.elements[9] *= invSZ;
       _m1$2.elements[10] *= invSZ;
       quaternion.setFromRotationMatrix(_m1$2);
-      scale.x = sx;
-      scale.y = sy;
-      scale.z = sz;
+      scale2.x = sx;
+      scale2.y = sy;
+      scale2.z = sz;
       return this;
     }
     /**
@@ -7636,7 +6314,7 @@
       const position = new Vector3();
       const rotation = new Euler();
       const quaternion = new Quaternion();
-      const scale = new Vector3(1, 1, 1);
+      const scale2 = new Vector3(1, 1, 1);
       function onRotationChange() {
         quaternion.setFromEuler(rotation, false);
       }
@@ -7691,7 +6369,7 @@
         scale: {
           configurable: true,
           enumerable: true,
-          value: scale
+          value: scale2
         },
         /**
          * Represents the object's model-view matrix.
@@ -8455,8 +7133,8 @@
           const shapes = parameters.shapes;
           if (Array.isArray(shapes)) {
             for (let i = 0, l = shapes.length; i < l; i++) {
-              const shape2 = shapes[i];
-              serialize(meta.shapes, shape2);
+              const shape3 = shapes[i];
+              serialize(meta.shapes, shape3);
             }
           } else {
             serialize(meta.shapes, shapes);
@@ -11061,8 +9739,8 @@
      * @private
      */
     _denormalize(value) {
-      const scale = this._normalizationScale;
-      return scale !== void 0 ? Math.max(value / scale, -1) : denormalize(value, this.array);
+      const scale2 = this._normalizationScale;
+      return scale2 !== void 0 ? Math.max(value / scale2, -1) : denormalize(value, this.array);
     }
     /**
      * Normalizes the value using cached normalization factor.
@@ -11070,8 +9748,8 @@
      * @private
      */
     _normalize(value) {
-      const scale = this._normalizationScale;
-      return scale !== void 0 ? Math.round(value * scale) : normalize(value, this.array);
+      const scale2 = this._normalizationScale;
+      return scale2 !== void 0 ? Math.round(value * scale2) : normalize(value, this.array);
     }
   };
   var Uint16BufferAttribute = class extends BufferAttribute {
@@ -12676,8 +11354,8 @@
      * @private
      */
     _denormalize(value) {
-      const scale = this._normalizationScale;
-      return scale !== void 0 ? Math.max(value / scale, -1) : denormalize(value, this.data.array);
+      const scale2 = this._normalizationScale;
+      return scale2 !== void 0 ? Math.max(value / scale2, -1) : denormalize(value, this.data.array);
     }
     /**
      * Normalizes the value using cached normalization factor.
@@ -12685,8 +11363,8 @@
      * @private
      */
     _normalize(value) {
-      const scale = this._normalizationScale;
-      return scale !== void 0 ? Math.round(value * scale) : normalize(value, this.data.array);
+      const scale2 = this._normalizationScale;
+      return scale2 !== void 0 ? Math.round(value * scale2) : normalize(value, this.data.array);
     }
   };
   var _vector1 = /* @__PURE__ */ new Vector3();
@@ -13659,21 +12337,21 @@
         _worldScale.multiplyScalar(-_mvPosition.z);
       }
       const rotation = this.material.rotation;
-      let sin8, cos8;
+      let sin10, cos10;
       if (rotation !== 0) {
-        cos8 = Math.cos(rotation);
-        sin8 = Math.sin(rotation);
+        cos10 = Math.cos(rotation);
+        sin10 = Math.sin(rotation);
       }
       const center = this.center;
-      transformVertex(_vA$1.set(-0.5, -0.5, 0), _mvPosition, center, _worldScale, sin8, cos8);
-      transformVertex(_vB$1.set(0.5, -0.5, 0), _mvPosition, center, _worldScale, sin8, cos8);
-      transformVertex(_vC$1.set(0.5, 0.5, 0), _mvPosition, center, _worldScale, sin8, cos8);
+      transformVertex(_vA$1.set(-0.5, -0.5, 0), _mvPosition, center, _worldScale, sin10, cos10);
+      transformVertex(_vB$1.set(0.5, -0.5, 0), _mvPosition, center, _worldScale, sin10, cos10);
+      transformVertex(_vC$1.set(0.5, 0.5, 0), _mvPosition, center, _worldScale, sin10, cos10);
       _uvA$1.set(0, 0);
       _uvB$1.set(1, 0);
       _uvC$1.set(1, 1);
       let intersect2 = raycaster.ray.intersectTriangle(_vA$1, _vB$1, _vC$1, false, _intersectPoint);
       if (intersect2 === null) {
-        transformVertex(_vB$1.set(-0.5, 0.5, 0), _mvPosition, center, _worldScale, sin8, cos8);
+        transformVertex(_vB$1.set(-0.5, 0.5, 0), _mvPosition, center, _worldScale, sin10, cos10);
         _uvB$1.set(0, 1);
         intersect2 = raycaster.ray.intersectTriangle(_vA$1, _vC$1, _vB$1, false, _intersectPoint);
         if (intersect2 === null) {
@@ -13704,11 +12382,11 @@
       return data;
     }
   };
-  function transformVertex(vertexPosition, mvPosition, center, scale, sin8, cos8) {
-    _alignedPosition.subVectors(vertexPosition, center).addScalar(0.5).multiply(scale);
-    if (sin8 !== void 0) {
-      _rotatedPosition.x = cos8 * _alignedPosition.x - sin8 * _alignedPosition.y;
-      _rotatedPosition.y = sin8 * _alignedPosition.x + cos8 * _alignedPosition.y;
+  function transformVertex(vertexPosition, mvPosition, center, scale2, sin10, cos10) {
+    _alignedPosition.subVectors(vertexPosition, center).addScalar(0.5).multiply(scale2);
+    if (sin10 !== void 0) {
+      _rotatedPosition.x = cos10 * _alignedPosition.x - sin10 * _alignedPosition.y;
+      _rotatedPosition.y = sin10 * _alignedPosition.x + cos10 * _alignedPosition.y;
     } else {
       _rotatedPosition.copy(_alignedPosition);
     }
@@ -15890,10 +14568,10 @@
         const vertex2 = new Vector3();
         let groupCount = 0;
         const radius = top === true ? radiusTop : radiusBottom;
-        const sign2 = top === true ? 1 : -1;
+        const sign3 = top === true ? 1 : -1;
         for (let x = 1; x <= radialSegments; x++) {
-          vertices.push(0, halfHeight * sign2, 0);
-          normals.push(0, sign2, 0);
+          vertices.push(0, halfHeight * sign3, 0);
+          normals.push(0, sign3, 0);
           uvs.push(0.5, 0.5);
           index++;
         }
@@ -15904,12 +14582,12 @@
           const cosTheta = Math.cos(theta);
           const sinTheta = Math.sin(theta);
           vertex2.x = radius * sinTheta;
-          vertex2.y = halfHeight * sign2;
+          vertex2.y = halfHeight * sign3;
           vertex2.z = radius * cosTheta;
           vertices.push(vertex2.x, vertex2.y, vertex2.z);
-          normals.push(0, sign2, 0);
+          normals.push(0, sign3, 0);
           uv.x = cosTheta * 0.5 + 0.5;
-          uv.y = sinTheta * 0.5 * sign2 + 0.5;
+          uv.y = sinTheta * 0.5 * sign3 + 0.5;
           uvs.push(uv.x, uv.y);
           index++;
         }
@@ -16680,12 +15358,12 @@
       let x = this.aX + this.xRadius * Math.cos(angle);
       let y = this.aY + this.yRadius * Math.sin(angle);
       if (this.aRotation !== 0) {
-        const cos8 = Math.cos(this.aRotation);
-        const sin8 = Math.sin(this.aRotation);
+        const cos10 = Math.cos(this.aRotation);
+        const sin10 = Math.sin(this.aRotation);
         const tx = x - this.aX;
         const ty = y - this.aY;
-        x = tx * cos8 - ty * sin8 + this.aX;
-        y = tx * sin8 + ty * cos8 + this.aY;
+        x = tx * cos10 - ty * sin10 + this.aX;
+        y = tx * sin10 + ty * cos10 + this.aY;
       }
       return point.set(x, y);
     }
@@ -17947,17 +16625,17 @@
     } while (a2 !== start);
   }
   function eliminateHoles(data, holeIndices, outerNode, dim) {
-    const queue = [];
+    const queue2 = [];
     for (let i = 0, len = holeIndices.length; i < len; i++) {
       const start = holeIndices[i] * dim;
       const end2 = i < len - 1 ? holeIndices[i + 1] * dim : data.length;
       const list = linkedList(data, start, end2, dim, false);
       if (list === list.next) list.steiner = true;
-      queue.push(getLeftmost(list));
+      queue2.push(getLeftmost(list));
     }
-    queue.sort(compareXYSlope);
-    for (let i = 0; i < queue.length; i++) {
-      outerNode = eliminateHole(queue[i], outerNode);
+    queue2.sort(compareXYSlope);
+    for (let i = 0; i < queue2.length; i++) {
+      outerNode = eliminateHole(queue2[i], outerNode);
     }
     return outerNode;
   }
@@ -18525,9 +17203,9 @@
       this.setAttribute("position", new Float32BufferAttribute(vertices, 3));
       this.setAttribute("normal", new Float32BufferAttribute(normals, 3));
       this.setAttribute("uv", new Float32BufferAttribute(uvs, 2));
-      function addShape(shape2) {
+      function addShape(shape3) {
         const indexOffset = vertices.length / 3;
-        const points2 = shape2.extractPoints(curveSegments);
+        const points2 = shape3.extractPoints(curveSegments);
         let shapeVertices = points2.shape;
         const shapeHoles = points2.holes;
         if (ShapeUtils.isClockWise(shapeVertices) === false) {
@@ -18581,8 +17259,8 @@
     static fromJSON(data, shapes) {
       const geometryShapes = [];
       for (let j = 0, jl = data.shapes.length; j < jl; j++) {
-        const shape2 = shapes[data.shapes[j]];
-        geometryShapes.push(shape2);
+        const shape3 = shapes[data.shapes[j]];
+        geometryShapes.push(shape3);
       }
       return new _ShapeGeometry(geometryShapes, data.curveSegments);
     }
@@ -18591,8 +17269,8 @@
     data.shapes = [];
     if (Array.isArray(shapes)) {
       for (let i = 0, l = shapes.length; i < l; i++) {
-        const shape2 = shapes[i];
-        data.shapes.push(shape2.uuid);
+        const shape3 = shapes[i];
+        data.shapes.push(shape3.uuid);
       }
     } else {
       data.shapes.push(shapes.uuid);
@@ -18704,7 +17382,7 @@
      * @param {number} [thetaLength=Math.PI*2] - Central angle of the sweep around the tube's cross-section, in radians.
      * The default value results in a closed tube.
      */
-    constructor(radius = 1, tube = 0.4, radialSegments = 12, tubularSegments = 48, arc3 = Math.PI * 2, thetaStart = 0, thetaLength = Math.PI * 2) {
+    constructor(radius = 1, tube = 0.4, radialSegments = 12, tubularSegments = 48, arc4 = Math.PI * 2, thetaStart = 0, thetaLength = Math.PI * 2) {
       super();
       this.type = "TorusGeometry";
       this.parameters = {
@@ -18712,7 +17390,7 @@
         tube,
         radialSegments,
         tubularSegments,
-        arc: arc3,
+        arc: arc4,
         thetaStart,
         thetaLength
       };
@@ -18728,7 +17406,7 @@
       for (let j = 0; j <= radialSegments; j++) {
         const v = thetaStart + j / radialSegments * thetaLength;
         for (let i = 0; i <= tubularSegments; i++) {
-          const u = i / tubularSegments * arc3;
+          const u = i / tubularSegments * arc4;
           vertex2.x = (radius + tube * Math.cos(v)) * Math.cos(u);
           vertex2.y = (radius + tube * Math.cos(v)) * Math.sin(u);
           vertex2.z = tube * Math.sin(v);
@@ -18782,17 +17460,17 @@
      * @param {number} [radialSegments=8] - The number of segments that make up the cross-section.
      * @param {boolean} [closed=false] - Whether the tube is closed or not.
      */
-    constructor(path = new QuadraticBezierCurve3(new Vector3(-1, -1, 0), new Vector3(-1, 1, 0), new Vector3(1, 1, 0)), tubularSegments = 64, radius = 1, radialSegments = 8, closed = false) {
+    constructor(path2 = new QuadraticBezierCurve3(new Vector3(-1, -1, 0), new Vector3(-1, 1, 0), new Vector3(1, 1, 0)), tubularSegments = 64, radius = 1, radialSegments = 8, closed = false) {
       super();
       this.type = "TubeGeometry";
       this.parameters = {
-        path,
+        path: path2,
         tubularSegments,
         radius,
         radialSegments,
         closed
       };
-      const frames = path.computeFrenetFrames(tubularSegments, closed);
+      const frames = path2.computeFrenetFrames(tubularSegments, closed);
       this.tangents = frames.tangents;
       this.normals = frames.normals;
       this.binormals = frames.binormals;
@@ -18818,16 +17496,16 @@
         generateIndices();
       }
       function generateSegment(i) {
-        P = path.getPointAt(i / tubularSegments, P);
+        P = path2.getPointAt(i / tubularSegments, P);
         const N = frames.normals[i];
         const B = frames.binormals[i];
         for (let j = 0; j <= radialSegments; j++) {
           const v = j / radialSegments * Math.PI * 2;
-          const sin8 = Math.sin(v);
-          const cos8 = -Math.cos(v);
-          normal.x = cos8 * N.x + sin8 * B.x;
-          normal.y = cos8 * N.y + sin8 * B.y;
-          normal.z = cos8 * N.z + sin8 * B.z;
+          const sin10 = Math.sin(v);
+          const cos10 = -Math.cos(v);
+          normal.x = cos10 * N.x + sin10 * B.x;
+          normal.y = cos10 * N.y + sin10 * B.y;
+          normal.z = cos10 * N.z + sin10 * B.z;
           normal.normalize();
           normals.push(normal.x, normal.y, normal.z);
           vertex2.x = P.x + radius * normal.x;
@@ -19805,29 +18483,29 @@
      * @param {KeyframeTrack} track - The keyframe track to serialize.
      * @return {Object} The serialized keyframe track as JSON.
      */
-    static toJSON(track) {
-      const trackType = track.constructor;
+    static toJSON(track2) {
+      const trackType = track2.constructor;
       let json;
       if (trackType.toJSON !== this.toJSON) {
-        json = trackType.toJSON(track);
+        json = trackType.toJSON(track2);
       } else {
         json = {
-          "name": track.name,
-          "times": convertArray(track.times, Array),
-          "values": convertArray(track.values, Array)
+          "name": track2.name,
+          "times": convertArray(track2.times, Array),
+          "values": convertArray(track2.values, Array)
         };
-        const interpolation = track.getInterpolation();
-        if (interpolation !== track.DefaultInterpolation) {
+        const interpolation = track2.getInterpolation();
+        if (interpolation !== track2.DefaultInterpolation) {
           json.interpolation = interpolation;
         }
-        if (hasTangents(track.settings)) {
+        if (hasTangents(track2.settings)) {
           json.settings = {
-            inTangents: convertArray(track.settings.inTangents, Array),
-            outTangents: convertArray(track.settings.outTangents, Array)
+            inTangents: convertArray(track2.settings.inTangents, Array),
+            outTangents: convertArray(track2.settings.outTangents, Array)
           };
         }
       }
-      json.type = track.ValueTypeName;
+      json.type = track2.ValueTypeName;
       return json;
     }
     /**
@@ -19903,15 +18581,15 @@
           break;
       }
       if (factoryMethod === void 0) {
-        const message = "unsupported interpolation for " + this.ValueTypeName + " keyframe track named " + this.name;
+        const message2 = "unsupported interpolation for " + this.ValueTypeName + " keyframe track named " + this.name;
         if (this.createInterpolant === void 0) {
           if (interpolation !== this.DefaultInterpolation) {
             this.setInterpolation(this.DefaultInterpolation);
           } else {
-            throw new Error(message);
+            throw new Error(message2);
           }
         }
-        warn("KeyframeTrack:", message);
+        warn("KeyframeTrack:", message2);
         return this;
       }
       this.createInterpolant = factoryMethod;
@@ -20121,15 +18799,15 @@
       const times = this.times.slice();
       const values = this.values.slice();
       const TypedKeyframeTrack = this.constructor;
-      const track = new TypedKeyframeTrack(this.name, times, values);
-      track.createInterpolant = this.createInterpolant;
+      const track2 = new TypedKeyframeTrack(this.name, times, values);
+      track2.createInterpolant = this.createInterpolant;
       if (hasTangents(this.settings)) {
-        track.settings = {
+        track2.settings = {
           inTangents: this.settings.inTangents.slice(),
           outTangents: this.settings.outTangents.slice()
         };
       }
-      return track;
+      return track2;
     }
   };
   function shiftTangentTimes(tangents, timeOffset) {
@@ -20459,8 +19137,8 @@
      * @param {string} path - The base path.
      * @return {Loader} A reference to this instance.
      */
-    setPath(path) {
-      this.path = path;
+    setPath(path2) {
+      this.path = path2;
       return this;
     }
     /**
@@ -21460,10 +20138,10 @@
   var _supportedObjectNames = ["material", "materials", "bones", "map"];
   var _unsafeKeys = ["__proto__", "constructor", "prototype"];
   var Composite = class {
-    constructor(targetGroup, path, optionalParsedPath) {
-      const parsedPath = optionalParsedPath || PropertyBinding.parseTrackName(path);
+    constructor(targetGroup, path2, optionalParsedPath) {
+      const parsedPath = optionalParsedPath || PropertyBinding.parseTrackName(path2);
       this._targetGroup = targetGroup;
-      this._bindings = targetGroup.subscribe_(path, parsedPath);
+      this._bindings = targetGroup.subscribe_(path2, parsedPath);
     }
     getValue(array, offset2) {
       this.bind();
@@ -21497,9 +20175,9 @@
      * @param {string} path - The path.
      * @param {?Object} [parsedPath] - The parsed path.
      */
-    constructor(rootNode, path, parsedPath) {
-      this.path = path;
-      this.parsedPath = parsedPath || _PropertyBinding.parseTrackName(path);
+    constructor(rootNode, path2, parsedPath) {
+      this.path = path2;
+      this.parsedPath = parsedPath || _PropertyBinding.parseTrackName(path2);
       this.node = _PropertyBinding.findNode(rootNode, this.parsedPath.nodeName);
       this.rootNode = rootNode;
       this.getValue = this._getValue_unbound;
@@ -21514,11 +20192,11 @@
      * @param {?Object} [parsedPath] - The parsed path.
      * @return {PropertyBinding|Composite} The created property binding or composite.
      */
-    static create(root, path, parsedPath) {
+    static create(root, path2, parsedPath) {
       if (!(root && root.isAnimationObjectGroup)) {
-        return new _PropertyBinding(root, path, parsedPath);
+        return new _PropertyBinding(root, path2, parsedPath);
       } else {
-        return new _PropertyBinding.Composite(root, path, parsedPath);
+        return new _PropertyBinding.Composite(root, path2, parsedPath);
       }
     }
     /**
@@ -25986,10 +24664,10 @@
     container.map[uniformObject.id] = uniformObject;
   }
   function parseUniform(activeInfo, addr, container) {
-    const path = activeInfo.name, pathLength = path.length;
+    const path2 = activeInfo.name, pathLength = path2.length;
     RePathPart.lastIndex = 0;
     while (true) {
-      const match = RePathPart.exec(path), matchEnd = RePathPart.lastIndex;
+      const match = RePathPart.exec(path2), matchEnd = RePathPart.lastIndex;
       let id = match[1];
       const idIsIndex = match[2] === "]", subscript = match[3];
       if (idIsIndex) id = id | 0;
@@ -28992,15 +27670,15 @@
       return useOffscreenCanvas ? new OffscreenCanvas(width, height) : createElementNS("canvas");
     }
     function resizeImage(image, needsNewCanvas, maxSize) {
-      let scale = 1;
+      let scale2 = 1;
       const dimensions = getDimensions(image);
       if (dimensions.width > maxSize || dimensions.height > maxSize) {
-        scale = maxSize / Math.max(dimensions.width, dimensions.height);
+        scale2 = maxSize / Math.max(dimensions.width, dimensions.height);
       }
-      if (scale < 1) {
+      if (scale2 < 1) {
         if (typeof HTMLImageElement !== "undefined" && image instanceof HTMLImageElement || typeof HTMLCanvasElement !== "undefined" && image instanceof HTMLCanvasElement || typeof ImageBitmap !== "undefined" && image instanceof ImageBitmap || typeof VideoFrame !== "undefined" && image instanceof VideoFrame) {
-          const width = Math.floor(scale * dimensions.width);
-          const height = Math.floor(scale * dimensions.height);
+          const width = Math.floor(scale2 * dimensions.width);
+          const height = Math.floor(scale2 * dimensions.height);
           if (_canvas2 === void 0) _canvas2 = createCanvas(width, height);
           const canvas2 = needsNewCanvas ? createCanvas(width, height) : _canvas2;
           canvas2.width = width;
@@ -29146,7 +27824,7 @@
         return 1;
       }
     }
-    function track(object) {
+    function track2(object) {
       const ref = new WeakRef(object);
       properties.get(object).__ref = ref;
       _tracked.add(ref);
@@ -29399,7 +28077,7 @@
       if (textureProperties.__webglInit === void 0) {
         textureProperties.__webglInit = true;
         texture2.addEventListener("dispose", onTextureDispose);
-        track(texture2);
+        track2(texture2);
       }
       const source = texture2.source;
       let webglTextures = _sources.get(source);
@@ -30054,7 +28732,7 @@
       const renderTargetProperties = properties.get(renderTarget);
       const textureProperties = properties.get(texture2);
       renderTarget.addEventListener("dispose", onRenderTargetDispose);
-      track(renderTarget);
+      track2(renderTarget);
       const textures = renderTarget.textures;
       const isCube = renderTarget.isWebGLCubeRenderTarget === true;
       const isMultipleRenderTargets = textures.length > 1;
@@ -33908,7 +32586,7 @@ void main() {
     m.receiveShadow = true;
     return m;
   }
-  function box2(p, x, y, z, w, h, d, color2, r = 0) {
+  function box(p, x, y, z, w, h, d, color2, r = 0) {
     return mesh(p, r ? new RoundedBoxGeometry(w, h, d, 2, r) : new BoxGeometry(w, h, d), color2, x, y, z);
   }
   function orb(p, x, y, z, w, h, d, color2) {
@@ -34618,6 +33296,7 @@ void main() {
   }
   var lips = {
     Z01: [223, 657, 74, -0.15],
+    Z02: [258, 593, 51, -1.52],
     G21: [132, 121, 16, -0.08],
     G22: [153, 197, 26, 0.11],
     G23: [163, 166, 18, 0],
@@ -34632,20 +33311,20 @@ void main() {
     const image = photos.get(id);
     if (!image) throw new Error("Missing cast texture " + id);
     const [width, cx, cy, span, hair, points2] = masks[id];
-    const scale = 0.528 / span;
+    const scale2 = 0.528 / span;
     const height = width * image.naturalHeight / image.naturalWidth;
     const contour = points2.length ? points2 : [0, 0, width, 0, width, height, 0, height];
-    const shape2 = new Shape();
+    const shape3 = new Shape();
     for (let i = 0; i < contour.length; i += 2) {
-      const x = (contour[i] - cx) * scale, y = (cy - contour[i + 1]) * scale;
-      if (!i) shape2.moveTo(x, y);
-      else shape2.lineTo(x, y);
+      const x = (contour[i] - cx) * scale2, y = (cy - contour[i + 1]) * scale2;
+      if (!i) shape3.moveTo(x, y);
+      else shape3.lineTo(x, y);
     }
-    shape2.closePath();
-    const geo = new ShapeGeometry(shape2);
+    shape3.closePath();
+    const geo = new ShapeGeometry(shape3);
     const { position, uv } = geo.attributes;
     for (let i = 0; i < position.count; i++) {
-      uv.setXY(i, (cx + position.getX(i) / scale) / width, 1 - (cy - position.getY(i) / scale) / height);
+      uv.setXY(i, (cx + position.getX(i) / scale2) / width, 1 - (cy - position.getY(i) / scale2) / height);
     }
     const map = new Texture(image);
     map.colorSpace = SRGBColorSpace;
@@ -34674,10 +33353,12 @@ void main() {
           "#include <map_fragment>",
           `
         vec2 q=(vMapUv-anchor.xy)/anchor.zw;
-        q.y-=q.x*tilt;
+        // Measure the opening perpendicular to the photographed smile.
+        vec2 normal=normalize(vec2(-tilt,1.));
+        q=vec2(dot(q,vec2(normal.y,-normal.x)),dot(q,normal));
         float aperture=jaw*.20*(1.-smoothstep(.05,1.,abs(q.x)));
         vec2 coord=vMapUv;
-        coord.y-=sign(q.y)*aperture*anchor.w*(1.-smoothstep(.05,1.15,abs(q.y)));
+        coord-=normal*sign(q.y)*aperture*anchor.zw*(1.-smoothstep(.05,1.15,abs(q.y)));
         vec4 texel=texture2D(map,coord);
         float cavity=1.-smoothstep(0.,.048,abs(q.y)-aperture);
         texel.rgb=mix(texel.rgb,vec3(.082,.009,.016),cavity*min(1.,aperture*16.));
@@ -34701,35 +33382,35 @@ void main() {
     orb(spine, 0, 0.48, 0, 0.247, 0.09, 0.145, jacket);
     cyl(spine, 0, 0.526, 0, 0.095, 0.18, skinTone);
     if (style === "suit" || style === "carry") {
-      box2(spine, 0, 0.352, 0.132, 0.145, 0.321, 0.017, shirt);
-      for (const sign2 of [-1, 1])
-        box2(spine, sign2 * 0.09, 0.345, 0.152, 0.068, 0.322, 0.025, jacket, 9e-3).rotation.z = -sign2 * 0.36;
-      box2(spine, 0, 0.34, 0.151, 0.043, 0.295, 0.017, style === "carry" ? 1513253 : 11343396, 8e-3);
+      box(spine, 0, 0.352, 0.132, 0.145, 0.321, 0.017, shirt);
+      for (const sign3 of [-1, 1])
+        box(spine, sign3 * 0.09, 0.345, 0.152, 0.068, 0.322, 0.025, jacket, 9e-3).rotation.z = -sign3 * 0.36;
+      box(spine, 0, 0.34, 0.151, 0.043, 0.295, 0.017, style === "carry" ? 1513253 : 11343396, 8e-3);
       for (let i = 0; i < 3; i++) orb(spine, 0.011, 0.038 + 0.056 * i, 0.14, 0.012, 0.012, 0.012, 12101271);
     }
     if (style === "doctor") {
       cyl(neck, 0, 0.243, 0, 0.25, 0.115, 4497048, 0.218);
-      box2(spine, -0.128, 0.295, 0.135, 0.111, 0.064, 0.015, 16447226, 8e-3);
+      box(spine, -0.128, 0.295, 0.135, 0.111, 0.064, 0.015, 16447226, 8e-3);
       rod(spine, [-0.164, 0.295, 0.15], [-0.09, 0.295, 0.15], 6e-3, 2856567);
     }
     const arms = [], legs = [];
-    for (const sign2 of [-1, 1]) {
-      const joint = group(spine, 0.228 * sign2, 0.444, 0), elbow = group(joint, 0, -0.275, 0);
+    for (const sign3 of [-1, 1]) {
+      const joint = group(spine, 0.228 * sign3, 0.444, 0), elbow = group(joint, 0, -0.275, 0);
       orb(joint, 0, 0, 0, 0.078, 0.083, 0.083, jacket);
       cyl(joint, 0, -0.138, 0, 0.061, 0.28, jacket, 0.079, 14);
       orb(elbow, 0, 0, 0, 0.063, 0.066, 0.064, jacket);
       cyl(elbow, 0, -0.122, 0, 0.046, 0.25, jacket, 0.064, 14);
       cyl(elbow, 0, -0.248, 0, 0.046, 0.029, shirt);
       orb(elbow, 0, -0.299, 0, 0.05, 0.079, 0.045, skinTone);
-      orb(elbow, -sign2 * 0.033, -0.286, 0.035, 0.023, 0.043, 0.024, skinTone);
-      arms.push({ joint, elbow, sign: sign2 });
-      const hip = group(root, sign2 * 0.111, 0.874, 0), knee = group(hip, 0, -0.407, 0);
+      orb(elbow, -sign3 * 0.033, -0.286, 0.035, 0.023, 0.043, 0.024, skinTone);
+      arms.push({ joint, elbow, sign: sign3 });
+      const hip = group(root, sign3 * 0.111, 0.874, 0), knee = group(hip, 0, -0.407, 0);
       cyl(hip, 0, -0.204, 0, 0.082, 0.419, dark, 0.105, 14);
       orb(knee, 0, 0, 0, 0.083, 0.083, 0.083, dark);
       cyl(knee, 0, -0.196, 0, 0.071, 0.394, dark, 0.081, 14);
-      box2(knee, 0, -0.393, 0.049, 0.158, 0.108, 0.289, 1578011, 0.052);
-      box2(knee, 0, -0.44, 0.048, 0.163, 0.029, 0.291, 2170401, 0.015);
-      legs.push({ hip, knee, sign: sign2 });
+      box(knee, 0, -0.393, 0.049, 0.158, 0.108, 0.289, 1578011, 0.052);
+      box(knee, 0, -0.44, 0.048, 0.163, 0.029, 0.291, 2170401, 0.015);
+      legs.push({ hip, knee, sign: sign3 });
     }
     function act2(t, m = "stand", seed = 0) {
       const dance = m === "dance", march = m === "walk" || m === "carry", argue = m === "argue", cry = m === "cry", shock = m === "shock";
@@ -34747,22 +33428,22 @@ void main() {
         Math.sin(t * 2.9 + seed) * 0.18,
         wave * (dance ? 0.25 : 0.052)
       );
-      for (const { hip, knee, sign: sign2 } of legs) {
+      for (const { hip, knee, sign: sign3 } of legs) {
         hip.position.y = 0.874 + jump;
-        hip.rotation.x = march ? Math.sin(cycle) * 0.46 * sign2 : dance ? wave * sign2 * 0.32 : 0;
-        knee.rotation.x = march ? Math.max(0, Math.cos(cycle) * sign2) * 0.52 : dance ? 0.21 : 0;
+        hip.rotation.x = march ? Math.sin(cycle) * 0.46 * sign3 : dance ? wave * sign3 * 0.32 : 0;
+        knee.rotation.x = march ? Math.max(0, Math.cos(cycle) * sign3) * 0.52 : dance ? 0.21 : 0;
       }
-      for (const { joint, elbow, sign: sign2 } of arms) {
-        const lift = shock || dance || m === "wave" && sign2 === 1 || argue && sign2 === -1;
+      for (const { joint, elbow, sign: sign3 } of arms) {
+        const lift = shock || dance || m === "wave" && sign3 === 1 || argue && sign3 === -1;
         joint.rotation.set(
-          m === "carry" ? -0.32 : cry ? -0.67 : lift ? -0.85 : march ? -Math.sin(cycle) * 0.42 * sign2 : -0.1,
+          m === "carry" ? -0.32 : cry ? -0.67 : lift ? -0.85 : march ? -Math.sin(cycle) * 0.42 * sign3 : -0.1,
           0,
-          sign2 * (lift ? 1.8 + 0.62 * wave : cry ? 0.09 : m === "carry" ? -0.112 : 0.15)
+          sign3 * (lift ? 1.8 + 0.62 * wave : cry ? 0.09 : m === "carry" ? -0.112 : 0.15)
         );
         elbow.rotation.set(
           m === "carry" ? -0.96 : cry ? -1.93 : lift ? -0.76 : argue ? -1.54 : -0.18,
           0,
-          lift ? 0.28 * sign2 : 0
+          lift ? 0.28 * sign3 : 0
         );
       }
     }
@@ -34771,8 +33452,8 @@ void main() {
 
   // src/restaurant.ts
   var { PI, sin, cos } = Math;
-  var unit2 = (a2) => Math.min(1, Math.max(0, a2));
-  var ease2 = (a2) => unit2(a2) ** 2 * (3 - 2 * unit2(a2));
+  var unit = (a2) => Math.min(1, Math.max(0, a2));
+  var ease = (a2) => unit(a2) ** 2 * (3 - 2 * unit(a2));
   var rose = 13705560;
   var black = 1512230;
   var cream = 16771784;
@@ -34783,14 +33464,14 @@ void main() {
     const c2 = el.getContext("2d");
     c2.fillStyle = "#fff4dc";
     c2.fillRect(0, 0, 930, 1e3);
-    const wine = "#7c153b", ink5 = "#2c1321";
-    const row = (message, y, size, color2 = ink5, rtl = true) => {
+    const wine = "#7c153b", ink6 = "#2c1321";
+    const row = (message2, y, size, color2 = ink6, rtl = true) => {
       c2.direction = rtl ? "rtl" : "ltr";
       c2.fillStyle = color2;
       c2.textAlign = "center";
       c2.textBaseline = "middle";
       c2.font = "900 " + size + "px Rubik, Arial, sans-serif";
-      c2.fillText(message, 465, y, 852);
+      c2.fillText(message2, 465, y, 852);
     };
     row("★   ★   ★", 94, 54, wine);
     row("מסעדת ״רק טעימה״", 185, 88);
@@ -34814,21 +33495,21 @@ void main() {
     const pearl = new MeshBasicMaterial({ color: 16771783, toneMapped: false });
     const cloth = surface(480611, 0, 0.8);
     const dark = surface(2364968, 0.11, 0.84);
-    box2(scene, 0, -0.09, 0, 23, 0.17, 18, dark);
-    box2(scene, 0.98, 2e-3, 0, 1.9, 0.01, 14, 7348292);
-    for (const x of [0.13, 1.83]) box2(scene, x, 0.011, 0, 0.025, 0.01, 14, gold6);
-    box2(scene, 0, 2, -3.8, 21, 7, 0.2, 3674156);
+    box(scene, 0, -0.09, 0, 23, 0.17, 18, dark);
+    box(scene, 0.98, 2e-3, 0, 1.9, 0.01, 14, 7348292);
+    for (const x of [0.13, 1.83]) box(scene, x, 0.011, 0, 0.025, 0.01, 14, gold6);
+    box(scene, 0, 2, -3.8, 21, 7, 0.2, 3674156);
     for (let i = -21; i <= 21; i++) {
       const x = i * 0.414;
       cyl(scene, x, 2.21, -3.45, 0.281, 5, i % 2 ? 9966136 : 6951221, 0.28, 12);
       if (i % 3 === 0) rod(scene, [x, 0, -3.12], [x, 4.5, -3.12], 0.012, gold6);
     }
-    const sign2 = group(scene, -0.35, 2.67, -3);
-    box2(sign2, 0, 0, 0, 3.92, 0.88, 0.11, gold6, 0.055);
-    box2(sign2, 0, 0, 0.075, 3.79, 0.75, 0.06, lettering("מזל טוב אלון!", "#44132f", "#ffdc8d"), 0.025);
+    const sign3 = group(scene, -0.35, 2.67, -3);
+    box(sign3, 0, 0, 0, 3.92, 0.88, 0.11, gold6, 0.055);
+    box(sign3, 0, 0, 0.075, 3.79, 0.75, 0.06, lettering("מזל טוב אלון!", "#44132f", "#ffdc8d"), 0.025);
     for (let k = 0; k < 2; k++)
       for (let j = 0; j < 20; j++)
-        orb(sign2, -1.81 + 0.19 * j, k ? 0.424 : -0.424, 0.093, 0.03, 0.03, 0.03, pearl);
+        orb(sign3, -1.81 + 0.19 * j, k ? 0.424 : -0.424, 0.093, 0.03, 0.03, 0.03, pearl);
     for (const s of [-1, 1]) {
       const lamps = group(scene, s * 2.68, 0, -2.19);
       for (let i = 0; i < 4; i++) {
@@ -34866,10 +33547,10 @@ void main() {
       [-1.57, 3.74],
       [2.99, 2.41]
     ]) {
-      box2(scene, x, 0.413, 1.07, w - 0.1, 0.744, 1.16, cloth, 0.044);
-      box2(scene, x, 0.793, 1.07, w, 0.095, 1.25, cream, 0.042);
-      box2(scene, x, 0.663, 1.07, w - 0.08, 0.05, 1.18, gold6);
-      box2(scene, x, 0.852, 1.35, w - 0.046, 0.012, 0.291, rose);
+      box(scene, x, 0.413, 1.07, w - 0.1, 0.744, 1.16, cloth, 0.044);
+      box(scene, x, 0.793, 1.07, w, 0.095, 1.25, cream, 0.042);
+      box(scene, x, 0.663, 1.07, w - 0.08, 0.05, 1.18, gold6);
+      box(scene, x, 0.852, 1.35, w - 0.046, 0.012, 0.291, rose);
     }
     function goblet(x, z) {
       const g = group(scene, x, 0.846, z);
@@ -34882,7 +33563,7 @@ void main() {
     for (const x of [-2.97, -2.14, -1.32, -0.405, 2.179, 2.951, 3.754]) {
       cyl(scene, x, 0.858, 0.796, 0.237, 0.038, gold6);
       cyl(scene, x, 0.883, 0.796, 0.225, 0.025, 16776172);
-      box2(scene, x, 0.914, 0.796, 0.12, 0.045, 0.232, rose, 0.021).rotation.y = 0.37;
+      box(scene, x, 0.914, 0.796, 0.12, 0.045, 0.232, rose, 0.021).rotation.y = 0.37;
       for (const s of [-1, 1])
         rod(scene, [x + 0.29 * s, 0.868, 0.663], [x + 0.29 * s, 0.868, 0.94], 0.012, gold6);
       if (x !== -0.405) goblet(x + 0.267, 1.078);
@@ -34917,8 +33598,8 @@ void main() {
         [-3.712, 0.816]
       ][i];
       const chair = group(scene, x, 0, z);
-      box2(chair, 0, 0.495, 0, 0.587, 0.17, 0.557, rose, 0.075);
-      box2(chair, 0, 0.83, -0.253, 0.578, 0.774, 0.098, 8459572, 0.046);
+      box(chair, 0, 0.495, 0, 0.587, 0.17, 0.557, rose, 0.075);
+      box(chair, 0, 0.83, -0.253, 0.578, 0.774, 0.098, 8459572, 0.046);
       for (const s of [-1, 1])
         for (const d of [-1, 1])
           rod(chair, [s * 0.23, 0.02, d * 0.22], [s * 0.23, d < 0 ? 1.17 : 0.479, d * 0.22], 0.025, gold6);
@@ -34941,7 +33622,7 @@ void main() {
       orb(waiter, side * 0.116, 0.068, 0.057, 0.096, 0.07, 0.177, black);
     }
     cyl(waiter, 0, 1.122, 0, 0.205, 0.655, black, 0.232).scale.z = 0.76;
-    box2(waiter, 0, 1.317, 0.161, 0.149, 0.269, 0.029, cream);
+    box(waiter, 0, 1.317, 0.161, 0.149, 0.269, 0.029, cream);
     const face3 = group(waiter, 0, 1.665, 0.037);
     orb(face3, 0, 0, 0, 0.175, 0.236, 0.168, skin3);
     orb(face3, 0, 0.139, -0.019, 0.194, 0.129, 0.166, black);
@@ -34957,25 +33638,25 @@ void main() {
     const tray = group(waiter, -0.57, 1.197, 0.418);
     const arm = cyl(waiter, 0, 0, 0, 0.065, 1, black);
     const grasp2 = new Vector3(), shoulder = new Vector3(-0.193, 1.361, 0), up = new Vector3(0, 1, 0);
-    box2(tray, 0, 0, 0, 1.107, 1.179, 0.052, dark, 0.026);
-    box2(tray, 0, 0, 0.031, 1.067, 1.135, 0.016, gold6);
+    box(tray, 0, 0, 0, 1.107, 1.179, 0.052, dark, 0.026);
+    box(tray, 0, 0, 0.031, 1.067, 1.135, 0.016, gold6);
     mesh(tray, new PlaneGeometry(1.023, 1.1), bill(), 0, 0, 0.043);
-    box2(tray, 0, 0.571, 0.053, 0.329, 0.079, 0.041, gold6, 0.019);
+    box(tray, 0, 0.571, 0.053, 0.329, 0.079, 0.041, gold6, 0.019);
     orb(tray, 0.538, 0.058, 0.012, 0.082, 0.096, 0.079, skin3);
     const sparks = Array.from({ length: 4 }, (_, k) => {
-      const shape2 = new Shape();
+      const shape3 = new Shape();
       for (let i = 0; i < 10; i++) {
         const angle = i * PI / 5, r = i % 2 ? 0.041 : 0.095;
-        if (!i) shape2.moveTo(0, r);
-        else shape2.lineTo(sin(angle) * r, cos(angle) * r);
+        if (!i) shape3.moveTo(0, r);
+        else shape3.lineTo(sin(angle) * r, cos(angle) * r);
       }
-      shape2.closePath();
+      shape3.closePath();
       const mat = new MeshBasicMaterial({
         color: k % 2 ? 16768296 : 16747450,
         toneMapped: false,
         side: DoubleSide
       });
-      return mesh(scene, new ShapeGeometry(shape2), mat, 0, 0, 0);
+      return mesh(scene, new ShapeGeometry(shape3), mat, 0, 0, 0);
     });
     const droplets = Array.from(
       { length: 22 },
@@ -34983,20 +33664,20 @@ void main() {
     );
     const eye = new Vector3(), aim = new Vector3();
     return (t) => {
-      const pan = ease2(t / 3.39), arrive = ease2((t - 2.78) / 1.57);
-      const zoom = ease2((t - 4.17) / 1.29), retract = ease2((t - 6.31) / 1.009);
-      const shock = ease2((t - 7.43) / 0.27), fall = ease2((t - 7.74) / 1.016);
+      const pan = ease(t / 3.39), arrive = ease((t - 2.78) / 1.57);
+      const zoom = ease((t - 4.17) / 1.29), retract = ease((t - 6.31) / 1.009);
+      const shock = ease((t - 7.43) / 0.27), fall = ease((t - 7.74) / 1.016);
       const landing = Math.max(t - 8.756, 0), bounce = Math.abs(sin(landing * 11)) * Math.exp(-landing * 3);
-      const panic = ease2((t - 8.01) / 0.422), chase = ease2((t - 8.33) / 1.78);
+      const panic = ease((t - 8.01) / 0.422), chase = ease((t - 8.33) / 1.78);
       waiter.position.set(
-        1.264 + 6.31 * (1 - ease2((t - 1.2) / 2.38)) + 0.15 * panic,
+        1.264 + 6.31 * (1 - ease((t - 1.2) / 2.38)) + 0.15 * panic,
         0.021 * sin(16 * t) * arrive * (1 - arrive) * 4,
         -2.2 + 2.348 * arrive - 1.339 * panic
       );
       waiter.rotation.y = -0.22 * (1 - zoom) + 0.085 * sin(t * 4.1) * panic;
       face3.rotation.set(0.03 + 0.271 * panic, 0.086 * sin(3 * t) - 0.32, -0.11 + 0.114 * sin(3 * t));
       tray.rotation.set(
-        -0.13 + 0.038 * cos(t * 2.3) + 0.37 * retract - 1.44 * (1 - ease2((t - 3.31) / 0.69)),
+        -0.13 + 0.038 * cos(t * 2.3) + 0.37 * retract - 1.44 * (1 - ease((t - 3.31) / 0.69)),
         0.31 * (1 - zoom) - 0.62 * retract,
         -0.17 * (1 - zoom) + 0.015 * sin(t * 2) + 0.276 * panic
       );
@@ -35011,8 +33692,8 @@ void main() {
       arm.scale.y = grasp2.length();
       arm.quaternion.setFromUnitVectors(up, grasp2.normalize());
       people.forEach(({ x, z, actor, chair, pivot, legs, arms }, i) => {
-        const jolt = i ? ease2((t - 7.932 - 0.053 * (i % 4)) / 0.32) : shock;
-        const wave = sin(5.46 * t + i * 2.45), party = 1 - ease2((t - 3.132) / 1.05);
+        const jolt = i ? ease((t - 7.932 - 0.053 * (i % 4)) / 0.32) : shock;
+        const wave = sin(5.46 * t + i * 2.45), party = 1 - ease((t - 3.132) / 1.05);
         actor.act(t, "stand", i);
         for (const leg2 of legs) {
           const angle = 1.56 * (1 - (i ? jolt : fall * 0.73));
@@ -35052,7 +33733,7 @@ void main() {
           );
           actor.neck.rotation.z = 0.123 * wave * party + 0.088 * shock * sin(36 * t) * (1 - fall) - 2.07 * fall;
           actor.neck.rotation.x = 0.193 * zoom - 0.38 * shock;
-          const slide = ease2((t - 8.05) / 0.87);
+          const slide = ease((t - 8.05) / 0.87);
           chair.rotation.x = -0.647 * slide;
           chair.position.set(x - 0.151 * slide, 0.142 * slide, z - 0.343 * slide);
         }
@@ -35061,17 +33742,17 @@ void main() {
         spark.visible = t > 8.63;
         const a2 = i * PI / 2 + 5 * landing;
         spark.position.set(1.19 + 0.346 * cos(a2), 0.71 + 0.061 * sin(a2 * 2), 0.54 + 0.231 * sin(a2));
-        spark.scale.setScalar(0.92 * ease2((t - 8.63) / 0.28));
+        spark.scale.setScalar(0.92 * ease((t - 8.63) / 0.28));
         spark.rotation.z = a2 * 1.4;
       });
-      const spill = unit2((t - 7.909) / 0.845);
+      const spill2 = unit((t - 7.909) / 0.845);
       wine.position.set(
-        0.028 + 0.777 * spill,
-        0.846 + 1.53 * spill - 2.3 * spill * spill,
-        0.602 + 0.923 * spill
+        0.028 + 0.777 * spill2,
+        0.846 + 1.53 * spill2 - 2.3 * spill2 * spill2,
+        0.602 + 0.923 * spill2
       );
-      wine.rotation.z = -4.716 * spill;
-      const cakeHit = unit2((t - 7.89) / 0.72);
+      wine.rotation.z = -4.716 * spill2;
+      const cakeHit = unit((t - 7.89) / 0.72);
       cake2.position.set(-0.754 - 0.54 * cakeHit, 0.861 + 0.25 * sin(PI * cakeHit), 1.3 + 0.109 * cakeHit);
       cake2.rotation.set(0, -0.93 * cakeHit, 0.436 * sin(PI * cakeHit));
       flames.forEach((f, j) => {
@@ -35098,7 +33779,7 @@ void main() {
         );
       }
       flecks.instanceMatrix.needsUpdate = true;
-      const release = ease2((t - 7.445) / 1.044), out = ease2((t - 9.011) / 2.98);
+      const release = ease((t - 7.445) / 1.044), out = ease((t - 9.011) / 2.98);
       eye.set(-2.864 + 3.215 * pan, 3.008 - 1.217 * pan, 7.92 - 3.65 * pan);
       aim.set(-0.056 + 0.243 * arrive, 1.34 - 0.041 * pan, 0);
       const blend = (k, p, q2) => {
@@ -35114,1581 +33795,6 @@ void main() {
       cam.lookAt(aim);
       cam.fov = 35 + 1.72 * sin(landing * 25) * Math.exp(-landing * 6);
       cam.updateProjectionMatrix();
-    };
-  }
-
-  // node_modules/three/examples/jsm/utils/BufferGeometryUtils.js
-  function mergeGeometries(geometries, useGroups = false) {
-    const isIndexed = geometries[0].index !== null;
-    const attributesUsed = new Set(Object.keys(geometries[0].attributes));
-    const morphAttributesUsed = new Set(Object.keys(geometries[0].morphAttributes));
-    const attributes = {};
-    const morphAttributes = {};
-    const morphTargetsRelative = geometries[0].morphTargetsRelative;
-    const mergedGeometry = new BufferGeometry();
-    mergedGeometry.morphTargetsRelative = morphTargetsRelative;
-    let offset2 = 0;
-    for (let i = 0; i < geometries.length; ++i) {
-      const geometry = geometries[i];
-      let attributesCount = 0;
-      let morphAttributesCount = 0;
-      if (isIndexed !== (geometry.index !== null)) {
-        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". All geometries must have compatible attributes; make sure index attribute exists among all geometries, or in none of them.");
-        return null;
-      }
-      for (const name in geometry.attributes) {
-        if (!attributesUsed.has(name)) {
-          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + '. All geometries must have compatible attributes; make sure "' + name + '" attribute exists among all geometries, or in none of them.');
-          return null;
-        }
-        if (attributes[name] === void 0) attributes[name] = [];
-        attributes[name].push(geometry.attributes[name]);
-        attributesCount++;
-      }
-      if (attributesCount !== attributesUsed.size) {
-        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". Make sure all geometries have the same number of attributes.");
-        return null;
-      }
-      if (morphTargetsRelative !== geometry.morphTargetsRelative) {
-        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". .morphTargetsRelative must be consistent throughout all geometries.");
-        return null;
-      }
-      for (const name in geometry.morphAttributes) {
-        if (!morphAttributesUsed.has(name)) {
-          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ".  .morphAttributes must be consistent throughout all geometries.");
-          return null;
-        }
-        if (geometry.morphAttributes[name].length !== geometries[0].morphAttributes[name].length) {
-          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + '. All geometries must have the same number of morph targets for the "' + name + '" morph attribute.');
-          return null;
-        }
-        if (morphAttributes[name] === void 0) morphAttributes[name] = [];
-        morphAttributes[name].push(geometry.morphAttributes[name]);
-        morphAttributesCount++;
-      }
-      if (morphAttributesCount !== morphAttributesUsed.size) {
-        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". Make sure all geometries have the same number of morph attributes.");
-        return null;
-      }
-      if (useGroups) {
-        let count;
-        if (isIndexed) {
-          count = geometry.index.count;
-        } else if (geometry.attributes.position !== void 0) {
-          count = geometry.attributes.position.count;
-        } else {
-          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". The geometry must have either an index or a position attribute");
-          return null;
-        }
-        mergedGeometry.addGroup(offset2, count, i);
-        offset2 += count;
-      }
-    }
-    if (isIndexed) {
-      let indexOffset = 0;
-      const mergedIndex = [];
-      for (let i = 0; i < geometries.length; ++i) {
-        const index = geometries[i].index;
-        for (let j = 0; j < index.count; ++j) {
-          mergedIndex.push(index.getX(j) + indexOffset);
-        }
-        indexOffset += geometries[i].attributes.position.count;
-      }
-      mergedGeometry.setIndex(mergedIndex);
-    }
-    for (const name in attributes) {
-      const mergedAttribute = mergeAttributes(attributes[name]);
-      if (!mergedAttribute) {
-        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed while trying to merge the " + name + " attribute.");
-        return null;
-      }
-      mergedGeometry.setAttribute(name, mergedAttribute);
-    }
-    for (const name in morphAttributes) {
-      const numMorphTargets = morphAttributes[name][0].length;
-      if (numMorphTargets === 0) continue;
-      mergedGeometry.morphAttributes = mergedGeometry.morphAttributes || {};
-      mergedGeometry.morphAttributes[name] = [];
-      for (let i = 0; i < numMorphTargets; ++i) {
-        const morphAttributesToMerge = [];
-        for (let j = 0; j < morphAttributes[name].length; ++j) {
-          morphAttributesToMerge.push(morphAttributes[name][j][i]);
-        }
-        const mergedMorphAttribute = mergeAttributes(morphAttributesToMerge);
-        if (!mergedMorphAttribute) {
-          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed while trying to merge the " + name + " morphAttribute.");
-          return null;
-        }
-        mergedGeometry.morphAttributes[name].push(mergedMorphAttribute);
-      }
-    }
-    return mergedGeometry;
-  }
-  function mergeAttributes(attributes) {
-    let TypedArray;
-    let itemSize;
-    let normalized;
-    let gpuType = -1;
-    let arrayLength = 0;
-    for (let i = 0; i < attributes.length; ++i) {
-      const attribute = attributes[i];
-      if (TypedArray === void 0) TypedArray = attribute.array.constructor;
-      if (TypedArray !== attribute.array.constructor) {
-        console.error("THREE.BufferGeometryUtils: .mergeAttributes() failed. BufferAttribute.array must be of consistent array types across matching attributes.");
-        return null;
-      }
-      if (itemSize === void 0) itemSize = attribute.itemSize;
-      if (itemSize !== attribute.itemSize) {
-        console.error("THREE.BufferGeometryUtils: .mergeAttributes() failed. BufferAttribute.itemSize must be consistent across matching attributes.");
-        return null;
-      }
-      if (normalized === void 0) normalized = attribute.normalized;
-      if (normalized !== attribute.normalized) {
-        console.error("THREE.BufferGeometryUtils: .mergeAttributes() failed. BufferAttribute.normalized must be consistent across matching attributes.");
-        return null;
-      }
-      const attributeGpuType = attribute.isInterleavedBufferAttribute ? FloatType : attribute.gpuType;
-      if (gpuType === -1) gpuType = attributeGpuType;
-      if (gpuType !== attributeGpuType) {
-        console.error("THREE.BufferGeometryUtils: .mergeAttributes() failed. BufferAttribute.gpuType must be consistent across matching attributes.");
-        return null;
-      }
-      arrayLength += attribute.count * itemSize;
-    }
-    const array = new TypedArray(arrayLength);
-    const result = new BufferAttribute(array, itemSize, normalized);
-    let offset2 = 0;
-    for (let i = 0; i < attributes.length; ++i) {
-      const attribute = attributes[i];
-      if (attribute.isInterleavedBufferAttribute) {
-        const tupleOffset = offset2 / itemSize;
-        for (let j = 0, l = attribute.count; j < l; j++) {
-          for (let c2 = 0; c2 < itemSize; c2++) {
-            const value = attribute.getComponent(j, c2);
-            result.setComponent(j + tupleOffset, c2, value);
-          }
-        }
-      } else {
-        array.set(attribute.array, offset2);
-      }
-      offset2 += attribute.count * itemSize;
-    }
-    if (gpuType !== void 0) {
-      result.gpuType = gpuType;
-    }
-    return result;
-  }
-  var _hashFloat64 = new Float64Array(1);
-  var _hashInt32 = new Int32Array(_hashFloat64.buffer);
-
-  // src/ambulance.ts
-  var { PI: PI2, sin: sin2, cos: cos2 } = Math;
-  var ink2 = 1515570;
-  var red = 14293041;
-  var ivory = 16775402;
-  var gold2 = 16759841;
-  var clamp2 = (x) => Math.max(0, Math.min(1, x));
-  var ease3 = (x) => clamp2(x) ** 2 * (3 - 2 * clamp2(x));
-  var both = [-1, 1];
-  function batchPaintedParts(root) {
-    const joints = [];
-    root.traverse((o) => {
-      if (o instanceof Group) joints.push(o);
-    });
-    for (const joint of joints) {
-      const parts = joint.children.filter(
-        (o) => o instanceof Mesh && !o.children.length && o.material instanceof MeshStandardMaterial && !o.material.map
-      );
-      if (parts.length < 2) continue;
-      const buffers = parts.map((o) => {
-        o.updateMatrix();
-        const geo = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone();
-        geo.applyMatrix4(o.matrix);
-        const count = geo.getAttribute("position").count, colors = new Float32Array(3 * count);
-        for (let i = 0; i < count; i++) o.material.color.toArray(colors, i * 3);
-        geo.setAttribute("color", new BufferAttribute(colors, 3));
-        return geo;
-      });
-      const combined = mergeGeometries(buffers);
-      mesh(
-        joint,
-        combined,
-        new MeshStandardMaterial({ vertexColors: true, roughness: 0.5, metalness: 0.074 })
-      );
-      joint.remove(...parts);
-      buffers.forEach((geo) => geo.dispose());
-    }
-  }
-  function placard(rows, accent) {
-    const cv = document.createElement("canvas");
-    cv.width = 800;
-    cv.height = 386;
-    const c2 = cv.getContext("2d");
-    c2.fillStyle = "#FFF6D9";
-    c2.fillRect(0, 0, 800, 386);
-    c2.strokeStyle = "#AB7554";
-    c2.lineWidth = 6;
-    c2.strokeRect(3, 3, 794, 380);
-    for (let i = 0; i < 730; i++) {
-      c2.fillStyle = i % 2 ? "#72524522" : "#FFFFFF8C";
-      c2.fillRect(i * 611 % 800, i * i * 478.7 % 386, 1 + i % 8, 1 + i % 3);
-    }
-    c2.textAlign = "center";
-    c2.textBaseline = "middle";
-    c2.direction = "rtl";
-    rows.forEach((s, i) => {
-      c2.save();
-      c2.translate(400, i ? 254 : 108);
-      c2.rotate(i ? 0.014 : -0.025);
-      c2.font = "900 " + (i ? 150 : 127) + "px Rubik,Arial";
-      c2.fillStyle = i ? accent : "#231F31";
-      c2.fillText(s, 0, 0, 721);
-      c2.restore();
-    });
-    c2.strokeStyle = accent;
-    c2.lineCap = "round";
-    c2.lineWidth = 11;
-    c2.beginPath();
-    c2.moveTo(134, 346);
-    c2.quadraticCurveTo(286, 323, 678, 348);
-    c2.lineTo(486, 355);
-    c2.stroke();
-    for (const x of [24, 691]) {
-      c2.save();
-      c2.translate(x, 28);
-      c2.rotate(-0.22);
-      c2.fillStyle = "#D5A26091";
-      c2.fillRect(0, -10, 87, 26);
-      c2.restore();
-    }
-    const map = new CanvasTexture(cv);
-    map.colorSpace = SRGBColorSpace;
-    map.anisotropy = 4;
-    return new MeshBasicMaterial({ map, toneMapped: false });
-  }
-  function flare() {
-    const cv = document.createElement("canvas");
-    cv.width = cv.height = 128;
-    const c2 = cv.getContext("2d"), g = c2.createRadialGradient(64, 64, 0, 64, 64, 64);
-    ["#ffffffff", "#ffffffcb", "#ffffff44", "#ffffff17", "#ffffff00"].forEach(
-      (v, i) => g.addColorStop([0, 0.09, 0.27, 0.51, 1][i], v)
-    );
-    c2.fillStyle = g;
-    c2.fillRect(0, 0, 128, 128);
-    return new CanvasTexture(cv);
-  }
-  function vehicle(scene) {
-    const van = group(scene), body = group(van);
-    const white4 = surface(ivory, 0.11, 0.31), metal2 = surface(11979219, 0.46, 0.24), glass2 = surface(1063252, 0.3, 0.17);
-    const tire = surface(1381146, 0.04, 0.9), wheels = [];
-    const bulb = new MeshBasicMaterial({ color: 16772541, toneMapped: false });
-    const stop = new MeshBasicMaterial({ color: 10227749, toneMapped: false });
-    const beacon = [16323891, 1465087].map((color2) => new MeshBasicMaterial({ color: color2, toneMapped: false }));
-    const halo = flare();
-    function light(x, y, z, size, color2) {
-      const sprite = new Sprite(
-        new SpriteMaterial({
-          map: halo,
-          blending: AdditiveBlending,
-          color: color2,
-          depthWrite: false,
-          transparent: true,
-          toneMapped: false
-        })
-      );
-      body.add(sprite);
-      sprite.position.set(x, y, z);
-      sprite.scale.setScalar(size);
-      return sprite.material;
-    }
-    const bars = [[], []];
-    box2(body, 0, 0.47, 0, 1.93, 0.39, 5.14, ink2, 0.12);
-    box2(body, 0, 1.61, -0.81, 2.19, 2.32, 3.81, white4, 0.14);
-    box2(body, 0, 1.02, 1.71, 2.09, 1.14, 1.92, white4, 0.19);
-    box2(body, 0, 1.8, 1.36, 2.03, 1.25, 1.26, white4, 0.11);
-    box2(body, 0, 2.4, 1.37, 2.1, 0.16, 1.52, white4, 0.075);
-    box2(body, 0, 1.91, 2.14, 1.89, 0.88, 0.083, ink2, 0.038).rotation.x = -0.39;
-    box2(body, 0, 1.92, 2.177, 1.8, 0.79, 0.06, glass2, 0.03).rotation.x = -0.39;
-    const windshield = group(body, 0, 1.92, 2.218);
-    windshield.rotation.x = -0.39;
-    const reflection = new MeshBasicMaterial({
-      color: 9617883,
-      transparent: true,
-      opacity: 0.22,
-      depthWrite: false
-    });
-    for (const sign2 of both) {
-      box2(windshield, sign2 * 0.5, 0.018, 0, 0.176, 0.749, 2e-3, reflection).rotation.z = -0.407;
-      box2(windshield, sign2 * 0.5 + 0.148, 0.018, 0, 0.041, 0.749, 2e-3, reflection).rotation.z = -0.407;
-      rod(body, [sign2 * 0.971, 1.532, 2.311], [sign2 * 0.964, 2.324, 1.988], 0.043, white4);
-      box2(body, sign2 * 1.107, 1.719, 0.855, 0.019, 1.277, 0.026, metal2);
-      box2(body, sign2 * 1.106, 1.59, -1.144, 0.021, 1.571, 0.022, metal2);
-      box2(body, sign2 * 1.123, 1.44, 0.682, 0.034, 0.062, 0.201, ink2, 0.014);
-      box2(body, sign2 * 1.11, 0.707, -0.444, 0.036, 0.068, 1.547, metal2);
-      box2(body, sign2 * 1.109, 2.553, -1.931, 0.039, 0.079, 0.311, gold2, 0.016);
-    }
-    for (const side of both) rod(body, [0.79 * side, 1.62, 2.35], [0.22 * side, 1.66, 2.33], 0.013, ink2);
-    box2(body, 0, 1.41, 2.41, 2.035, 0.15, 0.66, white4, 0.06).rotation.x = 0.15;
-    box2(body, 0, 0.56, 2.65, 2.16, 0.32, 0.22, ink2, 0.07);
-    box2(body, 0, 0.62, 2.775, 1.95, 0.036, 0.01, metal2);
-    box2(body, 0, 0.94, 2.694, 1.16, 0.42, 0.085, ink2, 0.04);
-    for (let j = 0; j < 5; j++) box2(body, 0, 0.786 + 0.077 * j, 2.74, 1.085, 0.023, 0.015, metal2);
-    box2(body, 0, 0.91, 2.76, 0.18, 0.18, 0.04, red, 0.016).rotation.z = PI2 / 4;
-    box2(body, 0, 1.255, 2.691, 1.43, 0.237, 0.044, lettering("אמבולנס", "#fff9ed", "#db0934", 768, 127));
-    box2(body, 0, 2.5, 1.65, 1.85, 0.082, 0.33, ink2, 0.023);
-    box2(body, 0, 2.61, 1.65, 1.77, 0.17, 0.29, white4, 0.04);
-    box2(body, 0, 2.79, -0.86, 1.27, 0.11, 1.26, metal2, 0.055);
-    for (let i = 0; i < 8; i++) box2(body, 0, 2.851, -1.23 + i * 0.106, 1.07, 0.01, 0.046, ink2);
-    const star2 = group(body, 0, 2.786, 0.38);
-    for (let i = 0; i < 3; i++) box2(star2, 0, 0, 0, 0.929, 0.02, 0.241, red).rotation.y = i * PI2 / 3;
-    const tag = lettering("101-33-101", "#ffcc00", "#110d14", 480, 104);
-    for (const d of both) {
-      box2(body, 0, 0.586, d * 2.79, 0.68, 0.152, 0.033, tag).rotation.y = d < 0 ? PI2 : 0;
-      const idx = d < 0 ? 0 : 1;
-      box2(body, d * 0.56, 2.629, 1.65, 0.674, 0.182, 0.316, beacon[idx], 0.049);
-      for (const z of [1.849, 1.456, -2.777]) {
-        bars[idx].push(light(d * 0.667, 2.635, z, 1.84, idx ? 3248639 : 16719651));
-      }
-      box2(body, d * 0.76, 2.62, -2.694, 0.446, 0.169, 0.107, beacon[idx], 0.022);
-      box2(body, d * 0.797, 0.95, 2.664, 0.406, 0.255, 0.116, ink2, 0.053);
-      box2(body, d * 0.79, 0.981, 2.729, 0.353, 0.138, 0.034, bulb, 0.013);
-      box2(body, d * 0.79, 0.85, 2.731, 0.33, 0.049, 0.032, gold2);
-      light(d * 0.79, 0.99, 2.795, 1.05, 16767892).opacity = 0.8;
-      box2(body, d * 1.021, 1.923, 1.358, 0.045, 0.78, 1.05, glass2, 0.02);
-      rod(body, [d * 1.04, 1.67, 1.93], [d * 1.267, 1.73, 1.972], 0.039, ink2);
-      box2(body, d * 1.263, 1.87, 1.97, 0.176, 0.353, 0.149, ink2, 0.062);
-      box2(body, d * 1.262, 1.887, 1.89, 0.132, 0.284, 0.025, metal2, 0.012);
-      box2(body, d * 1.049, 1.43, 1.065, 0.046, 0.064, 0.227, ink2, 0.016);
-      box2(body, d * 1.05, 1.21, 1.76, 0.012, 0.15, 1.55, red);
-      box2(body, d * 1.1, 1.21, -0.79, 0.018, 0.15, 3.625, red);
-      box2(body, d * 1.1, 1.091, -0.79, 0.018, 0.046, 3.625, gold2);
-      box2(body, d * 1.1, 2.47, -0.79, 0.018, 0.083, 3.625, red);
-      box2(body, d * 1.101, 1.796, -1.9, 0.022, 0.866, 1.11, glass2, 0.01);
-      box2(
-        body,
-        d * 1.101,
-        2.131,
-        -0.204,
-        1.853,
-        0.37,
-        0.022,
-        lettering("טיפול נמרץ", "#fff9ed", "#dd1435", 768, 161)
-      ).rotation.y = d * PI2 / 2;
-      box2(
-        body,
-        d * 1.102,
-        1.653,
-        -0.204,
-        1.57,
-        0.487,
-        0.02,
-        lettering("101", "#fff9ed", "#152642", 576, 185)
-      ).rotation.y = d * PI2 / 2;
-      for (let j = 0; j < 3; j++)
-        box2(body, d * 1.132, 1.805, -1.901, 0.029, 0.193, 0.75, red).rotation.x = j * PI2 / 3;
-      for (let j = 0; j < 8; j++)
-        box2(body, d * 1.102, 0.906, -0.88 + j * 0.185, 0.025, 0.118, 0.176, j % 2 ? gold2 : red);
-      box2(body, d * 0.473, 1.581, -2.728, 0.916, 1.809, 0.064, white4, 0.024);
-      box2(body, d * 0.473, 2.033, -2.765, 0.778, 0.569, 0.018, glass2, 8e-3);
-      box2(body, d * 0.924, 1.131, -2.774, 0.098, 0.625, 0.067, stop, 0.021);
-      for (let k = 0; k < 4; k++)
-        box2(body, d * 0.445, 0.809 + k * 0.199, -2.777, 0.8, 0.111, 0.016, k % 2 ? red : gold2).rotation.z = d * 0.22;
-      for (const z of [-1.63, 1.768]) {
-        const well = group(body, d * (z < 0 ? 1.092 : 1.04), 0.431, z);
-        mesh(well, new CylinderGeometry(0.491, 0.491, 0.041, 25), ink2).rotation.z = PI2 / 2;
-        const hub = group(van, d * 1.008, 0.43, z);
-        wheels.push(hub);
-        const wheel2 = (r, w, offset2, m) => {
-          const o = cyl(hub, d * offset2, 0, 0, r, w, m, r, 24);
-          o.rotation.z = PI2 / 2;
-        };
-        wheel2(0.43, 0.288, 0, tire);
-        wheel2(0.28, 0.053, 0.137, metal2);
-        wheel2(0.206, 0.028, 0.168, ink2);
-        wheel2(0.115, 0.041, 0.188, metal2);
-        for (let j = 0; j < 6; j++) {
-          const a2 = j * PI2 / 3;
-          box2(hub, d * 0.188, 0.179 * cos2(a2), 0.179 * sin2(a2), 0.033, 0.149, 0.055, metal2).rotation.x = a2;
-        }
-      }
-    }
-    box2(body, 0, 0.425, -2.693, 2.191, 0.195, 0.22, ink2, 0.045);
-    box2(body, 0, 1.703, -2.81, 1.613, 0.207, 0.025, lettering("אמבולנס", "#fff9ed", "#e51b29")).rotation.y = PI2;
-    const shadow = mesh(
-      van,
-      new PlaneGeometry(5.94, 12),
-      new MeshBasicMaterial({
-        color: 328474,
-        map: halo,
-        transparent: true,
-        opacity: 0.88,
-        depthWrite: false
-      }),
-      0,
-      0.023,
-      0
-    );
-    shadow.rotation.x = -PI2 / 2;
-    shadow.castShadow = false;
-    batchPaintedParts(van);
-    const dust = Array.from({ length: 12 }, () => {
-      const sprite = new Sprite(
-        new SpriteMaterial({
-          map: halo,
-          color: 14208704,
-          transparent: true,
-          depthWrite: false
-        })
-      );
-      van.add(sprite);
-      return sprite;
-    });
-    const dashboard = group(scene);
-    box2(dashboard, 0, 1.366, 1.972, 3.52, 0.245, 0.302, ink2, 0.041);
-    const wheel = mesh(dashboard, new TorusGeometry(0.32, 0.037, 8, 38), ink2, 0.421, 1.39, 1.65);
-    wheel.rotation.x = 0.26;
-    for (const side of both) {
-      rod(dashboard, [0.85 * side, 1.483, 2.11], [0.21 * side, 1.544, 2.104], 0.014, ink2);
-      box2(dashboard, side * 0.352, 1.497, 1.899, 0.259, 0.029, 0.132, side > 0 ? beacon[0] : beacon[1], 0.014);
-    }
-    return (t, travel, brake) => {
-      van.visible = t < 9;
-      dashboard.visible = t >= 12.34;
-      dashboard.rotation.z = 0.013 * sin2(t * 37);
-      dust.forEach((p, i) => {
-        const age = clamp2((t - 5.21 - i * 0.126) / 1.36);
-        p.visible = age > 0 && age < 1;
-        p.material.opacity = 0.51 * sin2(PI2 * age);
-        p.scale.setScalar(0.7 + age * 2.671);
-        p.position.set(
-          (i % 2 ? -1 : 1) * (1.16 + 0.376 * age),
-          0.17 + age * 0.89,
-          -1.644 - age * (4.7 - 3.9 * brake)
-        );
-      });
-      const pulse = sin2(t * 17) > 0 ? 0 : 1;
-      bars.forEach((g, i) => {
-        const on = i === pulse;
-        g.forEach((m) => m.opacity = on ? 1 : 0.09);
-        beacon[i].color.set(i ? on ? 7924479 : 1451956 : on ? 16741733 : 11796504);
-      });
-      stop.color.set(brake > 0 ? 16729379 : 9243158);
-      wheels.forEach((w) => w.rotation.x = travel / 0.43);
-      van.position.x = (1 - brake) * 0.143 * sin2(t * 2.6);
-      const shudder = Math.max(0, t - 7);
-      body.position.y = 8e-3 * sin2(t * 42) + 0.016 * sin2(t * 16);
-      body.rotation.z = 0.014 * sin2(t * 3) + 0.017 * brake * sin2(t * 32);
-      body.rotation.x = 0.061 * sin2(PI2 * brake) + 0.041 * Math.exp(-shudder * 5) * sin2(shudder * 23);
-    };
-  }
-  function avenue(scene) {
-    scene.background = new Color(11655913);
-    scene.fog = new FogExp2(16771533, 0.026);
-    const boulevard = group(scene);
-    const cube = new BoxGeometry(), post = new CylinderGeometry(0.5, 0.5, 1, 10), leaf = new SphereGeometry(0.5, 6, 4);
-    const batches = /* @__PURE__ */ new Map();
-    const dummy = new Object3D();
-    function add(x, y, z, w, h, d, color2, geo = cube, rz = 0, ry = 0, rx = 0) {
-      let entry = batches.get(geo);
-      if (!entry) {
-        entry = { transforms: [], colors: [] };
-        batches.set(geo, entry);
-      }
-      dummy.position.set(x, y, z);
-      dummy.scale.set(w, h, d);
-      dummy.rotation.set(rx, ry, rz, "YXZ");
-      dummy.updateMatrix();
-      entry.transforms.push(dummy.matrix.clone());
-      entry.colors.push(new Color(color2));
-    }
-    const asphalt = document.createElement("canvas");
-    asphalt.width = asphalt.height = 512;
-    const c2 = asphalt.getContext("2d");
-    c2.fillStyle = "#52505a";
-    c2.fillRect(0, 0, 512, 512);
-    let seed = 89;
-    function random() {
-      seed = Math.imul(1664525, seed) + 1013904223 >>> 0;
-      return seed / 4294967296;
-    }
-    for (let i = 0; i < 2e4; i++) {
-      c2.fillStyle = i % 2 ? "#1F16352B" : "#F8DDBB1E";
-      c2.fillRect(random() * 512, random() * 512, random() * 2 + 1, random() * 2 + 1);
-    }
-    for (let j = 0; j < 4; j++) {
-      c2.fillStyle = "#10081C17";
-      c2.fillRect(59 + j * 126, 0, 20, 512);
-    }
-    const map = new CanvasTexture(asphalt);
-    map.wrapS = map.wrapT = RepeatWrapping;
-    map.repeat.set(2, 32);
-    map.colorSpace = SRGBColorSpace;
-    map.anisotropy = 4;
-    const road = mesh(boulevard, new PlaneGeometry(14, 224), new MeshStandardMaterial({ map }), 0, 0, -34);
-    road.rotation.x = -PI2 / 2;
-    road.castShadow = false;
-    add(-4, 7e-3, -38, 0.09, 0.012, 194, gold2);
-    add(4, 7e-3, -38, 0.09, 0.012, 194, gold2);
-    for (let j = -25; j < 11; j++) add(-1.83, 8e-3, j * 5, 0.15, 0.013, 2.46, ivory);
-    for (let j = -5; j <= 5; j++) add(j * 0.733, 0.011, 4.05, 0.453, 0.014, 2.49, ivory);
-    for (const d of both) {
-      add(d * 7.12, 0.035, -34, 4.2, 0.247, 218, 13220003);
-      for (let i = -131; i < 62; i++) {
-        add(d * 5, 0.095, i, 0.262, 0.18, 0.988, i % 2 ? 15279673 : ivory);
-        if (i % 2 === 0) add(d * 6.942, 0.162, i, 0.021, 9e-3, 1.99, 11180424);
-      }
-      for (let j = -11; j < 5; j++) {
-        const z = 10 * j + (d < 0 ? 1 : 0);
-        const floors = 3 + Math.floor(random() * 4), top = floors * 2.85 + 3;
-        const color2 = [16309946, 14729636, 15520453, 16771277, 15454361][(j + 12) % 5];
-        const awning = [13655874, 298644, 2439522, 16757271][(j + 11) % 4];
-        add(d * 12, top / 2, z, 6.7, top, 9.86, color2);
-        add(d * 12, top, z, 7.22, 0.32, 9.95, ivory);
-        add(d * 10, top + 0.68, z, 0.76, 1.61, 0.76, ivory, post, 0, 0, PI2 / 2);
-        add(d * 9.34, top + 0.58, z - 0.17, 0.08, 1.33, 1.69, 2111077, cube, -d * 0.5);
-        add(d * 8.565, 1.44, z, 0.2, 2.65, 8.8, 2639203);
-        for (let i = 0; i < 6; i++) add(d * 8.44, 1.46, z - 4.45 + i * 1.79, 0.07, 2.73, 0.11, 6850967);
-        add(d * 8.119, 2.816, z, 1.32, 0.188, 9.02, awning, cube, d * 0.18);
-        add(d * 7.5, 2.517, z, 0.131, 0.38, 9, awning);
-        for (let f = 0; f < floors; f++) {
-          const y = 4.39 + f * 2.85;
-          for (let k = -2; k <= 2; k++) {
-            const shade = [3625834, 6328479, 3493994, 5339779][Math.floor(random() * 4)];
-            const zz3 = z + k * 1.81;
-            add(d * 8.61, y, zz3, 0.186, 1.79, 1.39, shade);
-            add(d * 8.475, y, zz3, 0.052, 1.79, 0.051, ivory);
-            if (random() > 0.42) add(d * 8.481, y + 0.542, zz3, 0.092, 0.67, 1.425, 14277054);
-          }
-          const zz2 = z + (j % 2 ? -1.96 : 1.96);
-          add(d * 8.063, y - 0.998, zz2, 1.365, 0.186, 5.71, ivory);
-          add(d * 7.438, y - 0.504, zz2, 0.117, 0.779, 5.66, color2);
-          add(d * 7.42, y + 0.068, zz2, 0.062, 0.071, 5.67, ink2);
-          add(d * 8.291, y - 0.357, z - (j % 2 ? -3.61 : 3.61), 0.564, 0.605, 0.895, ivory);
-          if (f % 2 === 0) add(d * 7.666, y + 0.069, zz2 + 0.49, 0.77, 0.622, 1.68, 4686409, leaf);
-        }
-        if ((j + 12) % 2 === 0) {
-          add(d * 5.456, 3.38, z, 0.145, 6.45, 0.145, 4479593, post);
-          add(d * 4.689, 6.527, z, 1.707, 0.134, 0.19, 4741987);
-          add(d * 3.834, 6.401, z, 0.928, 0.223, 0.41, 2306886);
-          add(d * 3.834, 6.28, z, 0.735, 0.045, 0.32, 16770738);
-        }
-        const zz = z - 2.63, h = 4.1 + random() * 1.55, px2 = d * 6.13;
-        add(px2, h / 2, zz, 0.302, h, 0.302, 9200185, post);
-        for (let m = 0; m < 10; m++) add(px2, 0.46 * m + 0.39, zz, 0.348, 0.097, 0.348, 5849907, post);
-        for (let k = 0; k < 11; k++) {
-          const a2 = k * 2.4, y = h + sin2(k * 6.8) * 0.28, col = [4753477, 3173171, 7906359][k % 3];
-          add(px2 + 0.698 * cos2(a2), y, zz - 0.698 * sin2(a2), 1.987, 0.152, 0.564, col, leaf, 0.291, a2);
-          add(px2 + 1.706 * cos2(a2), y - 0.29, zz - 1.706 * sin2(a2), 1.62, 0.133, 0.43, col, leaf, -0.796, a2);
-        }
-        if (Math.abs(j % 2) === 1 && (d === 1 ? j >= -3 : j <= -5 || j >= 1)) {
-          const x = d * 3.78, cz = z + 1;
-          const color3 = [5079427, 12271697, 16759331, 14602702][(j + 13) % 4];
-          add(x, 0.666, cz, 1.688, 0.779, 3.644, color3);
-          add(x, 1.289, cz - 0.1, 1.548, 0.579, 2.17, 2441308);
-          add(x, 1.59, cz - 0.1, 1.619, 0.08, 2.26, color3);
-          for (const k of both)
-            for (const m of both) {
-              add(x + k * 0.783, 0.376, cz + m * 1.135, 0.697, 0.234, 0.697, ink2, post, PI2 / 2);
-              add(x + k * 0.524, 0.807, cz + m * 1.826, 0.431, 0.196, 0.023, m > 0 ? ivory : red);
-            }
-        }
-      }
-    }
-    for (const end2 of [-122, 55]) {
-      for (let j = -3; j <= 3; j++) {
-        const z = end2 + Math.sign(end2) * (5 + random() * 9), x = j * 6.12, h = 8 + random() * 20;
-        add(x, h / 2, z, 5.97, h, 6.08, j % 2 ? 10401210 : 12174004);
-        add(x, h + 0.75, z, 3.67, 1.5, 3.86, 8822173);
-        for (let y = 2; y < h - 1; y += 2.72) {
-          add(x, y, z, 6.01, 1.08, 6.13, 5600138);
-          add(x, y - 0.715, z, 6.27, 0.21, 6.34, ivory);
-        }
-      }
-    }
-    const streaks = both.map((side) => box2(boulevard, side * 1.01, 0.012, -15, 0.184, 8e-3, 13, 2565426));
-    for (const [geo, batch] of batches) {
-      const batched = new InstancedMesh(geo, surface(16777215, 0, 0.86), batch.transforms.length);
-      batch.transforms.forEach((m, i) => {
-        batched.setMatrixAt(i, m);
-        batched.setColorAt(i, batch.colors[i]);
-      });
-      batched.castShadow = true;
-      batched.receiveShadow = true;
-      boulevard.add(batched);
-    }
-    return (remaining) => {
-      boulevard.position.z = remaining;
-      for (const strip of streaks) {
-        strip.visible = remaining < 13;
-        strip.scale.z = Math.max(1e-3, 1 - remaining / 13);
-        strip.position.z = -1.63 - (remaining + 13) / 2;
-      }
-    };
-  }
-  function blockade(scene) {
-    const crowd = group(scene);
-    const lines2 = [
-      ["העם דורש", "שאלון ישלם"],
-      ["לא זזים", "בלי טיפ!"],
-      ["די ליוקר", "המוות!"]
-    ];
-    const actors = ["G21", "G23", "G22", "X02", "G36"].map((id, i) => {
-      const x = [1.692, 0, -1.692, 3.012, -3.035][i];
-      const actor = performer(crowd, id, [16614948, 11870785, 2574208, 9126272, 2332534][i]);
-      const { root, spine, neck } = actor;
-      root.position.set(x, 0, i === 1 ? 3.934 : i < 3 ? 4.16 : 4.56);
-      root.rotation.y = PI2 + x * 0.096;
-      if (i >= 3) return (t) => actor.act(t, "argue", i);
-      const arm = spine.children.find((o) => o !== neck && o instanceof Group && o.position.x > 0.2);
-      const forearm = arm.children.find((o) => o instanceof Group);
-      const board = group(root);
-      box2(board, 0, 0.368, 0, 0.043, 1.219, 0.044, 10052401);
-      box2(board, 0, 0.829, 0.035, 1.52, 0.752, 0.045, 13014363);
-      const sign2 = mesh(
-        board,
-        new PlaneGeometry(1.516, 0.745),
-        placard(lines2[i], ["#BE0B2D", "#096775", "#BA112A"][i]),
-        0,
-        0.829,
-        0.06
-      );
-      sign2.castShadow = false;
-      const grip = new Vector3();
-      return (t) => {
-        const pulse = sin2(t * 7.53 + i * 1.13);
-        actor.act(t, "argue", i * 0.54);
-        arm.rotation.set(-1.642 + 0.231 * pulse, 0, 0.174);
-        forearm.rotation.set(-1.237 + 0.135 * pulse, 0, -0.132);
-        root.position.y = Math.max(0, pulse * 0.083);
-        grip.set(0, -0.288, 0.011);
-        root.worldToLocal(forearm.localToWorld(grip));
-        board.position.copy(grip);
-        board.rotation.set(-0.05 + 0.052 * sin2(t * 6 + i), -0.05 * x, 0.121 + 0.077 * pulse);
-      };
-    });
-    batchPaintedParts(crowd);
-    return (t, remaining) => {
-      crowd.visible = t >= 5;
-      if (!crowd.visible) return;
-      crowd.position.z = remaining;
-      actors.forEach((f) => f(t));
-    };
-  }
-  function ambulance(scene, cam) {
-    const city2 = avenue(scene), drive = vehicle(scene), protest = blockade(scene);
-    const shot = (eye, aim, fov2, roll = 0) => {
-      cam.position.set(...eye);
-      cam.lookAt(...aim);
-      cam.rotateZ(roll);
-      cam.fov = fov2;
-      cam.updateProjectionMatrix();
-    };
-    return (t) => {
-      const brake = clamp2((t - 5) / 2), remaining = t < 5 ? 13.5 * (6 - t) : 13.5 * (1 - brake) ** 2;
-      city2(remaining);
-      drive(t, 81 - remaining, brake);
-      protest(t, remaining);
-      const rattle = 0.028 * sin2(t * 33), sway = 8e-3 * sin2(t * 11);
-      if (t < 2.72) {
-        const a2 = ease3(t / 2.72);
-        shot(
-          [1.74 + a2 * 3.43, 1.092 + rattle + a2 * 0.81, 7.582 - a2 * 2.09],
-          [0, 1.402, 1.11 - a2 * 0.94],
-          34 + sway * 7,
-          -0.042 + sway
-        );
-      } else if (t < 5) {
-        const a2 = ease3((t - 2.72) / 2.28);
-        shot(
-          [-5.14 + 0.1 * a2, 1.081 + rattle + a2 * 2.766, 3.554 - 6.31 * a2],
-          [0, 1.431, 0.26],
-          41,
-          0.046 - a2 * 0.072
-        );
-      } else if (t < 7.43) {
-        const a2 = ease3((t - 5) / 2.43);
-        shot(
-          [-2.415 - a2 * 0.74, 3.632 + (1 - a2) * 1.517 + rattle, -4.424 - a2 * 0.328],
-          [0.057, 1.169, 2.541 + (1 - a2) * 2.836],
-          43 - a2 * 3,
-          sway
-        );
-      } else if (t < 9) {
-        const a2 = ease3((t - 7.43) / 1.57);
-        shot(
-          [5.227 - 0.153 * a2, 1.34 + 0.901 * a2, -0.22 + 1.933 * a2],
-          [0, 1.451, 2.203],
-          46,
-          -0.023 + a2 * 0.051
-        );
-      } else if (t < 12.34) {
-        const a2 = ease3((t - 9) / 3.34);
-        shot(
-          [1.952 - 3.816 * a2, 1.861 + 0.143 * sin2(t * 2), 0.57 + 0.223 * sin2(a2 * PI2)],
-          [1.856 - 3.276 * a2, 2.002, 4.13],
-          37 + sway * 5,
-          sway
-        );
-      } else {
-        const a2 = ease3((t - 12.34) / 1.66);
-        shot([0.178 - 0.153 * a2, 2.144 + rattle * 0.29, 1.044 - 0.135 * a2], [0, 1.755, 4.099], 64 - 6 * a2, sway);
-      }
-    };
-  }
-
-  // src/studio.ts
-  var white = 16777215;
-  var SetBuilder = class {
-    constructor(scene) {
-      this.scene = scene;
-      scene.add(this.root);
-    }
-    scene;
-    batches = /* @__PURE__ */ new Map();
-    world = new Matrix4();
-    randomSeed = 397;
-    matte = new MeshLambertMaterial({ vertexColors: true });
-    bright = new MeshBasicMaterial({ vertexColors: true, toneMapped: false });
-    metal = new MeshPhongMaterial({ vertexColors: true, shininess: 64, specular: 5325882 });
-    timber = this.surface(
-      512,
-      256,
-      (c2, w, h) => {
-        c2.fillStyle = "#efdfce";
-        c2.fillRect(0, 0, w, h);
-        for (let i = 0; i < 330; i++) {
-          const y = this.rand() * h;
-          c2.beginPath();
-          c2.moveTo(0, y);
-          c2.bezierCurveTo(145, y + 8 * this.rand(), 310, y - 4 * this.rand(), w, y);
-          c2.strokeStyle = this.rand() < 0.65 ? "#75433026" : "#ffffff40";
-          c2.lineWidth = 0.6 + this.rand() * 2;
-          c2.stroke();
-        }
-      },
-      true
-    );
-    ao = this.surface(
-      128,
-      128,
-      (c2, w, h) => {
-        const fade = c2.createRadialGradient(64, 64, 3, 64, 64, 64);
-        fade.addColorStop(0, "#130c1b9d");
-        fade.addColorStop(0.5, "#130e1e66");
-        fade.addColorStop(1, "#130e1e00");
-        c2.fillStyle = fade;
-        c2.fillRect(0, 0, w, h);
-      },
-      false,
-      true
-    );
-    root = new Group();
-    rand() {
-      this.randomSeed = Math.imul(this.randomSeed, 1664525) + 1013904223 >>> 0;
-      return this.randomSeed / 4294967296;
-    }
-    surface(w, h, draw2, lit = false, transparent = false) {
-      const canvas2 = document.createElement("canvas");
-      canvas2.width = w;
-      canvas2.height = h;
-      draw2(canvas2.getContext("2d"), w, h);
-      const map = new CanvasTexture(canvas2);
-      map.colorSpace = SRGBColorSpace;
-      map.anisotropy = 2;
-      const properties = { map, vertexColors: true, transparent, depthWrite: !transparent };
-      return lit ? new MeshLambertMaterial(properties) : new MeshBasicMaterial({ ...properties, toneMapped: false });
-    }
-    lettering(label2, fg, bg, aspect2 = 4, size = 0.66) {
-      const width = 1024, height = Math.round(width / aspect2);
-      return this.surface(
-        width,
-        height,
-        (c2, w, h) => {
-          c2.fillStyle = bg;
-          c2.fillRect(0, 0, w, h);
-          c2.fillStyle = fg;
-          c2.direction = "rtl";
-          c2.textAlign = "center";
-          c2.textBaseline = "middle";
-          c2.font = "900 " + Math.round(size * h) + "px Rubik,Arial,sans-serif";
-          c2.fillText(label2, w / 2, h * 0.53, w * 0.92);
-        },
-        false,
-        bg === "transparent"
-      );
-    }
-    group(x, y, z, ry, draw2, rx = 0, rz = 0) {
-      const prior = this.world;
-      const matrix = new Matrix4().makeRotationFromEuler(new Euler(rx, ry, rz, "YXZ"));
-      this.world = prior.clone().multiply(matrix.setPosition(x, y, z));
-      draw2();
-      this.world = prior;
-    }
-    put(geometry, color2, mat = this.matte) {
-      if (!geometry.index)
-        geometry.setIndex(Array.from({ length: geometry.attributes.position.count }, (_, i) => i));
-      geometry.applyMatrix4(this.world);
-      const count = geometry.attributes.position.count;
-      const colors = new Float32Array(3 * count);
-      const tint = new Color(color2);
-      for (let i = 0; i < count; i++) tint.toArray(colors, 3 * i);
-      geometry.setAttribute("color", new BufferAttribute(colors, 3));
-      if (!this.batches.has(mat)) this.batches.set(mat, []);
-      this.batches.get(mat).push(geometry);
-    }
-    box(x, y, z, w, h, d, color2, mat = this.matte, r = 0) {
-      const g = r ? new RoundedBoxGeometry(w, h, d, 1, r) : new BoxGeometry(w, h, d);
-      this.put(g.translate(x, y, z), color2, mat);
-    }
-    oval(x, y, z, rx, ry, rz, color2, mat = this.matte) {
-      this.put(new SphereGeometry(1, 16, 10).scale(rx, ry, rz).translate(x, y, z), color2, mat);
-    }
-    rod(from, to, r, color2, mat = this.metal, end2 = r, sides = 10) {
-      const a2 = new Vector3(...from), b2 = new Vector3(...to);
-      const g = new CylinderGeometry(end2, r, a2.distanceTo(b2), sides);
-      g.applyQuaternion(
-        new Quaternion().setFromUnitVectors(new Vector3(0, 1, 0), b2.clone().sub(a2).normalize())
-      );
-      this.put(g.translate(...a2.lerp(b2, 0.5).toArray()), color2, mat);
-    }
-    tube(points2, r, color2, mat = this.metal) {
-      const curve = new CatmullRomCurve3(points2.map((p) => new Vector3(...p)));
-      this.put(new TubeGeometry(curve, Math.max(8, points2.length * 4), r, 8, false), color2, mat);
-    }
-    plane(x, y, z, w, h, mat, color2 = white, rx = 0) {
-      this.put(new PlaneGeometry(w, h).rotateX(rx).translate(x, y, z), color2, mat);
-    }
-    shade(x, z, w, d, y = 4e-3) {
-      this.plane(x, y, z, w, d, this.ao, white, -Math.PI / 2);
-    }
-    finish() {
-      for (const [material, list] of this.batches) {
-        const g = mergeGeometries(list, false);
-        if (!g) throw Error("Incompatible set geometries");
-        for (const item of list) item.dispose();
-        const mesh2 = new Mesh(g, material);
-        mesh2.receiveShadow = !material.transparent;
-        this.root.add(mesh2);
-      }
-      this.batches.clear();
-    }
-  };
-  function israelFlag(s, side) {
-    const width = 1.12, height = width * 8 / 11, z = -2.58, y = 1.54;
-    const banner = s.surface(
-      880,
-      640,
-      (c2, w, h) => {
-        c2.scale(w / 220, h / 160);
-        c2.fillStyle = "#ffffff";
-        c2.fillRect(0, 0, 220, 160);
-        c2.fillStyle = c2.strokeStyle = "#0643bf";
-        c2.fillRect(0, 15, 220, 25);
-        c2.fillRect(0, 120, 220, 25);
-        c2.lineWidth = 5.3;
-        for (const sign2 of [-1, 1]) {
-          c2.beginPath();
-          c2.moveTo(110, 80 - sign2 * 30);
-          c2.lineTo(136, 80 + sign2 * 15);
-          c2.lineTo(84, 80 + sign2 * 15);
-          c2.closePath();
-          c2.stroke();
-        }
-      },
-      true
-    );
-    const x = side * 1.38;
-    const pole = x + side * width * 0.5;
-    s.rod([pole, 0, z], [pole, 2.056, z], 0.018, 14395731);
-    s.oval(pole, 2.058, z, 0.041, 0.064, 0.041, 15320442, s.metal);
-    s.rod([pole, 0.05, z], [pole, 0.13, z], 0.14, 12157248, s.metal, 0.065);
-    const geometry = new PlaneGeometry(width, height, 28, 10);
-    const pos = geometry.attributes.position;
-    const base2 = pos.array.slice();
-    const surface2 = new MeshLambertMaterial({ map: banner.map });
-    const flag2 = new Mesh(geometry, surface2);
-    flag2.position.set(x, y, z + 0.025);
-    s.root.add(flag2);
-    return (t) => {
-      for (let i = 0; i < pos.count; i++) {
-        const d = 0.5 - side * base2[3 * i] / width;
-        pos.setY(i, base2[3 * i + 1] - 0.085 * d * d + 0.012 * d * Math.sin(3 * t - 5 * d));
-        pos.setZ(i, 0.02 + 0.077 * Math.sin(11 * d - t * 2.3 + 0.32 * base2[3 * i + 1]) * Math.min(1, 4 * d));
-      }
-      pos.needsUpdate = true;
-      geometry.computeVertexNormals();
-    };
-  }
-  function studio(scene) {
-    const s = new SetBuilder(scene);
-    const gold6 = 15119448, ebony2 = 2365729, walnut = 8996390, shadow = 4594711, blue = 1719931;
-    scene.background = new Color(2365988);
-    s.box(0, -0.065, -1.5, 16, 0.13, 11, 2701146);
-    s.box(0, 1e-3, 0, 4.48, 3e-3, 2.23, 4084341);
-    for (const i of [-1, 1]) s.box(2.2 * i, 4e-3, 0.1, 0.018, 5e-3, 2, gold6, s.metal);
-    s.box(0, 1.95, -5.81, 15, 5, 0.45, 4666673);
-    for (let j = -15; j <= 15; j++) {
-      const x = j * 0.44, z = -5.5 + 0.028 * x * x;
-      const stone = [12429449, 14272937, 15655888, 13089701, 14336925][Math.abs(j) % 5];
-      s.group(x, 0, z, -x * 0.058, () => {
-        s.box(0, 2, -0.09, 0.436, 4, 0.18, stone);
-        for (let i = 0; i < 6; i++) {
-          const rise = 0.018 + s.rand() * 0.081;
-          s.group(
-            0,
-            i * 0.54 + 0.27,
-            0.034,
-            0,
-            () => {
-              s.box(0, 0, 0, 0.429, 0.54, rise, stone);
-            },
-            0,
-            (j % 2 ? 1 : -1) * 0.015
-          );
-        }
-        if (Math.abs(j) > 9 && Math.abs(j) < 14) {
-          s.box(0, 1.52, 0.12, 0.44, 3.12, 0.1, shadow, s.timber);
-          for (let i = -1; i <= 1; i++) s.box(i * 0.139, 1.52, 0.22, 0.095, 3.12, 0.145, walnut, s.timber);
-        }
-        if (j % 3 === 0) {
-          s.rod([0, 2.89, 0.5], [0, 2.956, 0.5], 0.192, ebony2);
-          s.rod([0, 2.878, 0.5], [0, 2.889, 0.5], 0.155, 16769709, s.bright);
-          s.box(0, 2.61, 0.143, 0.103, 0.03, 0.042, 16769452, s.bright);
-        }
-      });
-    }
-    s.box(0, 3.19, -2, 14, 0.2, 7, 4532773, s.timber);
-    s.box(0, 2.53, -4.82, 11.7, 0.095, 0.3, 6832163, s.timber);
-    s.box(0, 2.472, -4.66, 11.68, 0.023, 0.02, 16768673, s.bright);
-    const plate3 = s.lettering("מליאת הכנסת", "#ffe2a7", "#192e53", 4.4, 0.68);
-    s.box(0, 2.03, -4.79, 2.11, 0.512, 0.14, gold6, s.metal);
-    s.plane(0, 2.03, -4.71, 2.07, 0.48, plate3);
-    for (const sign2 of [-1, 1]) {
-      const wing = sign2 * 3.34;
-      s.box(wing, 1.34, -4.56, 0.79, 2.68, 0.19, blue);
-      s.box(wing, 2.14, -4.45, 0.71, 0.055, 0.035, gold6, s.metal);
-      for (let n = 0; n < 7; n++)
-        s.box(wing + (n - 3) * 0.086, 1.2, -4.45, 0.044, 1.76, 0.046, 12099716, s.metal);
-    }
-    for (let row = 0; row < 3; row++) {
-      const z = -1.63 - row * 1.08, height = row * 0.26;
-      for (let seat = -8; seat <= 8; seat++) {
-        const x = seat * 0.7;
-        const arc3 = Math.min(1.48, x * x * 0.064);
-        if (Math.abs(x) < 0.2 && row < 2) continue;
-        if (row === 0 && Math.abs(x) <= 2.35) continue;
-        s.group(x, height, z + arc3, -Math.atan(0.128 * x), () => {
-          const width = 0.72 + 6e-3 * x * x;
-          s.box(0, -0.25, 0, width, 0.52, 1.3, 2103846);
-          s.box(0, 0.32, 0.08, width, 0.68, 0.24, shadow, s.timber);
-          s.box(0, 0.39, 0.216, width - 0.051, 0.49, 0.042, walnut, s.timber);
-          s.box(0, 0.712, 0.06, width, 0.084, 0.53, 9851694, s.timber);
-          s.box(0, 0.667, 0.312, width, 0.019, 0.012, gold6, s.metal);
-          s.box(0, 0.454, -0.39, 0.56, 0.14, 0.46, blue, s.matte, 0.055);
-          s.box(0, 0.774, -0.587, 0.552, 0.735, 0.154, 1059927, s.matte, 0.066);
-          s.box(0, 0.81, -0.509, 0.478, 0.556, 0.048, blue, s.matte, 0.047);
-          s.box(0, 1.034, -0.478, 0.402, 0.017, 0.012, 3299732);
-          s.box(0.078, 0.757, 0.016, 0.21, 9e-3, 0.251, 16577512);
-          s.rod([-0.194, 0.76, -0.088], [-0.194, 0.947, -0.182], 0.011, ebony2);
-          s.rod([-0.194, 0.947, -0.182], [-0.184, 0.948, -0.266], 0.025, 1447713);
-          s.box(-0.175, 0.763, 0.037, 0.124, 0.019, 0.072, 2238261);
-          s.box(-0.173, 0.774, 0.037, 0.023, 5e-3, 0.04, s.rand() > 0.6 ? 16724778 : 2734781, s.bright);
-        });
-      }
-    }
-    const flags = [israelFlag(s, -1), israelFlag(s, 1)];
-    s.shade(0, 0.394, 1.68, 1.19);
-    for (const side of [-1, 1]) s.shade(side * 1.45, -0.38, 0.96, 0.72);
-    s.group(0, 0, 0.38, 0, () => {
-      s.box(0, 0.064, 0, 1.094, 0.125, 0.549, shadow, s.timber, 0.025);
-      s.box(0, 0.127, 0, 1.04, 0.018, 0.543, gold6, s.metal);
-      s.box(0, 0.566, 0, 0.971, 0.87, 0.449, 7550743, s.timber);
-      for (let i = -6; i <= 6; i++)
-        s.box(i * 0.071, 0.564, 0.233, 0.061, 0.84, 0.023, i % 2 ? 8865570 : 9590322, s.timber);
-      s.box(0, 1.028, 0, 1.128, 0.129, 0.54, 8865055, s.timber, 0.028);
-      s.box(0, 0.978, 0.269, 1.095, 0.02, 0.024, gold6, s.metal);
-      s.box(0, 1.099, 0, 1.18, 0.048, 0.612, 4204318, s.timber, 0.02);
-      s.box(0, 1.126, -0.055, 0.41, 7e-3, 0.283, 16117474);
-      for (let i = 0; i < 6; i++) s.box(0.03, 1.13, -0.15 + 0.031 * i, 0.302, 3e-3, 5e-3, 7692625);
-      for (const side of [-1, 1]) {
-        s.box(0.486 * side, 0.56, 0.234, 0.07, 0.87, 0.071, shadow, s.timber, 0.01);
-        s.box(0.45 * side, 0.56, 0.27, 0.012, 0.847, 6e-3, gold6, s.metal);
-        const x = 0.375 * side;
-        s.rod([x, 1.116, 0.074], [x, 1.16, 0.074], 0.076, 1250590, s.metal, 0.049);
-        s.tube(
-          [
-            [x, 1.14, 0.066],
-            [x, 1.29, 0.047],
-            [side * 0.293, 1.379, -0.028],
-            [side * 0.22, 1.391, -0.079]
-          ],
-          0.014,
-          2303282
-        );
-        s.rod([side * 0.227, 1.39, -0.073], [side * 0.21, 1.394, -0.086], 0.022, 16728612, s.bright);
-        s.rod([side * 0.216, 1.391, -0.084], [side * 0.157, 1.403, -0.129], 0.03, 1250076);
-        s.oval(side * 0.155, 1.403, -0.129, 0.03, 0.03, 0.03, 1578779);
-      }
-      s.box(0, 0.565, 0.261, 0.482, 0.564, 0.035, gold6, s.metal, 0.026);
-      s.box(0, 0.565, 0.282, 0.455, 0.541, 0.015, 668007, s.matte, 0.02);
-      s.box(0, 0.448, 0.303, 0.018, 0.216, 0.022, gold6, s.metal);
-      s.box(0, 0.382, 0.303, 0.132, 0.031, 0.025, gold6, s.metal);
-      s.box(0, 0.354, 0.303, 0.172, 0.024, 0.025, gold6, s.metal);
-      for (let k = 1; k <= 3; k++) {
-        const pts = [];
-        for (let j = 0; j <= 10; j++) {
-          const a2 = Math.PI * j / 10;
-          pts.push([0.053 * k * Math.cos(a2), 0.684 - 0.055 * k * Math.sin(a2), 0.301]);
-        }
-        s.tube(pts, 9e-3, gold6);
-      }
-      s.box(0, 0.645, 0.301, 0.018, 0.177, 0.021, gold6, s.metal);
-      for (let j = -3; j <= 3; j++) {
-        s.box(0.053 * j, 0.701, 0.301, 0.019, 0.044, 0.019, gold6, s.metal);
-        s.box(0.053 * j, 0.725, 0.301, 0.036, 0.016, 0.026, gold6, s.metal);
-        s.oval(0.053 * j, 0.753, 0.303, 8e-3, 0.017, 0.01, 16764796, s.bright);
-      }
-    });
-    s.finish();
-    return (t) => flags.forEach((update) => update(t));
-  }
-
-  // src/score.ts
-  var clamp3 = (x) => Math.max(0, Math.min(1, x));
-  function points(r) {
-    return r.success === true && Number.isFinite(r.q) ? 80 + Math.round(20 * clamp3(r.q)) : 0;
-  }
-  function speed(t, grace, end2) {
-    return clamp3((end2 - t) / (end2 - grace));
-  }
-  var sum = (x) => x.reduce((a2, b2) => a2 + b2, 0);
-  var actionsPerChapter = 3;
-  var total = (x) => Math.round(sum(x.map(points)) * 10 / actionsPerChapter);
-  var chapterCount = 10;
-  function newGame(practiceStage) {
-    return {
-      version: 3,
-      stage: practiceStage ?? 1,
-      practice: practiceStage !== void 0,
-      history: Array.from({ length: chapterCount }, () => []),
-      reveal: 0,
-      finish: ""
-    };
-  }
-  function readSave(raw) {
-    try {
-      if (!raw || raw.length > 9e4) return null;
-      const x = JSON.parse(raw);
-      if (x.version !== 3 || typeof x.practice !== "boolean" || !Number.isInteger(x.stage) || x.stage < 1 || x.stage > chapterCount || !Array.isArray(x.history) || x.history.length !== chapterCount || x.history.some(
-        (a2, i) => !Array.isArray(a2) || a2.length > actionsPerChapter || i < x.stage - 1 && a2.length !== (x.practice ? 0 : actionsPerChapter) || i >= x.stage && a2.length !== 0 || a2.some(
-          (r) => typeof r.success !== "boolean" || typeof r.detail !== "string" || r.detail.length > 200 || !Number.isFinite(r.q) || r.q < 0 || r.q > 1 || r.extra && Object.values(r.extra).some((v) => !["number", "string", "boolean"].includes(typeof v))
-        )
-      ))
-        return null;
-      if (![0, 1, 2, 3].includes(x.reveal) || (x.history[chapterCount - 1].length < 2 ? x.reveal !== 0 : x.history[chapterCount - 1].length > 2 ? x.reveal !== 3 : !x.reveal))
-        return null;
-      if (!["", "crown", "contract", "replace", "renew", "end"].includes(x.finish) || x.finish && (x.practice || x.stage !== chapterCount || x.history[chapterCount - 1].length !== actionsPerChapter))
-        return null;
-      return x;
-    } catch {
-      return null;
-    }
-  }
-
-  // src/hospital.ts
-  var { sin: sin3, cos: cos3, PI: PI3 } = Math;
-  var white2 = 16186619;
-  var steel = 11387860;
-  var navy = 1389128;
-  var teal = 431512;
-  var red2 = 15283276;
-  var ramp = (t, from, to) => clamp3((t - from) / (to - from));
-  function smooth(t, from, to) {
-    const u = ramp(t, from, to);
-    return u * u * (3 - 2 * u);
-  }
-  function arc(t, launch2, duration) {
-    const u = clamp3((t - launch2) / duration);
-    return 4 * u * (1 - u);
-  }
-  function emergencyRoom(scene) {
-    const b2 = new SetBuilder(scene);
-    scene.background = new Color(12052461);
-    scene.fog = new FogExp2(12906480, 0.043);
-    b2.box(-6, -0.078, 0, 28, 0.136, 12, 7377565);
-    for (let j = -29; j < 11; j++)
-      for (let i = -4; i < 7; i++)
-        b2.box(0.68 * j, 0, i * 0.68, 0.676, 0.02, 0.676, (j + i) % 2 ? 12770011 : 12374742, b2.metal);
-    for (const z of [-1.42, 0.97]) {
-      b2.box(-6, 0.012, z, 26, 3e-3, 0.081, teal);
-      b2.box(-6, 0.012, z + 0.089, 26, 3e-3, 0.023, white2);
-    }
-    b2.box(-6, 1.73, -2.56, 28, 3.47, 0.13, 13295585);
-    b2.box(-6, 0.57, -2.469, 28, 1.14, 0.05, 4426910);
-    for (const y of [0.06, 0.8, 1.14]) b2.box(-6, y, -2.391, 28, 0.083, 0.057, y === 0.8 ? white2 : navy, b2.metal);
-    for (let i = -8; i < 4; i++) {
-      const x = i * 2.24;
-      b2.box(x, 3.27, -2.27, 2.233, 0.176, 0.51, 4551562);
-      b2.box(x, 3.18, -2.18, 2.11, 0.038, 0.235, 11860479, b2.bright);
-      b2.box(x, 3.38, 0, 1.86, 0.091, 0.51, 7838629, b2.metal, 0.04);
-      b2.box(x, 3.322, 0, 1.76, 0.029, 0.445, 15859711, b2.bright);
-    }
-    for (const x of [-19, 6]) {
-      b2.box(x, 1.73, 0, 0.16, 3.48, 9, 10735055);
-      b2.box(x + (x < 0 ? 0.1 : -0.1), 1.1, 0, 0.07, 0.157, 9, teal);
-    }
-    for (let i = -5; i < 2; i++) {
-      const x = i * 3.18 - 0.22;
-      const open = i === 0;
-      b2.box(x, 1.217, -2.34, 2.04, 2.434, 0.164, navy, b2.metal, 0.024);
-      for (const s of [-1, 1]) {
-        const px2 = x + s * 0.485;
-        b2.box(px2, 1.194, -2.235, 0.956, 2.36, 0.075, open ? teal : 7051179, b2.metal, 0.015);
-        b2.box(px2, 1.641, -2.185, 0.732, 0.79, 0.052, steel, b2.metal, 0.046);
-        b2.box(px2, 1.641, -2.147, 0.665, 0.732, 0.023, 1589080, b2.metal, 0.025);
-        for (let j = 0; j < 3; j++) b2.box(px2, 1.51 + j * 0.147, -2.129, 0.658, 0.015, 0.012, 5605269);
-        b2.box(px2, 0.213, -2.186, 0.857, 0.26, 0.016, steel, b2.metal);
-        b2.box(px2, 0.971, -2.166, 0.84, 0.093, 0.05, white2, b2.metal, 0.012);
-        b2.rod([px2 - s * 0.33, 0.839, -2.072], [px2 - s * 0.33, 1.269, -2.072], 0.026, steel);
-        b2.box(x + s * 1.319, 1.59, -2.428, 0.19, 3.18, 0.12, 15400959, b2.metal);
-        b2.box(x + s * 1.317, 1.79, -2.351, 0.04, 2.52, 0.06, 9629439, b2.bright);
-      }
-      b2.box(x, 2.663, -2.297, 2.191, 0.46, 0.21, navy, b2.metal, 0.031);
-      const msg = ["קבלה", "רנטגן", "אורתופדיה", "מיון", "חדר הלם", "טיפול נמרץ", "יציאה"][i + 5];
-      const sign2 = b2.lettering(msg, "#ffffff", i < 0 ? "#006784" : "#c71539", 4.8, 0.7);
-      b2.plane(x, 2.663, -2.183, 2.12, 0.411, sign2);
-      const light = i < 0 ? 260568 : 16726362;
-      b2.box(x, 2.947, -2.289, 0.312, 0.095, 0.143, light, b2.bright, 0.045);
-    }
-    for (const x of [-4.83, 2.335, 4.94]) {
-      b2.box(x, 0.507, -1.979, 0.849, 0.93, 0.55, 3436946, b2.metal, 0.045);
-      b2.box(x, 0.977, -1.959, 0.922, 0.081, 0.628, white2, b2.metal, 0.034);
-      b2.shade(x, -1.971, 1.574, 0.967, 0.015);
-      for (let k = 0; k < 4; k++) {
-        b2.box(x, 0.214 + k * 0.201, -1.683, 0.765, 0.177, 0.041, white2, b2.metal, 0.02);
-        b2.box(x, 0.257 + k * 0.201, -1.648, 0.285, 0.036, 0.044, navy, b2.metal, 0.012);
-      }
-      for (let j = 0; j < 7; j++) {
-        const px2 = x - 0.32 + 0.104 * j, z = -1.934 + 0.082 * sin3(j * 4), top = 1.158 + 0.062 * cos3(j * 2);
-        b2.rod([px2, 1.013, z], [px2, top, z], 0.038, j % 2 ? 2062231 : white2);
-        b2.rod([px2, top, z], [px2, top + 0.036, z], 0.028, j % 2 ? red2 : 4439229);
-      }
-      b2.rod([x - 0.549, 0.033, -1.65], [x - 0.549, 0.818, -1.65], 0.124, 2652337);
-      b2.oval(x - 0.549, 0.828, -1.65, 0.125, 0.168, 0.125, white2);
-      b2.rod([x - 0.549, 0.936, -1.65], [x - 0.549, 1.102, -1.65], 0.034, steel);
-      b2.rod([x - 0.599, 1.084, -1.65], [x - 0.502, 1.084, -1.65], 0.018, red2);
-    }
-    b2.rod([-1.66, 3.78, -1.73], [-1.66, 2.989, -1.73], 0.047, steel);
-    b2.rod([-1.66, 2.99, -1.73], [-1.08, 2.55, -0.94], 0.046, white2);
-    b2.group(
-      -1.077,
-      2.53,
-      -0.94,
-      -0.18,
-      () => {
-        b2.rod([0, 0, -0.072], [0, 0, 0.03], 0.407, white2, b2.metal, 0.362, 32);
-        b2.rod([0, 0, 0.03], [0, 0, 0.048], 0.333, navy, b2.metal, 0.333, 32);
-        for (let i = 0; i < 8; i++) {
-          const r = i ? 0.224 : 0;
-          b2.oval(
-            cos3(i * PI3 * 2 / 7) * r,
-            sin3(i * PI3 * 2 / 7) * r,
-            0.059,
-            0.078,
-            0.078,
-            0.034,
-            14679807,
-            b2.bright
-          );
-        }
-      },
-      0.88
-    );
-    b2.finish();
-    const rim = new PointLight(5566207, 3.2, 5, 1.6);
-    rim.position.set(-0.843, 2.81, -1.05);
-    scene.add(rim);
-  }
-  function telemetry(scene) {
-    const cart = group(scene, 1.51, 0, -0.24);
-    cart.rotation.y = -0.23;
-    const shell = surface(14805468, 0.23, 0.29);
-    for (const k of [-1, 1]) {
-      for (const z of [-0.215, 0.215]) {
-        rod(cart, [0.349 * k, 0.103, z], [0.349 * k, 1.052, z], 0.021, steel);
-        orb(cart, 0.349 * k, 0.09, z, 0.073, 0.073, 0.078, navy);
-      }
-    }
-    box2(cart, 0, 0.559, 0, 0.819, 0.74, 0.54, teal, 0.04);
-    for (let i = 0; i < 3; i++) {
-      box2(cart, 0, 0.312 + i * 0.229, 0.28, 0.749, 0.206, 0.036, shell, 0.018);
-      box2(cart, 0, 0.347 + i * 0.229, 0.307, 0.239, 0.023, 0.067, navy, 8e-3);
-    }
-    box2(cart, 0, 0.967, 0, 0.919, 0.083, 0.614, shell, 0.03);
-    box2(cart, 0, 1.461, 0, 1.144, 0.883, 0.358, shell, 0.064);
-    box2(cart, 0, 1.483, 0.182, 1.069, 0.782, 0.073, navy, 0.041);
-    for (let i = 0; i < 4; i++)
-      orb(cart, -0.423 + i * 0.135, 1.143, 0.223, 0.047, 0.021, 0.013, [teal, teal, red2, 15845959][i]);
-    orb(cart, 0.391, 1.149, 0.22, 0.056, 0.056, 0.031, steel);
-    const canvas2 = document.createElement("canvas");
-    canvas2.width = 720;
-    canvas2.height = 448;
-    const c2 = canvas2.getContext("2d");
-    const map = new CanvasTexture(canvas2);
-    map.colorSpace = SRGBColorSpace;
-    map.generateMipmaps = false;
-    map.minFilter = LinearFilter;
-    const display = mesh(
-      cart,
-      new PlaneGeometry(0.984, 0.606),
-      new MeshBasicMaterial({ map, toneMapped: false }),
-      0,
-      1.52,
-      0.223
-    );
-    display.castShadow = display.receiveShadow = false;
-    let tick3 = -1;
-    return (t) => {
-      const frame2 = Math.floor(t * 24);
-      if (frame2 === tick3) return;
-      tick3 = frame2;
-      const alive2 = t >= 9.65 && t < 12.63;
-      const color2 = alive2 ? "#69ff86" : "#ff505f";
-      c2.fillStyle = "#041121";
-      c2.fillRect(0, 0, 720, 448);
-      c2.fillStyle = "#1c3541";
-      for (let i = 0; i < 720; i += 26) c2.fillRect(i, 0, 1, 448);
-      for (let i = 0; i < 448; i += 26) c2.fillRect(0, i, 720, 1);
-      c2.direction = "rtl";
-      c2.textAlign = "center";
-      c2.textBaseline = "middle";
-      c2.fillStyle = color2;
-      c2.font = "900 78px Rubik, Arial";
-      c2.fillText(alive2 ? "יש דופק" : t > 12.63 ? "שוב?!" : "אין דופק", 225, 78, 425);
-      c2.font = "900 138px Rubik, Arial";
-      c2.fillText(alive2 ? String(126 + Math.round(sin3(t * 6) * 8)) : "0", 567, 112, 266);
-      for (let j = 0; j < 2; j++) {
-        c2.strokeStyle = j ? "#52d9fc" : color2;
-        c2.lineWidth = 9;
-        c2.beginPath();
-        for (let x = 8; x < 701; x += 2) {
-          const u = (x + t * 342) % 178;
-          const peak = alive2 && !j ? Math.max(0, 1 - Math.abs(u - 47) / 15) * 99 - Math.max(0, 1 - Math.abs(u - 71) / 12) * 38 : 0;
-          const wave = alive2 && j ? sin3(x * 0.039 + t * 7) * 26 : 1.4 * sin3(x * 0.135 + t * 21);
-          c2.lineTo(x, 241 + j * 119 - peak - wave);
-        }
-        c2.stroke();
-      }
-      map.needsUpdate = true;
-    };
-  }
-  function gurney(parent) {
-    const bed = group(parent);
-    const chrome2 = surface(12243156, 0.4, 0.21);
-    const frame2 = surface(navy, 0.26, 0.33);
-    const mattress = surface(6411481, 0.01, 0.71);
-    const wheels = [];
-    for (const side of [-1, 1]) {
-      for (const x of [-0.797, 0.797]) {
-        const w = group(bed, x, 0.114, side * 0.295);
-        wheels.push(w);
-        mesh(w, new TorusGeometry(0.081, 0.022, 7, 21), navy);
-        rod(w, [0, 0, -0.027], [0, 0, 0.027], 0.059, chrome2);
-        box2(w, 0, 0.037, side * 0.03, 0.017, 0.061, 0.01, red2);
-        rod(bed, [x, 0.116, side * 0.339], [x, 0.247, side * 0.312], 0.022, chrome2);
-      }
-      rod(bed, [-0.932, 0.24, 0.312 * side], [0.932, 0.24, 0.312 * side], 0.036, frame2);
-      for (const direction of [-1, 1]) {
-        rod(
-          bed,
-          [0.712 * direction, 0.25, 0.295 * side],
-          [-0.666 * direction, 0.746, 0.295 * side],
-          0.032,
-          chrome2
-        );
-      }
-      orb(bed, 0, 0.51, 0.31 * side, 0.049, 0.049, 0.046, red2);
-    }
-    box2(bed, 0, 0.766, 0, 2.267, 0.118, 0.897, frame2, 0.051);
-    box2(bed, 0, 0.854, 0, 2.198, 0.16, 0.807, mattress, 0.064);
-    box2(bed, 0, 0.921, 0, 2.17, 0.074, 0.779, white2, 0.035);
-    box2(bed, -0.835, 1.006, 0, 0.479, 0.119, 0.625, 10675187, 0.057);
-    for (const side of [-1, 1]) {
-      const z = side * 0.413;
-      rod(bed, [-0.643, 0.953, z], [0.74, 0.953, z], 0.027, chrome2);
-      for (let j = 0; j < 5; j++)
-        rod(bed, [-0.605 + j * 0.327, 0.79, z], [-0.605 + j * 0.327, 0.949, z], 0.015, chrome2);
-      box2(bed, 0.097, 0.944, z, 0.668, 0.069, 0.061, red2, 0.025);
-      rod(bed, [-1.062, 0.764, side * 0.307], [-1.128, 1.114, side * 0.307], 0.028, chrome2);
-    }
-    rod(bed, [-1.128, 1.114, -0.342], [-1.128, 1.114, 0.342], 0.031, teal);
-    const torso = group(bed, 0.04, 1.087, 0);
-    const face3 = head(torso, "02");
-    face3.position.set(-0.757, 0.193, 0.017);
-    face3.rotation.z = 0.98;
-    const shirt = surface(8047073, 0.01, 0.67);
-    orb(torso, -0.32, 0.053, 0, 0.427, 0.187, 0.274, shirt);
-    for (let i = 0; i < 6; i++) {
-      const x = -0.598 + i * 0.089;
-      orb(torso, x, 0.044, 0, 0.112, 0.169 + 0.023 * sin3(i * 0.742), 0.249, i === 0 ? white2 : shirt);
-    }
-    const arms = [-1, 1].map((side) => {
-      const a2 = group(torso, -0.529, 0.087, 0.249 * side);
-      rod(a2, [0, 0, 0], [0.277, 0, 0], 0.086, shirt, 0.069);
-      const elbow = group(a2, 0.273, 0, 0);
-      orb(elbow, 0, 0, 0, 0.069, 0.065, 0.065, shirt);
-      rod(elbow, [0, 0, 0], [0.241, 0, 0], 0.061, 14194025, 0.046);
-      rod(elbow, [0.192, 0, 0], [0.223, 0, 0], 0.052, white2);
-      orb(elbow, 0.274, 0, 0, 0.09, 0.048, 0.063, 14194025);
-      orb(elbow, 0.255, 0.042, side * 0.032, 0.043, 0.024, 0.023, 14194025);
-      return { a: a2, elbow, side };
-    });
-    const blanket = group(bed, 1e-3, 1.059, 0);
-    const cover = surface(2196376, 0.01, 0.75);
-    box2(blanket, 0.459, 0.014, 0, 0.941, 0.252, 0.649, cover, 0.122);
-    for (let i = 0; i < 8; i++) {
-      const fold = orb(blanket, 0.042 + i * 0.111, 0.043, 0, 0.153, 0.124 + 0.027 * cos3(i * 2), 0.336, cover);
-      fold.rotation.y = 0.114 * sin3(i * 1.912);
-    }
-    box2(blanket, 0.063, 0.051, 0, 0.137, 0.239, 0.699, 10937060, 0.042);
-    const slippers = [-1, 1].map((side) => {
-      const toe = group(blanket, 0.937, 0, 0.134 * side);
-      box2(toe, 0, 0.087, 0, 0.131, 0.297, 0.143, white2, 0.059);
-      box2(toe, 0.069, 0.095, 0, 0.031, 0.286, 0.142, red2, 0.014);
-      return toe;
-    });
-    const pivot = new Group();
-    pivot.position.set(-1.109, 0.79, -0.361);
-    bed.add(pivot);
-    rod(pivot, [0, 0, 0], [0, 1.338, 0], 0.013, chrome2);
-    rod(pivot, [-0.143, 1.338, 0], [0.143, 1.338, 0], 0.014, chrome2);
-    const drip = group(pivot, -0.115, 1.342, 0);
-    rod(drip, [0, 0, 0], [0, -0.078, 0], 8e-3, chrome2);
-    box2(drip, 0, -0.214, 0, 0.159, 0.283, 0.08, 13564159, 0.036);
-    box2(drip, 0, -0.26, 8e-3, 0.148, 0.167, 0.08, 3783125, 0.023);
-    box2(drip, 0, -0.18, 0.051, 0.109, 0.037, 0.012, white2);
-    rod(drip, [0, -0.349, 0], [0, -0.432, 0], 0.013, teal);
-    return (t, travel, rush, shock) => {
-      const sit = smooth(t, 9.65, 10.04) - smooth(t, 12.66, 13.04);
-      const bounce = arc(t, 9.65, 0.58);
-      const thud = arc(t, 13.04, 0.18) * 0.145 + arc(t, 13.22, 0.16) * 0.044;
-      wheels.forEach((w) => w.rotation.z = -travel / 0.106);
-      bed.position.y = 0.012 * rush * cos3(t * 19) - 0.061 * arc(t, 12.974, 0.167) + 0.018 * thud;
-      bed.rotation.z = rush * sin3(t * 12) * 0.015 - 0.036 * arc(t, 3.57, 0.48);
-      torso.rotation.z = -1.39 * sit - 0.316 * bounce - thud - 0.097 * shock;
-      torso.position.y = 1.087 + 0.271 * bounce + 0.064 * shock + 0.048 * thud;
-      face3.rotation.x = -0.48 + 0.39 * sit;
-      face3.rotation.y = 0.081 * sin3(t * 6);
-      face3.position.y = 0.18 + 0.035 * sit * sin3(t * 12) + 0.033 * shock;
-      arms.forEach(({ a: a2, elbow, side }) => {
-        a2.rotation.z = 0.122 + sit * 1.255 + shock * 0.66 + bounce * 0.16 + 0.11 * sin3(t * 11) * sit;
-        a2.rotation.y = -side * (0.031 + sit * 0.553);
-        elbow.rotation.z = 0.115 + sit * (0.33 + 0.213 * side * cos3(8 * t)) + 0.4 * shock;
-      });
-      blanket.position.y = 1.059 + 0.235 * bounce + 0.049 * shock;
-      blanket.rotation.z = -0.25 * bounce - 0.051 * shock;
-      slippers.forEach(
-        (foot, i) => foot.rotation.z = -0.035 + 0.35 * shock + 0.13 * rush * sin3(14 * t + i) + 0.42 * bounce
-      );
-      drip.rotation.z = -0.29 * rush + 0.23 * arc(t, 3.58, 0.83) + 0.089 * sin3(t * 9) * (rush + bounce + shock);
-      pivot.rotation.z = 0.032 * sin3(t * 9) * rush;
-    };
-  }
-  function defibrillator(scene, doctor) {
-    const arms = doctor.spine.children.filter((n) => n instanceof Group && n !== doctor.neck);
-    const cable = new InstancedMesh(new CylinderGeometry(8e-3, 8e-3, 1, 6), surface(1321529), 48);
-    cable.frustumCulled = false;
-    scene.add(cable);
-    const matrix = new Matrix4(), axis = new Vector3(0, 1, 0), q2 = new Quaternion();
-    const last = new Vector3(), next = new Vector3(), step = new Vector3(), basis = new Vector3();
-    const pads = arms.map((joint, i) => {
-      const elbow = joint.children.find((n) => n instanceof Group);
-      const pad2 = group(elbow, 0, -0.299, 0);
-      const color2 = i ? 15087692 : 16757033;
-      box2(pad2, 0, -0.087, 0, 0.164, 0.064, 0.214, color2, 0.019);
-      box2(pad2, 0, -0.124, 0, 0.155, 0.024, 0.201, 9346472, 0.01);
-      for (const end2 of [-1, 1]) box2(pad2, 0, -0.011, 0.081 * end2, 0.04, 0.097, 0.041, navy);
-      rod(pad2, [0, 0.024, -0.083], [0, 0.024, 0.083], 0.023, color2);
-      return { joint, elbow, pad: pad2 };
-    });
-    const flash = new PointLight(7334655, 0, 1.971);
-    flash.position.set(-0.312, 1.51, 0.295);
-    scene.add(flash);
-    const sparks = new InstancedMesh(
-      new BoxGeometry(0.017, 0.091, 0.015),
-      new MeshBasicMaterial({ color: 9236479 }),
-      32
-    );
-    sparks.frustumCulled = false;
-    scene.add(sparks);
-    return (t, shock) => {
-      const grab = smooth(t, 5.02, 5.67) - smooth(t, 8.044, 8.6);
-      flash.intensity = 1.79 * shock;
-      sparks.visible = shock > 0;
-      if (shock) {
-        const dt = t < 7 ? t - 6.13 : t - 7.54;
-        for (let i = 0; i < 32; i++) {
-          const a2 = i * 2.4, r = (0.12 + dt * 1.26) * (1 + 0.35 * cos3(i * 7));
-          matrix.makeRotationZ(a2 - PI3 / 2).setPosition(-0.262 + r * cos3(a2), 1.345 + r * sin3(a2) - 1.8 * dt * dt, 0.153 + dt * (i % 7) * 0.087);
-          sparks.setMatrixAt(i, matrix);
-        }
-        sparks.instanceMatrix.needsUpdate = true;
-      }
-      cable.visible = grab > 1e-3;
-      pads.forEach(({ joint, elbow, pad: pad2 }, i) => {
-        pad2.visible = cable.visible;
-        if (!cable.visible) return;
-        joint.rotation.set(-1.187 - (1 - grab) * 0.66 - 0.18 * shock, 0, i ? -0.267 : 0.267);
-        elbow.rotation.set(-0.807 - (1 - grab) * 0.52 - 0.075 * shock, 0, 0);
-        pad2.rotation.set(1.994 + (1 - grab) * 1.18 + 0.255 * shock, 0, i ? 0.267 : -0.267);
-        const pos = pad2.getWorldPosition(basis);
-        last.copy(pos);
-        for (let j = 1; j <= 24; j++) {
-          const s = j / 24;
-          next.set(
-            pos.x + (1.418 - pos.x) * s,
-            pos.y + (1.021 - pos.y) * s - 0.33 * sin3(PI3 * s) + 0.011 * sin3(j + t * 7),
-            pos.z + (-0.23 - pos.z) * s - 0.28 * sin3(PI3 * s) + i * 0.052
-          );
-          step.subVectors(next, last);
-          const len = step.length();
-          q2.setFromUnitVectors(axis, step.normalize());
-          matrix.makeRotationFromQuaternion(q2).scale(step.set(1, len + 3e-3, 1)).setPosition(last.lerp(next, 0.5));
-          cable.setMatrixAt(i * 24 + j - 1, matrix);
-          last.copy(next);
-        }
-      });
-      cable.instanceMatrix.needsUpdate = true;
-    };
-  }
-  function hospital(scene, cam) {
-    emergencyRoom(scene);
-    const ecg = telemetry(scene);
-    const rolling = group(scene);
-    const patient = gurney(rolling);
-    const doctor = performer(scene, "G22", 1152139, "doctor");
-    const porter = performer(rolling, "X01", 2589866, "doctor");
-    const sister = performer(scene, "G18", 2118027, "doctor");
-    const nurse = performer(rolling, "X02", 13119346, "doctor");
-    for (const medic of [doctor, porter, sister, nurse]) {
-      orb(medic.neck, 0, 0.292, 0, 0.24, 0.082, 0.238, 4497048);
-    }
-    const ziv2 = performer(scene, "Z01", 3483989, "suit");
-    const shockKit = defibrillator(scene, doctor);
-    const grips = porter.spine.children.filter((n) => n instanceof Group && n !== porter.neck);
-    const pendant = group(doctor.spine, 0, 0.401, 0.17);
-    for (const s of [-1, 1]) rod(pendant, [0.13 * s, 0.063, 0], [0, -0.14, 0], 0.011, navy);
-    rod(pendant, [0, -0.13, 0], [0, -0.13, 0.023], 0.041, steel);
-    const kick = new PointLight(16728419, 1, 3, 1.4);
-    kick.position.set(0.853, 2.3, -1.7);
-    scene.add(kick);
-    function view2(from, to, fov2, roll = 0) {
-      cam.position.set(...from);
-      cam.lookAt(...to);
-      cam.rotateZ(roll);
-      cam.fov = fov2;
-      cam.updateProjectionMatrix();
-    }
-    return (seconds2) => {
-      const t = clamp3(seconds2 / 16) * 16;
-      const brake = ramp(t, 3.22, 3.93);
-      const x = -11.44 + 3.2 * Math.min(t, 3.22) + 2.272 * (brake - 0.5 * brake ** 2) + 0.047 * arc(t, 3.89, 0.35);
-      const rush = 1 - smooth(t, 3.22, 3.93);
-      const shock = arc(t, 6.13, 0.271) + arc(t, 7.54, 0.281);
-      const revived = t >= 9.65 && t < 12.63;
-      const panic = arc(t, 9.69, 0.58) + arc(t, 12.86, 0.62);
-      const retreat = smooth(t, 7.88, 8.96) - smooth(t, 13.27, 14.27);
-      const clear = smooth(t, 3.72, 4.92);
-      rolling.position.x = x;
-      patient(t, x, rush, shock);
-      ecg(t);
-      kick.intensity = 0.46 + 0.79 * (0.5 + 0.5 * sin3(t * 8)) + 1.14 * panic;
-      porter.root.position.set(-1.581 - 1.036 * clear, 0, -0.42 * clear);
-      porter.root.rotation.y = 1.57 - 0.75 * clear;
-      porter.act(t * (rush ? 2.36 : 1), rush ? "walk" : revived ? "dance" : "shock", 1.14);
-      if (rush > 0.01 || t < 4.16) {
-        porter.spine.rotation.x = 0.19;
-        grips.forEach((a2) => {
-          const elbow = a2.children.find((n) => n instanceof Group);
-          a2.rotation.set(-0.78, 0, 0);
-          elbow.rotation.x = -0.54;
-        });
-      }
-      nurse.root.position.set(0.716 + 0.123 * sin3(t * 3) * rush + 0.094 * retreat, 0, -0.671 - 0.43 * clear);
-      nurse.root.rotation.y = -0.38 + 1.63 * rush;
-      nurse.act(t * (rush ? 2.04 : 1), rush ? "walk" : revived ? "dance" : t > 4 ? "shock" : "stand", 2.8);
-      doctor.root.position.set(-0.263 - 0.231 * retreat, 0.158 * panic, -0.531 - 0.637 * retreat);
-      doctor.root.rotation.y = 0.088 * sin3(4 * t) * (t < 5 ? 1 : 0);
-      doctor.act(t, revived ? "shock" : t < 3.9 ? "wave" : t < 5 ? "argue" : t < 8.33 ? "stand" : "cry", 0.46);
-      if (t >= 8.55) doctor.neck.rotation.x = -0.157 + 0.074 * sin3(8 * t);
-      if (t >= 4 && t < 8.55) {
-        doctor.spine.rotation.y = t < 5.08 ? 0.5 * (1 - smooth(t, 4.53, 5.06)) : 0;
-        doctor.neck.rotation.x = 0.119 + 0.08 * sin3(12 * t);
-        doctor.spine.position.y = 0.926 + 0.029 * sin3(t * 7);
-      }
-      sister.root.position.set(2.359 + 0.17 * sin3(t * 3), 0.056 * panic, -0.5);
-      sister.root.rotation.y = -0.72;
-      sister.act(t, t < 4 ? "stand" : t < 6 ? "argue" : revived ? "wave" : "shock", 0.872);
-      const enter = smooth(t, 7.752, 8.943);
-      ziv2.root.visible = enter > 0;
-      ziv2.root.position.set(-3.364 + 2.012 * enter, 0.127 * panic, 0.09);
-      ziv2.root.rotation.y = 0.65;
-      ziv2.act(
-        t,
-        t < 8.79 ? "walk" : t < 9.66 ? "argue" : t < 11.98 ? "dance" : t < 12.81 ? "argue" : "shock",
-        0.02
-      );
-      shockKit(t, shock);
-      if (t < 1.82) {
-        view2(
-          [x + 2.18 - 0.29 * t, 1.338 + 0.043 * sin3(13 * t), 2.621 + 0.49 * t],
-          [x - 0.227, 1.047, 0],
-          38,
-          -0.06 + 0.024 * sin3(9 * t)
-        );
-      } else if (t < 4.08) {
-        const u = smooth(t, 1.82, 4.08);
-        view2(
-          [x - 1.36 + 1.67 * u, 1.518 + 0.58 * u, 2.49 + 1.613 * u],
-          [x - 0.516 + 0.39 * u, 1.203 - 0.144 * u, 0],
-          37,
-          0.032 * (1 - u)
-        );
-      } else if (t < 5.43) {
-        const u = smooth(t, 4.08, 5.43);
-        view2(
-          [1.505 - 0.044 * u, 1.61, 0.954 + 0.384 * (1 - u)],
-          [1.74 - 0.21 * u, 1.407, -0.155],
-          43,
-          0.033 * sin3(u * PI3)
-        );
-      } else if (t < 8.61) {
-        const p = (t - 5.43) / 3.18;
-        view2(
-          [-0.19 - 1.29 * p, 1.979 + 0.119 * sin3(t * 2), 2.58 + 0.252 * cos3(3 * p)],
-          [-0.23, 1.249, 0],
-          33 + 4 * shock,
-          0.046 * shock * sin3(32 * t)
-        );
-      } else if (t < 9.65) {
-        view2([-1.625, 1.54, 2.461 - 0.417 * (t - 8.61)], [-1.037, 1.332, 0.042], 35);
-      } else if (t < 12.62) {
-        const p = smooth(t, 9.65, 9.935), hold2 = ramp(t, 10.11, 12.62);
-        view2(
-          [0.286 - 0.816 * hold2, 1.74 + 0.21 * p, 2.225 + 1.752 * p - 0.624 * hold2],
-          [-0.511 + 0.199 * p, 1.182 + 0.241 * p + 0.189 * arc(t, 9.65, 0.58), 0],
-          36,
-          0.053 * panic
-        );
-      } else {
-        const fall = smooth(t, 12.64, 13.22), pull = smooth(t, 13.42, 15.98);
-        view2(
-          [0.739 + 0.583 * pull, 1.916 + 0.347 * pull, 3.181 + 1.453 * pull],
-          [-0.235 - 0.109 * fall + 0.47 * pull, 1.417 - 0.324 * fall, 0],
-          38,
-          -0.036 * panic
-        );
-      }
     };
   }
 
@@ -38940,14 +36046,14 @@ void main() {
      * Results are saved in the array maxmin.
      * @param result result[0] and result[1] will be set to maximum and minimum, respectively.
      */
-    static project(shape2, axis, pos, quat, result) {
-      const n = shape2.vertices.length;
+    static project(shape3, axis, pos, quat, result) {
+      const n = shape3.vertices.length;
       project_worldVertex;
       const localAxis = project_localAxis;
       let max = 0;
       let min = 0;
       const localOrigin = project_localOrigin;
-      const vs = shape2.vertices;
+      const vs = shape3.vertices;
       localOrigin.setZero();
       Transform.vectorToLocalFrame(pos, quat, axis, localAxis);
       Transform.pointToLocalFrame(pos, quat, localOrigin, localOrigin);
@@ -39379,7 +36485,7 @@ void main() {
      * Add a shape to the body with a local offset and orientation.
      * @return The body object, for chainability.
      */
-    addShape(shape2, _offset2, _orientation) {
+    addShape(shape3, _offset2, _orientation) {
       const offset2 = new Vec3();
       const orientation = new Quaternion2();
       if (_offset2) {
@@ -39388,21 +36494,21 @@ void main() {
       if (_orientation) {
         orientation.copy(_orientation);
       }
-      this.shapes.push(shape2);
+      this.shapes.push(shape3);
       this.shapeOffsets.push(offset2);
       this.shapeOrientations.push(orientation);
       this.updateMassProperties();
       this.updateBoundingRadius();
       this.aabbNeedsUpdate = true;
-      shape2.body = this;
+      shape3.body = this;
       return this;
     }
     /**
      * Remove a shape from the body.
      * @return The body object, for chainability.
      */
-    removeShape(shape2) {
-      const index = this.shapes.indexOf(shape2);
+    removeShape(shape3) {
+      const index = this.shapes.indexOf(shape3);
       if (index === -1) {
         console.warn("Shape does not belong to the body");
         return this;
@@ -39413,7 +36519,7 @@ void main() {
       this.updateMassProperties();
       this.updateBoundingRadius();
       this.aabbNeedsUpdate = true;
-      shape2.body = null;
+      shape3.body = null;
       return this;
     }
     /**
@@ -39425,10 +36531,10 @@ void main() {
       const N = shapes.length;
       let radius = 0;
       for (let i = 0; i !== N; i++) {
-        const shape2 = shapes[i];
-        shape2.updateBoundingSphereRadius();
+        const shape3 = shapes[i];
+        shape3.updateBoundingSphereRadius();
         const offset2 = shapeOffsets[i].length();
-        const r = shape2.boundingSphereRadius;
+        const r = shape3.boundingSphereRadius;
         if (offset2 + r > radius) {
           radius = offset2 + r;
         }
@@ -39449,11 +36555,11 @@ void main() {
       const aabb = this.aabb;
       const shapeAABB = updateAABB_shapeAABB;
       for (let i = 0; i !== N; i++) {
-        const shape2 = shapes[i];
+        const shape3 = shapes[i];
         bodyQuat.vmult(shapeOffsets[i], offset2);
         offset2.vadd(this.position, offset2);
         bodyQuat.mult(shapeOrientations[i], orientation);
-        shape2.calculateWorldAABB(offset2, orientation, shapeAABB.lowerBound, shapeAABB.upperBound);
+        shape3.calculateWorldAABB(offset2, orientation, shapeAABB.lowerBound, shapeAABB.upperBound);
         if (i === 0) {
           aabb.copy(shapeAABB);
         } else {
@@ -39934,12 +37040,12 @@ void main() {
     /**
      * Set result data.
      */
-    set(rayFromWorld, rayToWorld, hitNormalWorld, hitPointWorld, shape2, body, distance) {
+    set(rayFromWorld, rayToWorld, hitNormalWorld, hitPointWorld, shape3, body, distance) {
       this.rayFromWorld.copy(rayFromWorld);
       this.rayToWorld.copy(rayToWorld);
       this.hitNormalWorld.copy(hitNormalWorld);
       this.hitPointWorld.copy(hitPointWorld);
-      this.shape = shape2;
+      this.shape = shape3;
       this.body = body;
       this.distance = distance;
     }
@@ -40107,14 +37213,14 @@ void main() {
       const xi = intersectBody_xi;
       const qi = intersectBody_qi;
       for (let i = 0, N = body.shapes.length; i < N; i++) {
-        const shape2 = body.shapes[i];
-        if (checkCollisionResponse && !shape2.collisionResponse) {
+        const shape3 = body.shapes[i];
+        if (checkCollisionResponse && !shape3.collisionResponse) {
           continue;
         }
         body.quaternion.mult(body.shapeOrientations[i], qi);
         body.quaternion.vmult(body.shapeOffsets[i], xi);
         xi.vadd(body.position, xi);
-        this.intersectShape(shape2, qi, xi, body);
+        this.intersectShape(shape3, qi, xi, body);
         if (this.result.shouldStop) {
           break;
         }
@@ -40142,21 +37248,21 @@ void main() {
       this.to.vsub(this.from, this.direction);
       this.direction.normalize();
     }
-    intersectShape(shape2, quat, position, body) {
+    intersectShape(shape3, quat, position, body) {
       const from = this.from;
       const distance = distanceFromIntersection(from, this.direction, position);
-      if (distance > shape2.boundingSphereRadius) {
+      if (distance > shape3.boundingSphereRadius) {
         return;
       }
-      const intersectMethod = this[shape2.type];
+      const intersectMethod = this[shape3.type];
       if (intersectMethod) {
-        intersectMethod.call(this, shape2, quat, position, body, shape2);
+        intersectMethod.call(this, shape3, quat, position, body, shape3);
       }
     }
     _intersectBox(box4, quat, position, body, reportedShape) {
       return this._intersectConvex(box4.convexPolyhedronRepresentation, quat, position, body, reportedShape);
     }
-    _intersectPlane(shape2, quat, position, body, reportedShape) {
+    _intersectPlane(shape3, quat, position, body, reportedShape) {
       const from = this.from;
       const to = this.to;
       const direction = this.direction;
@@ -40203,9 +37309,9 @@ void main() {
       upperBound.y = Math.max(to.y, from.y);
       upperBound.z = Math.max(to.z, from.z);
     }
-    _intersectHeightfield(shape2, quat, position, body, reportedShape) {
-      shape2.data;
-      shape2.elementSize;
+    _intersectHeightfield(shape3, quat, position, body, reportedShape) {
+      shape3.data;
+      shape3.elementSize;
       const localRay = intersectHeightfield_localRay;
       localRay.from.copy(this.from);
       localRay.to.copy(this.to);
@@ -40218,13 +37324,13 @@ void main() {
       let iMaxX;
       let iMaxY;
       iMinX = iMinY = 0;
-      iMaxX = iMaxY = shape2.data.length - 1;
+      iMaxX = iMaxY = shape3.data.length - 1;
       const aabb = new AABB();
       localRay.getAABB(aabb);
-      shape2.getIndexOfPosition(aabb.lowerBound.x, aabb.lowerBound.y, index, true);
+      shape3.getIndexOfPosition(aabb.lowerBound.x, aabb.lowerBound.y, index, true);
       iMinX = Math.max(iMinX, index[0]);
       iMinY = Math.max(iMinY, index[1]);
-      shape2.getIndexOfPosition(aabb.upperBound.x, aabb.upperBound.y, index, true);
+      shape3.getIndexOfPosition(aabb.upperBound.x, aabb.upperBound.y, index, true);
       iMaxX = Math.min(iMaxX, index[0] + 1);
       iMaxY = Math.min(iMaxY, index[1] + 1);
       for (let i = iMinX; i < iMaxX; i++) {
@@ -40232,19 +37338,19 @@ void main() {
           if (this.result.shouldStop) {
             return;
           }
-          shape2.getAabbAtIndex(i, j, aabb);
+          shape3.getAabbAtIndex(i, j, aabb);
           if (!aabb.overlapsRay(localRay)) {
             continue;
           }
-          shape2.getConvexTrianglePillar(i, j, false);
-          Transform.pointToWorldFrame(position, quat, shape2.pillarOffset, worldPillarOffset);
-          this._intersectConvex(shape2.pillarConvex, quat, worldPillarOffset, body, reportedShape, intersectConvexOptions);
+          shape3.getConvexTrianglePillar(i, j, false);
+          Transform.pointToWorldFrame(position, quat, shape3.pillarOffset, worldPillarOffset);
+          this._intersectConvex(shape3.pillarConvex, quat, worldPillarOffset, body, reportedShape, intersectConvexOptions);
           if (this.result.shouldStop) {
             return;
           }
-          shape2.getConvexTrianglePillar(i, j, true);
-          Transform.pointToWorldFrame(position, quat, shape2.pillarOffset, worldPillarOffset);
-          this._intersectConvex(shape2.pillarConvex, quat, worldPillarOffset, body, reportedShape, intersectConvexOptions);
+          shape3.getConvexTrianglePillar(i, j, true);
+          Transform.pointToWorldFrame(position, quat, shape3.pillarOffset, worldPillarOffset);
+          this._intersectConvex(shape3.pillarConvex, quat, worldPillarOffset, body, reportedShape, intersectConvexOptions);
         }
       }
     }
@@ -40285,15 +37391,15 @@ void main() {
         }
       }
     }
-    _intersectConvex(shape2, quat, position, body, reportedShape, options) {
+    _intersectConvex(shape3, quat, position, body, reportedShape, options) {
       intersectConvex_minDistNormal;
       const normal = intersectConvex_normal;
       const vector = intersectConvex_vector;
       intersectConvex_minDistIntersect;
       const faceList = options && options.faceList || null;
-      const faces = shape2.faces;
-      const vertices = shape2.vertices;
-      const normals = shape2.faceNormals;
+      const faces = shape3.faces;
+      const vertices = shape3.vertices;
+      const normals = shape3.faceNormals;
       const direction = this.direction;
       const from = this.from;
       const to = this.to;
@@ -40400,7 +37506,7 @@ void main() {
     /**
      * @return True if the intersections should continue
      */
-    reportIntersection(normal, hitPointWorld, shape2, body, hitFaceIndex) {
+    reportIntersection(normal, hitPointWorld, shape3, body, hitFaceIndex) {
       const from = this.from;
       const to = this.to;
       const distance = from.distanceTo(hitPointWorld);
@@ -40412,7 +37518,7 @@ void main() {
       switch (this.mode) {
         case _Ray.ALL:
           this.hasHit = true;
-          result.set(from, to, normal, hitPointWorld, shape2, body, distance);
+          result.set(from, to, normal, hitPointWorld, shape3, body, distance);
           result.hasHit = true;
           this.callback(result);
           break;
@@ -40420,13 +37526,13 @@ void main() {
           if (distance < result.distance || !result.hasHit) {
             this.hasHit = true;
             result.hasHit = true;
-            result.set(from, to, normal, hitPointWorld, shape2, body, distance);
+            result.set(from, to, normal, hitPointWorld, shape3, body, distance);
           }
           break;
         case _Ray.ANY:
           this.hasHit = true;
           result.hasHit = true;
-          result.set(from, to, normal, hitPointWorld, shape2, body, distance);
+          result.set(from, to, normal, hitPointWorld, shape3, body, distance);
           result.shouldStop = true;
           break;
       }
@@ -43056,9 +40162,9 @@ void main() {
       for (let i = 0; i < bodies.length; i++) {
         const shapes = bodies[i].shapes;
         for (let j = 0; j < shapes.length; j++) {
-          const shape2 = shapes[j];
-          if (shape2.id === id) {
-            return shape2;
+          const shape3 = shapes[j];
+          if (shape3.id === id) {
+            return shape3;
           }
         }
       }
@@ -43484,7 +40590,7 @@ void main() {
 
   // src/cemetery.ts
   var TAU = Math.PI * 2;
-  var { sin: sin4, cos: cos4 } = Math;
+  var { sin: sin2, cos: cos2 } = Math;
   var color = (s, k = 1) => new Color(s).multiplyScalar(k);
   var Batch = class {
     positions = [];
@@ -43534,14 +40640,14 @@ void main() {
     tex.anisotropy = 2;
     return tex;
   }
-  function magen(c2, x, y, r, ink5, stroke2) {
-    c2.strokeStyle = ink5;
+  function magen(c2, x, y, r, ink6, stroke2) {
+    c2.strokeStyle = ink6;
     c2.lineWidth = stroke2;
-    for (const sign2 of [1, -1]) {
+    for (const sign3 of [1, -1]) {
       c2.beginPath();
       for (let i = 0; i < 3; i++) {
         const a2 = TAU * i / 3;
-        c2.lineTo(x + sin4(a2) * r, y - sign2 * cos4(a2) * r);
+        c2.lineTo(x + sin2(a2) * r, y - sign3 * cos2(a2) * r);
       }
       c2.closePath();
       c2.stroke();
@@ -43552,7 +40658,7 @@ void main() {
       const epitaphs = ["יהי זכרו ברוך", "נזכור לעד", "יהי זכרה ברוך", "לנצח בלבנו"];
       for (let slot = 0; slot < 4; slot++) {
         const x = slot * 256, dark = slot === 1;
-        const ink5 = dark ? "#FFEDC0" : "#443328";
+        const ink6 = dark ? "#FFEDC0" : "#443328";
         c2.fillStyle = ["#E4D6BE", "#202937", "#EEE4CE", "#DCCEBA"][slot];
         c2.fillRect(x, 0, 256, 288);
         c2.lineWidth = 3;
@@ -43560,8 +40666,8 @@ void main() {
         c2.strokeRect(x + 9, 9, 238, 270);
         c2.strokeStyle = dark ? "#E4C8A7" : "#FCF6E8";
         c2.strokeRect(x + 14, 14, 228, 260);
-        magen(c2, x + 128, 50, 22, ink5, 4);
-        c2.fillStyle = ink5;
+        magen(c2, x + 128, 50, 22, ink6, 4);
+        c2.fillStyle = ink6;
         c2.textAlign = "center";
         c2.direction = "rtl";
         c2.font = "bold 51px David,Arial";
@@ -43593,7 +40699,7 @@ void main() {
         if (soil)
           for (let j = 0; j < 17; j++) {
             c2.beginPath();
-            for (let x = 0; x <= 512; x += 8) c2.lineTo(x, j * 31 + 8 * sin4(x * 0.028 + j * 13) + rand() * 6);
+            for (let x = 0; x <= 512; x += 8) c2.lineTo(x, j * 31 + 8 * sin2(x * 0.028 + j * 13) + rand() * 6);
             c2.strokeStyle = j % 2 ? "#5733203B" : "#FFE5C71C";
             c2.lineWidth = 2 + rand() * 14;
             c2.stroke();
@@ -43695,21 +40801,21 @@ void main() {
     );
     finial.position.set(x, base2 + height, z);
     const fabric = new PlaneGeometry(1.43, 1.04, 20, 8);
-    const sheet = new Mesh(fabric, new MeshLambertMaterial({ map: cloth, side: DoubleSide }));
-    sheet.position.set(x + 0.02, base2 + height - 0.11, z);
-    sheet.frustumCulled = false;
+    const sheet2 = new Mesh(fabric, new MeshLambertMaterial({ map: cloth, side: DoubleSide }));
+    sheet2.position.set(x + 0.02, base2 + height - 0.11, z);
+    sheet2.frustumCulled = false;
     const points2 = fabric.getAttribute("position");
     points2.setUsage(DynamicDrawUsage);
-    scene.add(pole, finial, sheet);
+    scene.add(pole, finial, sheet2);
     return (t) => {
       for (let i = 0; i < points2.count; i++) {
         const u = i % 21 / 20, v = Math.floor(i / 21) / 8;
         const wave = 7 * u - 3.2 * t + 0.54 * v;
         points2.setXYZ(
           i,
-          1.43 * u - 0.034 * u * sin4(wave),
-          -1.04 * v - u * 0.116 + u * (0.062 * cos4(wave) + 0.028 * sin4(1.74 * wave + v * 4)),
-          u * (0.135 * sin4(wave) + 0.056 * sin4(2.33 * wave + v))
+          1.43 * u - 0.034 * u * sin2(wave),
+          -1.04 * v - u * 0.116 + u * (0.062 * cos2(wave) + 0.028 * sin2(1.74 * wave + v * 4)),
+          u * (0.135 * sin2(wave) + 0.056 * sin2(2.33 * wave + v))
         );
       }
       points2.needsUpdate = true;
@@ -43748,20 +40854,20 @@ void main() {
     ];
     for (let j = 0; j < 4; j++) {
       const a2 = corners[j], b2 = corners[(j + 1) % 4], span = j % 2 ? 1 : 2.5;
-      const at = (p, y) => [p[0], y, p[2]];
+      const at2 = (p, y) => [p[0], y, p[2]];
       for (const [top, bot, c0, c1] of [
         [0, -0.095, "#AE7951", "#845338"],
         [-0.095, -0.49, "#714129", "#3C2220"],
         [-0.49, -1.6, "#3C2220", "#120E1C"]
       ])
-        soil.quad(at(a2, bot), at(b2, bot), at(b2, top), at(a2, top), c1, [0, bot, span, top], c0);
+        soil.quad(at2(a2, bot), at2(b2, bot), at2(b2, top), at2(a2, top), c1, [0, bot, span, top], c0);
     }
     soil.quad([-L, -1.6, D], [L, -1.6, D], [L, -1.6, -D], [-L, -1.6, -D], "#130C11");
     function rock(batch, x, y, z, w, h, d, col, n = 5) {
       const a2 = rand() * TAU;
       const bottom = [], middle = [];
       for (let i = 0; i < n; i++) {
-        const s = sin4(i * TAU / n + a2), v = cos4(i * TAU / n + a2);
+        const s = sin2(i * TAU / n + a2), v = cos2(i * TAU / n + a2);
         const k = 0.72 + rand() * 0.32;
         bottom.push([x + w * s * k, y, z + d * v * k]);
         middle.push([x + w * s * 0.74 * k, y + h * (0.46 + rand() * 0.37), z + d * v * 0.78 * k]);
@@ -43785,7 +40891,7 @@ void main() {
     function flowers(x, y, z, w) {
       const petals = choose(["#CD4077", "#C02851", "#F5DB83", "#EEE7CD", "#B29ADF"]);
       for (let i = 0; i < 10; i++) {
-        const a2 = i * TAU / 10, h = w * (0.6 + rand() * 0.93), dx = sin4(a2) * 0.56 * w, dz = cos4(a2) * 0.5 * w;
+        const a2 = i * TAU / 10, h = w * (0.6 + rand() * 0.93), dx = sin2(a2) * 0.56 * w, dz = cos2(a2) * 0.5 * w;
         const end2 = [x + dx, y + h, z + dz];
         const tip = [x + 1.5 * dx, y + 0.67 * h, z + 1.58 * dz];
         const side = [x + dx - 0.12 * w, y + 0.47 * h, z + dz + 0.08 * w];
@@ -43880,9 +40986,9 @@ void main() {
         for (let k = 0; k < n; k++) {
           const a2 = k * TAU / n + j * 0.13, d = w * profile[j] * (0.78 + rand() * 0.35);
           row.push([
-            x + d * sin4(a2) + lean * t * t,
+            x + d * sin2(a2) + lean * t * t,
             y + h * (0.13 + t * 0.87) + (rand() - 0.5) * 0.17,
-            z + d * cos4(a2)
+            z + d * cos2(a2)
           ]);
         }
         if (j)
@@ -43903,7 +41009,7 @@ void main() {
       if (z > -8) shade(x + 0.17, y + 0.012, z + 0.19, 2.67 * w, 2.45 * w);
       for (let j = 0; j < 4; j++) {
         const a2 = j * TAU / 8;
-        const dx = cos4(a2) * 1.43 * w, dz = sin4(a2) * 1.43 * w;
+        const dx = cos2(a2) * 1.43 * w, dz = sin2(a2) * 1.43 * w;
         const foot = y + 0.082 * h, tip = y + 1.025 * h;
         needles.quad(
           [x - dx, foot, z - dz],
@@ -43945,7 +41051,7 @@ void main() {
           choose(["#617D3E", "#456039", "#88935C"]),
           6
         );
-        const px2 = x - 0.53 + j * 0.132, pz2 = -2.14 + 0.1 * cos4(j * 3), h = 0.57 + 0.14 * sin4(j);
+        const px2 = x - 0.53 + j * 0.132, pz2 = -2.14 + 0.1 * cos2(j * 3), h = 0.57 + 0.14 * sin2(j);
         needles.quad(
           [px2 - 0.35, 0.061, pz2],
           [px2 + 0.35, 0.061, pz2 - 0.1],
@@ -43959,8 +41065,8 @@ void main() {
     }
     for (let row = 0; row < 3; row++) {
       const radius = 31 + row * 13;
-      const height = (a2) => 1.54 + row * 1.52 + 1.11 * sin4(5 * a2 + row) + 0.85 * sin4(11 * a2 + row * 3) + 0.19 * cos4(33 * a2);
-      const pt = (a2, h) => [radius * sin4(a2), h, -radius * cos4(a2)];
+      const height = (a2) => 1.54 + row * 1.52 + 1.11 * sin2(5 * a2 + row) + 0.85 * sin2(11 * a2 + row * 3) + 0.19 * cos2(33 * a2);
+      const pt = (a2, h) => [radius * sin2(a2), h, -radius * cos2(a2)];
       for (let j = 0; j < 152; j++) {
         const a2 = j * TAU / 152, b2 = (j + 1) * TAU / 152;
         const tint = ["#889064", "#AC8D76", "#A07B67"][row];
@@ -44016,11 +41122,492 @@ void main() {
     return wave;
   }
 
+  // node_modules/three/examples/jsm/utils/BufferGeometryUtils.js
+  function mergeGeometries(geometries, useGroups = false) {
+    const isIndexed = geometries[0].index !== null;
+    const attributesUsed = new Set(Object.keys(geometries[0].attributes));
+    const morphAttributesUsed = new Set(Object.keys(geometries[0].morphAttributes));
+    const attributes = {};
+    const morphAttributes = {};
+    const morphTargetsRelative = geometries[0].morphTargetsRelative;
+    const mergedGeometry = new BufferGeometry();
+    mergedGeometry.morphTargetsRelative = morphTargetsRelative;
+    let offset2 = 0;
+    for (let i = 0; i < geometries.length; ++i) {
+      const geometry = geometries[i];
+      let attributesCount = 0;
+      let morphAttributesCount = 0;
+      if (isIndexed !== (geometry.index !== null)) {
+        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". All geometries must have compatible attributes; make sure index attribute exists among all geometries, or in none of them.");
+        return null;
+      }
+      for (const name in geometry.attributes) {
+        if (!attributesUsed.has(name)) {
+          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + '. All geometries must have compatible attributes; make sure "' + name + '" attribute exists among all geometries, or in none of them.');
+          return null;
+        }
+        if (attributes[name] === void 0) attributes[name] = [];
+        attributes[name].push(geometry.attributes[name]);
+        attributesCount++;
+      }
+      if (attributesCount !== attributesUsed.size) {
+        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". Make sure all geometries have the same number of attributes.");
+        return null;
+      }
+      if (morphTargetsRelative !== geometry.morphTargetsRelative) {
+        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". .morphTargetsRelative must be consistent throughout all geometries.");
+        return null;
+      }
+      for (const name in geometry.morphAttributes) {
+        if (!morphAttributesUsed.has(name)) {
+          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ".  .morphAttributes must be consistent throughout all geometries.");
+          return null;
+        }
+        if (geometry.morphAttributes[name].length !== geometries[0].morphAttributes[name].length) {
+          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + '. All geometries must have the same number of morph targets for the "' + name + '" morph attribute.');
+          return null;
+        }
+        if (morphAttributes[name] === void 0) morphAttributes[name] = [];
+        morphAttributes[name].push(geometry.morphAttributes[name]);
+        morphAttributesCount++;
+      }
+      if (morphAttributesCount !== morphAttributesUsed.size) {
+        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". Make sure all geometries have the same number of morph attributes.");
+        return null;
+      }
+      if (useGroups) {
+        let count;
+        if (isIndexed) {
+          count = geometry.index.count;
+        } else if (geometry.attributes.position !== void 0) {
+          count = geometry.attributes.position.count;
+        } else {
+          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". The geometry must have either an index or a position attribute");
+          return null;
+        }
+        mergedGeometry.addGroup(offset2, count, i);
+        offset2 += count;
+      }
+    }
+    if (isIndexed) {
+      let indexOffset = 0;
+      const mergedIndex = [];
+      for (let i = 0; i < geometries.length; ++i) {
+        const index = geometries[i].index;
+        for (let j = 0; j < index.count; ++j) {
+          mergedIndex.push(index.getX(j) + indexOffset);
+        }
+        indexOffset += geometries[i].attributes.position.count;
+      }
+      mergedGeometry.setIndex(mergedIndex);
+    }
+    for (const name in attributes) {
+      const mergedAttribute = mergeAttributes(attributes[name]);
+      if (!mergedAttribute) {
+        console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed while trying to merge the " + name + " attribute.");
+        return null;
+      }
+      mergedGeometry.setAttribute(name, mergedAttribute);
+    }
+    for (const name in morphAttributes) {
+      const numMorphTargets = morphAttributes[name][0].length;
+      if (numMorphTargets === 0) continue;
+      mergedGeometry.morphAttributes = mergedGeometry.morphAttributes || {};
+      mergedGeometry.morphAttributes[name] = [];
+      for (let i = 0; i < numMorphTargets; ++i) {
+        const morphAttributesToMerge = [];
+        for (let j = 0; j < morphAttributes[name].length; ++j) {
+          morphAttributesToMerge.push(morphAttributes[name][j][i]);
+        }
+        const mergedMorphAttribute = mergeAttributes(morphAttributesToMerge);
+        if (!mergedMorphAttribute) {
+          console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed while trying to merge the " + name + " morphAttribute.");
+          return null;
+        }
+        mergedGeometry.morphAttributes[name].push(mergedMorphAttribute);
+      }
+    }
+    return mergedGeometry;
+  }
+  function mergeAttributes(attributes) {
+    let TypedArray;
+    let itemSize;
+    let normalized;
+    let gpuType = -1;
+    let arrayLength = 0;
+    for (let i = 0; i < attributes.length; ++i) {
+      const attribute = attributes[i];
+      if (TypedArray === void 0) TypedArray = attribute.array.constructor;
+      if (TypedArray !== attribute.array.constructor) {
+        console.error("THREE.BufferGeometryUtils: .mergeAttributes() failed. BufferAttribute.array must be of consistent array types across matching attributes.");
+        return null;
+      }
+      if (itemSize === void 0) itemSize = attribute.itemSize;
+      if (itemSize !== attribute.itemSize) {
+        console.error("THREE.BufferGeometryUtils: .mergeAttributes() failed. BufferAttribute.itemSize must be consistent across matching attributes.");
+        return null;
+      }
+      if (normalized === void 0) normalized = attribute.normalized;
+      if (normalized !== attribute.normalized) {
+        console.error("THREE.BufferGeometryUtils: .mergeAttributes() failed. BufferAttribute.normalized must be consistent across matching attributes.");
+        return null;
+      }
+      const attributeGpuType = attribute.isInterleavedBufferAttribute ? FloatType : attribute.gpuType;
+      if (gpuType === -1) gpuType = attributeGpuType;
+      if (gpuType !== attributeGpuType) {
+        console.error("THREE.BufferGeometryUtils: .mergeAttributes() failed. BufferAttribute.gpuType must be consistent across matching attributes.");
+        return null;
+      }
+      arrayLength += attribute.count * itemSize;
+    }
+    const array = new TypedArray(arrayLength);
+    const result = new BufferAttribute(array, itemSize, normalized);
+    let offset2 = 0;
+    for (let i = 0; i < attributes.length; ++i) {
+      const attribute = attributes[i];
+      if (attribute.isInterleavedBufferAttribute) {
+        const tupleOffset = offset2 / itemSize;
+        for (let j = 0, l = attribute.count; j < l; j++) {
+          for (let c2 = 0; c2 < itemSize; c2++) {
+            const value = attribute.getComponent(j, c2);
+            result.setComponent(j + tupleOffset, c2, value);
+          }
+        }
+      } else {
+        array.set(attribute.array, offset2);
+      }
+      offset2 += attribute.count * itemSize;
+    }
+    if (gpuType !== void 0) {
+      result.gpuType = gpuType;
+    }
+    return result;
+  }
+  var _hashFloat64 = new Float64Array(1);
+  var _hashInt32 = new Int32Array(_hashFloat64.buffer);
+
+  // src/studio.ts
+  var white = 16777215;
+  var SetBuilder = class {
+    constructor(scene) {
+      this.scene = scene;
+      scene.add(this.root);
+    }
+    scene;
+    batches = /* @__PURE__ */ new Map();
+    world = new Matrix4();
+    randomSeed = 397;
+    matte = new MeshLambertMaterial({ vertexColors: true });
+    bright = new MeshBasicMaterial({ vertexColors: true, toneMapped: false });
+    metal = new MeshPhongMaterial({ vertexColors: true, shininess: 64, specular: 5325882 });
+    timber = this.surface(
+      512,
+      256,
+      (c2, w, h) => {
+        c2.fillStyle = "#efdfce";
+        c2.fillRect(0, 0, w, h);
+        for (let i = 0; i < 330; i++) {
+          const y = this.rand() * h;
+          c2.beginPath();
+          c2.moveTo(0, y);
+          c2.bezierCurveTo(145, y + 8 * this.rand(), 310, y - 4 * this.rand(), w, y);
+          c2.strokeStyle = this.rand() < 0.65 ? "#75433026" : "#ffffff40";
+          c2.lineWidth = 0.6 + this.rand() * 2;
+          c2.stroke();
+        }
+      },
+      true
+    );
+    ao = this.surface(
+      128,
+      128,
+      (c2, w, h) => {
+        const fade = c2.createRadialGradient(64, 64, 3, 64, 64, 64);
+        fade.addColorStop(0, "#130c1b9d");
+        fade.addColorStop(0.5, "#130e1e66");
+        fade.addColorStop(1, "#130e1e00");
+        c2.fillStyle = fade;
+        c2.fillRect(0, 0, w, h);
+      },
+      false,
+      true
+    );
+    root = new Group();
+    rand() {
+      this.randomSeed = Math.imul(this.randomSeed, 1664525) + 1013904223 >>> 0;
+      return this.randomSeed / 4294967296;
+    }
+    surface(w, h, draw2, lit = false, transparent = false) {
+      const canvas2 = document.createElement("canvas");
+      canvas2.width = w;
+      canvas2.height = h;
+      draw2(canvas2.getContext("2d"), w, h);
+      const map = new CanvasTexture(canvas2);
+      map.colorSpace = SRGBColorSpace;
+      map.anisotropy = 2;
+      const properties = { map, vertexColors: true, transparent, depthWrite: !transparent };
+      return lit ? new MeshLambertMaterial(properties) : new MeshBasicMaterial({ ...properties, toneMapped: false });
+    }
+    lettering(label2, fg, bg, aspect2 = 4, size = 0.66) {
+      const width = 1024, height = Math.round(width / aspect2);
+      return this.surface(
+        width,
+        height,
+        (c2, w, h) => {
+          c2.fillStyle = bg;
+          c2.fillRect(0, 0, w, h);
+          c2.fillStyle = fg;
+          c2.direction = "rtl";
+          c2.textAlign = "center";
+          c2.textBaseline = "middle";
+          c2.font = "900 " + Math.round(size * h) + "px Rubik,Arial,sans-serif";
+          c2.fillText(label2, w / 2, h * 0.53, w * 0.92);
+        },
+        false,
+        bg === "transparent"
+      );
+    }
+    group(x, y, z, ry, draw2, rx = 0, rz = 0) {
+      const prior = this.world;
+      const matrix = new Matrix4().makeRotationFromEuler(new Euler(rx, ry, rz, "YXZ"));
+      this.world = prior.clone().multiply(matrix.setPosition(x, y, z));
+      draw2();
+      this.world = prior;
+    }
+    put(geometry, color2, mat = this.matte) {
+      if (!geometry.index)
+        geometry.setIndex(Array.from({ length: geometry.attributes.position.count }, (_, i) => i));
+      geometry.applyMatrix4(this.world);
+      const count = geometry.attributes.position.count;
+      const colors = new Float32Array(3 * count);
+      const tint = new Color(color2);
+      for (let i = 0; i < count; i++) tint.toArray(colors, 3 * i);
+      geometry.setAttribute("color", new BufferAttribute(colors, 3));
+      if (!this.batches.has(mat)) this.batches.set(mat, []);
+      this.batches.get(mat).push(geometry);
+    }
+    box(x, y, z, w, h, d, color2, mat = this.matte, r = 0) {
+      const g = r ? new RoundedBoxGeometry(w, h, d, 1, r) : new BoxGeometry(w, h, d);
+      this.put(g.translate(x, y, z), color2, mat);
+    }
+    oval(x, y, z, rx, ry, rz, color2, mat = this.matte) {
+      this.put(new SphereGeometry(1, 16, 10).scale(rx, ry, rz).translate(x, y, z), color2, mat);
+    }
+    rod(from, to, r, color2, mat = this.metal, end2 = r, sides = 10) {
+      const a2 = new Vector3(...from), b2 = new Vector3(...to);
+      const g = new CylinderGeometry(end2, r, a2.distanceTo(b2), sides);
+      g.applyQuaternion(
+        new Quaternion().setFromUnitVectors(new Vector3(0, 1, 0), b2.clone().sub(a2).normalize())
+      );
+      this.put(g.translate(...a2.lerp(b2, 0.5).toArray()), color2, mat);
+    }
+    tube(points2, r, color2, mat = this.metal) {
+      const curve = new CatmullRomCurve3(points2.map((p) => new Vector3(...p)));
+      this.put(new TubeGeometry(curve, Math.max(8, points2.length * 4), r, 8, false), color2, mat);
+    }
+    plane(x, y, z, w, h, mat, color2 = white, rx = 0) {
+      this.put(new PlaneGeometry(w, h).rotateX(rx).translate(x, y, z), color2, mat);
+    }
+    shade(x, z, w, d, y = 4e-3) {
+      this.plane(x, y, z, w, d, this.ao, white, -Math.PI / 2);
+    }
+    finish() {
+      for (const [material, list] of this.batches) {
+        const g = mergeGeometries(list, false);
+        if (!g) throw Error("Incompatible set geometries");
+        for (const item of list) item.dispose();
+        const mesh2 = new Mesh(g, material);
+        mesh2.receiveShadow = !material.transparent;
+        this.root.add(mesh2);
+      }
+      this.batches.clear();
+    }
+  };
+  function israelFlag(s, side) {
+    const width = 1.12, height = width * 8 / 11, z = -2.58, y = 1.54;
+    const banner = s.surface(
+      880,
+      640,
+      (c2, w, h) => {
+        c2.scale(w / 220, h / 160);
+        c2.fillStyle = "#ffffff";
+        c2.fillRect(0, 0, 220, 160);
+        c2.fillStyle = c2.strokeStyle = "#0643bf";
+        c2.fillRect(0, 15, 220, 25);
+        c2.fillRect(0, 120, 220, 25);
+        c2.lineWidth = 5.3;
+        for (const sign3 of [-1, 1]) {
+          c2.beginPath();
+          c2.moveTo(110, 80 - sign3 * 30);
+          c2.lineTo(136, 80 + sign3 * 15);
+          c2.lineTo(84, 80 + sign3 * 15);
+          c2.closePath();
+          c2.stroke();
+        }
+      },
+      true
+    );
+    const x = side * 1.38;
+    const pole = x + side * width * 0.5;
+    s.rod([pole, 0, z], [pole, 2.056, z], 0.018, 14395731);
+    s.oval(pole, 2.058, z, 0.041, 0.064, 0.041, 15320442, s.metal);
+    s.rod([pole, 0.05, z], [pole, 0.13, z], 0.14, 12157248, s.metal, 0.065);
+    const geometry = new PlaneGeometry(width, height, 28, 10);
+    const pos = geometry.attributes.position;
+    const base2 = pos.array.slice();
+    const surface2 = new MeshLambertMaterial({ map: banner.map });
+    const flag2 = new Mesh(geometry, surface2);
+    flag2.position.set(x, y, z + 0.025);
+    s.root.add(flag2);
+    return (t) => {
+      for (let i = 0; i < pos.count; i++) {
+        const d = 0.5 - side * base2[3 * i] / width;
+        pos.setY(i, base2[3 * i + 1] - 0.085 * d * d + 0.012 * d * Math.sin(3 * t - 5 * d));
+        pos.setZ(i, 0.02 + 0.077 * Math.sin(11 * d - t * 2.3 + 0.32 * base2[3 * i + 1]) * Math.min(1, 4 * d));
+      }
+      pos.needsUpdate = true;
+      geometry.computeVertexNormals();
+    };
+  }
+  function studio(scene) {
+    const s = new SetBuilder(scene);
+    const gold6 = 15119448, ebony2 = 2365729, walnut = 8996390, shadow = 4594711, blue = 1719931;
+    scene.background = new Color(2365988);
+    s.box(0, -0.065, -1.5, 16, 0.13, 11, 2701146);
+    s.box(0, 1e-3, 0, 4.48, 3e-3, 2.23, 4084341);
+    for (const i of [-1, 1]) s.box(2.2 * i, 4e-3, 0.1, 0.018, 5e-3, 2, gold6, s.metal);
+    s.box(0, 1.95, -5.81, 15, 5, 0.45, 4666673);
+    for (let j = -15; j <= 15; j++) {
+      const x = j * 0.44, z = -5.5 + 0.028 * x * x;
+      const stone = [12429449, 14272937, 15655888, 13089701, 14336925][Math.abs(j) % 5];
+      s.group(x, 0, z, -x * 0.058, () => {
+        s.box(0, 2, -0.09, 0.436, 4, 0.18, stone);
+        for (let i = 0; i < 6; i++) {
+          const rise = 0.018 + s.rand() * 0.081;
+          s.group(
+            0,
+            i * 0.54 + 0.27,
+            0.034,
+            0,
+            () => {
+              s.box(0, 0, 0, 0.429, 0.54, rise, stone);
+            },
+            0,
+            (j % 2 ? 1 : -1) * 0.015
+          );
+        }
+        if (Math.abs(j) > 9 && Math.abs(j) < 14) {
+          s.box(0, 1.52, 0.12, 0.44, 3.12, 0.1, shadow, s.timber);
+          for (let i = -1; i <= 1; i++) s.box(i * 0.139, 1.52, 0.22, 0.095, 3.12, 0.145, walnut, s.timber);
+        }
+        if (j % 3 === 0) {
+          s.rod([0, 2.89, 0.5], [0, 2.956, 0.5], 0.192, ebony2);
+          s.rod([0, 2.878, 0.5], [0, 2.889, 0.5], 0.155, 16769709, s.bright);
+          s.box(0, 2.61, 0.143, 0.103, 0.03, 0.042, 16769452, s.bright);
+        }
+      });
+    }
+    s.box(0, 3.19, -2, 14, 0.2, 7, 4532773, s.timber);
+    s.box(0, 2.53, -4.82, 11.7, 0.095, 0.3, 6832163, s.timber);
+    s.box(0, 2.472, -4.66, 11.68, 0.023, 0.02, 16768673, s.bright);
+    const plate3 = s.lettering("מליאת הכנסת", "#ffe2a7", "#192e53", 4.4, 0.68);
+    s.box(0, 2.03, -4.79, 2.11, 0.512, 0.14, gold6, s.metal);
+    s.plane(0, 2.03, -4.71, 2.07, 0.48, plate3);
+    for (const sign3 of [-1, 1]) {
+      const wing = sign3 * 3.34;
+      s.box(wing, 1.34, -4.56, 0.79, 2.68, 0.19, blue);
+      s.box(wing, 2.14, -4.45, 0.71, 0.055, 0.035, gold6, s.metal);
+      for (let n = 0; n < 7; n++)
+        s.box(wing + (n - 3) * 0.086, 1.2, -4.45, 0.044, 1.76, 0.046, 12099716, s.metal);
+    }
+    for (let row = 0; row < 3; row++) {
+      const z = -1.63 - row * 1.08, height = row * 0.26;
+      for (let seat = -8; seat <= 8; seat++) {
+        const x = seat * 0.7;
+        const arc4 = Math.min(1.48, x * x * 0.064);
+        if (Math.abs(x) < 0.2 && row < 2) continue;
+        if (row === 0 && Math.abs(x) <= 2.35) continue;
+        s.group(x, height, z + arc4, -Math.atan(0.128 * x), () => {
+          const width = 0.72 + 6e-3 * x * x;
+          s.box(0, -0.25, 0, width, 0.52, 1.3, 2103846);
+          s.box(0, 0.32, 0.08, width, 0.68, 0.24, shadow, s.timber);
+          s.box(0, 0.39, 0.216, width - 0.051, 0.49, 0.042, walnut, s.timber);
+          s.box(0, 0.712, 0.06, width, 0.084, 0.53, 9851694, s.timber);
+          s.box(0, 0.667, 0.312, width, 0.019, 0.012, gold6, s.metal);
+          s.box(0, 0.454, -0.39, 0.56, 0.14, 0.46, blue, s.matte, 0.055);
+          s.box(0, 0.774, -0.587, 0.552, 0.735, 0.154, 1059927, s.matte, 0.066);
+          s.box(0, 0.81, -0.509, 0.478, 0.556, 0.048, blue, s.matte, 0.047);
+          s.box(0, 1.034, -0.478, 0.402, 0.017, 0.012, 3299732);
+          s.box(0.078, 0.757, 0.016, 0.21, 9e-3, 0.251, 16577512);
+          s.rod([-0.194, 0.76, -0.088], [-0.194, 0.947, -0.182], 0.011, ebony2);
+          s.rod([-0.194, 0.947, -0.182], [-0.184, 0.948, -0.266], 0.025, 1447713);
+          s.box(-0.175, 0.763, 0.037, 0.124, 0.019, 0.072, 2238261);
+          s.box(-0.173, 0.774, 0.037, 0.023, 5e-3, 0.04, s.rand() > 0.6 ? 16724778 : 2734781, s.bright);
+        });
+      }
+    }
+    const flags = [israelFlag(s, -1), israelFlag(s, 1)];
+    s.shade(0, 0.394, 1.68, 1.19);
+    for (const side of [-1, 1]) s.shade(side * 1.45, -0.38, 0.96, 0.72);
+    s.group(0, 0, 0.38, 0, () => {
+      s.box(0, 0.064, 0, 1.094, 0.125, 0.549, shadow, s.timber, 0.025);
+      s.box(0, 0.127, 0, 1.04, 0.018, 0.543, gold6, s.metal);
+      s.box(0, 0.566, 0, 0.971, 0.87, 0.449, 7550743, s.timber);
+      for (let i = -6; i <= 6; i++)
+        s.box(i * 0.071, 0.564, 0.233, 0.061, 0.84, 0.023, i % 2 ? 8865570 : 9590322, s.timber);
+      s.box(0, 1.028, 0, 1.128, 0.129, 0.54, 8865055, s.timber, 0.028);
+      s.box(0, 0.978, 0.269, 1.095, 0.02, 0.024, gold6, s.metal);
+      s.box(0, 1.099, 0, 1.18, 0.048, 0.612, 4204318, s.timber, 0.02);
+      s.box(0, 1.126, -0.055, 0.41, 7e-3, 0.283, 16117474);
+      for (let i = 0; i < 6; i++) s.box(0.03, 1.13, -0.15 + 0.031 * i, 0.302, 3e-3, 5e-3, 7692625);
+      for (const side of [-1, 1]) {
+        s.box(0.486 * side, 0.56, 0.234, 0.07, 0.87, 0.071, shadow, s.timber, 0.01);
+        s.box(0.45 * side, 0.56, 0.27, 0.012, 0.847, 6e-3, gold6, s.metal);
+        const x = 0.375 * side;
+        s.rod([x, 1.116, 0.074], [x, 1.16, 0.074], 0.076, 1250590, s.metal, 0.049);
+        s.tube(
+          [
+            [x, 1.14, 0.066],
+            [x, 1.29, 0.047],
+            [side * 0.293, 1.379, -0.028],
+            [side * 0.22, 1.391, -0.079]
+          ],
+          0.014,
+          2303282
+        );
+        s.rod([side * 0.227, 1.39, -0.073], [side * 0.21, 1.394, -0.086], 0.022, 16728612, s.bright);
+        s.rod([side * 0.216, 1.391, -0.084], [side * 0.157, 1.403, -0.129], 0.03, 1250076);
+        s.oval(side * 0.155, 1.403, -0.129, 0.03, 0.03, 0.03, 1578779);
+      }
+      s.box(0, 0.565, 0.261, 0.482, 0.564, 0.035, gold6, s.metal, 0.026);
+      s.box(0, 0.565, 0.282, 0.455, 0.541, 0.015, 668007, s.matte, 0.02);
+      s.box(0, 0.448, 0.303, 0.018, 0.216, 0.022, gold6, s.metal);
+      s.box(0, 0.382, 0.303, 0.132, 0.031, 0.025, gold6, s.metal);
+      s.box(0, 0.354, 0.303, 0.172, 0.024, 0.025, gold6, s.metal);
+      for (let k = 1; k <= 3; k++) {
+        const pts = [];
+        for (let j = 0; j <= 10; j++) {
+          const a2 = Math.PI * j / 10;
+          pts.push([0.053 * k * Math.cos(a2), 0.684 - 0.055 * k * Math.sin(a2), 0.301]);
+        }
+        s.tube(pts, 9e-3, gold6);
+      }
+      s.box(0, 0.645, 0.301, 0.018, 0.177, 0.021, gold6, s.metal);
+      for (let j = -3; j <= 3; j++) {
+        s.box(0.053 * j, 0.701, 0.301, 0.019, 0.044, 0.019, gold6, s.metal);
+        s.box(0.053 * j, 0.725, 0.301, 0.036, 0.016, 0.026, gold6, s.metal);
+        s.oval(0.053 * j, 0.753, 0.303, 8e-3, 0.017, 0.01, 16764796, s.bright);
+      }
+    });
+    s.finish();
+    return (t) => flags.forEach((update) => update(t));
+  }
+
   // src/rooms.ts
-  var gold3 = 14260793;
+  var gold = 14260793;
   var ebony = 2171181;
   var cream2 = 16771258;
-  var white3 = 15988479;
+  var white2 = 15988479;
   function room(s, wall, floor) {
     s.scene.background = new Color(wall);
     s.box(0, -0.081, -1.6, 13, 0.16, 10, floor);
@@ -44031,25 +41618,25 @@ void main() {
       s.shade(side * 1.4, 0.02, 1.13, 0.74);
     }
   }
-  function plant(s, x, y, z, scale, pot) {
+  function plant(s, x, y, z, scale2, pot) {
     s.group(x, y, z, 0, () => {
-      s.shade(0, 0, 1.24 * scale, 0.78 * scale);
-      s.rod([0, 0.016, 0], [0, 0.49 * scale, 0], 0.187 * scale, pot, s.matte, 0.26 * scale, 20);
-      s.rod([0, 0.436 * scale, 0], [0, 0.52 * scale, 0], 0.273 * scale, pot, s.matte, 0.273 * scale, 20);
-      s.rod([0, 0.5 * scale, 0], [0, 0.525 * scale, 0], 0.242 * scale, 3678753, s.matte, 0.242 * scale, 20);
+      s.shade(0, 0, 1.24 * scale2, 0.78 * scale2);
+      s.rod([0, 0.016, 0], [0, 0.49 * scale2, 0], 0.187 * scale2, pot, s.matte, 0.26 * scale2, 20);
+      s.rod([0, 0.436 * scale2, 0], [0, 0.52 * scale2, 0], 0.273 * scale2, pot, s.matte, 0.273 * scale2, 20);
+      s.rod([0, 0.5 * scale2, 0], [0, 0.525 * scale2, 0], 0.242 * scale2, 3678753, s.matte, 0.242 * scale2, 20);
       for (let j = 0; j < 16; j++) {
-        const a2 = j * 2.4, len = (0.65 + s.rand() * 0.52) * scale;
-        const extent = (0.11 + 0.39 * s.rand()) * scale;
-        const leaf = [4952380, 5278536, 2323525, 5866802, 7711056][j % 5];
-        s.group(0, 0.475 * scale, 0, a2, () => {
-          s.rod([0, 0, 0], [extent, len * 0.76, 0], 0.012 * scale, 3764277, s.matte, 7e-3, 6);
+        const a2 = j * 2.4, len = (0.65 + s.rand() * 0.52) * scale2;
+        const extent = (0.11 + 0.39 * s.rand()) * scale2;
+        const leaf2 = [4952380, 5278536, 2323525, 5866802, 7711056][j % 5];
+        s.group(0, 0.475 * scale2, 0, a2, () => {
+          s.rod([0, 0, 0], [extent, len * 0.76, 0], 0.012 * scale2, 3764277, s.matte, 7e-3, 6);
           s.group(
             extent,
             len * 0.76,
             0,
             0.7,
             () => {
-              s.oval(0, 0, 0, 0.116 * scale, len * 0.301, 0.03 * scale, leaf);
+              s.oval(0, 0, 0, 0.116 * scale2, len * 0.301, 0.03 * scale2, leaf2);
             },
             0.12,
             -0.37 - s.rand() * 0.72
@@ -44095,7 +41682,7 @@ void main() {
     const s = new SetBuilder(scene);
     room(s, 14459511, 11695430);
     const window2 = city(s);
-    const bouquet = s.surface(328, 352, (c2, w, h) => {
+    const bouquet2 = s.surface(328, 352, (c2, w, h) => {
       c2.fillStyle = "#752d46";
       c2.fillRect(0, 0, w, h);
       for (const [x, y] of [
@@ -44154,21 +41741,21 @@ void main() {
     for (let i = -2; i <= 2; i++) s.box(i * 0.765, 1.86, -3.577, 0.043, 1.94, 0.052, cream2);
     s.box(0, 1.99, -3.553, 4.54, 0.048, 0.055, cream2);
     s.box(0, 0.91, -3.58, 4.77, 0.083, 0.32, 11693123, s.timber);
-    s.rod([-2.95, 2.95, -3.11], [2.95, 2.95, -3.11], 0.037, gold3);
+    s.rod([-2.95, 2.95, -3.11], [2.95, 2.95, -3.11], 0.037, gold);
     for (const side of [-1, 1]) {
       for (let j = 0; j < 8; j++) {
         const x = side * (2.02 + j * 0.116);
         s.rod([x, 0.31, -3.254], [x, 2.942, -3.254], 0.113, j % 2 ? 9314628 : 11873622, s.matte, 0.094);
-        s.rod([x, 0.95, -3.254], [x, 1.017, -3.254], 0.122, gold3);
+        s.rod([x, 0.95, -3.254], [x, 1.017, -3.254], 0.122, gold);
       }
       s.box(side * 3.62, 1.83, -3.55, 1.05, 1.12, 0.154, 15117633, s.metal, 0.04);
-      s.plane(side * 3.62, 1.83, -3.461, 0.9, 0.98, bouquet);
+      s.plane(side * 3.62, 1.83, -3.461, 0.9, 0.98, bouquet2);
     }
     const velvet = 1406824;
     s.shade(0, -2.61, 6, 2.33);
-    for (const side of [-1, 1]) for (const z of [-2.05, -2.85]) leg(s, side * 2.08, z, 0.3, gold3);
+    for (const side of [-1, 1]) for (const z of [-2.05, -2.85]) leg(s, side * 2.08, z, 0.3, gold);
     s.box(0, 0.299, -2.45, 4.73, 0.385, 1.16, 1460547, s.matte, 0.12);
-    s.box(0, 0.267, -1.871, 4.61, 0.035, 0.04, gold3, s.metal);
+    s.box(0, 0.267, -1.871, 4.61, 0.035, 0.04, gold, s.metal);
     for (let i = -2; i <= 2; i++) {
       s.box(i * 0.83, 0.554, -2.334, 0.818, 0.268, 0.942, velvet, s.matte, 0.095);
       s.group(
@@ -44179,7 +41766,7 @@ void main() {
         () => {
           s.box(0, 0, 0, 0.83, 0.976, 0.276, velvet, s.matte, 0.119);
           for (const dx of [-0.195, 0.195])
-            for (const dy of [-0.16, 0.16]) s.oval(dx, dy, 0.14, 0.031, 0.031, 0.024, gold3, s.metal);
+            for (const dy of [-0.16, 0.16]) s.oval(dx, dy, 0.14, 0.031, 0.031, 0.024, gold, s.metal);
         },
         -0.15
       );
@@ -44203,12 +41790,12 @@ void main() {
     plant(s, 3.37, 0, -2.77, 0.85, 1208169);
     s.shade(0, -0.964, 2.97, 1.08);
     for (const side of [-1, 1]) for (const z of [-0.668, -1.241]) leg(s, 0.89 * side, z, 0.44);
-    s.box(0, 0.425, -0.956, 2.2, 0.107, 0.886, gold3, s.metal, 0.04);
+    s.box(0, 0.425, -0.956, 2.2, 0.107, 0.886, gold, s.metal, 0.04);
     s.box(0, 0.471, -0.956, 2.246, 0.086, 0.924, 9128235, s.timber, 0.04);
-    s.rod([0.41, 0.514, -0.985], [0.41, 0.543, -0.985], 0.295, gold3, s.metal, 0.306, 32);
+    s.rod([0.41, 0.514, -0.985], [0.41, 0.543, -0.985], 0.295, gold, s.metal, 0.306, 32);
     s.oval(0.402, 0.673, -0.99, 0.172, 0.178, 0.14, cream2);
     s.rod([0.401, 0.801, -0.99], [0.401, 0.844, -0.99], 0.122, cream2, s.matte, 0.066);
-    s.oval(0.401, 0.865, -0.99, 0.039, 0.039, 0.039, gold3, s.metal);
+    s.oval(0.401, 0.865, -0.99, 0.039, 0.039, 0.039, gold, s.metal);
     s.rod([0.301, 0.649, -0.99], [0.166, 0.78, -0.99], 0.056, cream2, s.matte, 0.029);
     s.tube(
       [
@@ -44227,8 +41814,8 @@ void main() {
     }
     s.group(2.43, 0, -1.31, 0, () => {
       s.shade(0, 0, 0.96, 0.61);
-      s.rod([0, 0.01, 0], [0, 0.083, 0], 0.294, gold3, s.metal, 0.233, 24);
-      s.rod([0, 0, 0], [0, 1.872, 0], 0.029, gold3);
+      s.rod([0, 0.01, 0], [0, 0.083, 0], 0.294, gold, s.metal, 0.233, 24);
+      s.rod([0, 0, 0], [0, 1.872, 0], 0.029, gold);
       s.oval(0, 1.455, 0, 0.11, 0.17, 0.11, 12540456, s.metal);
       s.rod([0, 1.57, 0], [0, 2.034, 0], 0.405, 16764007, s.bright, 0.239, 32);
       for (let i = 0; i < 30; i++) {
@@ -44241,9 +41828,9 @@ void main() {
     s.group(sideTable, 0, 0.125, 0.24, () => {
       s.shade(0, 0, 1.05, 0.86);
       s.rod([0, 0.025, 0], [0, 0.089, 0], 0.284, 7418656, s.timber, 0.22, 24);
-      s.rod([0, 0.079, 0], [0, 0.609, 0], 0.071, gold3, s.metal, 0.067);
+      s.rod([0, 0.079, 0], [0, 0.609, 0], 0.071, gold, s.metal, 0.067);
       s.rod([0, 0.581, 0], [0, 0.68, 0], 0.408, 8798511, s.timber, 0.408, 32);
-      s.rod([0, 0.642, 0], [0, 0.665, 0], 0.411, gold3, s.metal, 0.411, 32);
+      s.rod([0, 0.642, 0], [0, 0.665, 0], 0.411, gold, s.metal, 0.411, 32);
       s.box(0, 0.746, 0, 0.524, 0.143, 0.357, 10031649, s.matte, 0.041);
       s.box(0, 0.82, -0.067, 0.469, 0.176, 0.205, 15213869, s.matte, 0.048);
       s.group(
@@ -44310,10 +41897,10 @@ void main() {
       c2.fill();
     });
   }
-  function clinic2(scene) {
+  function clinic(scene) {
     const s = new SetBuilder(scene);
     room(s, 7904175, 7050923);
-    const chrome2 = 11584719, teal2 = 1601145, deep = 1132640;
+    const chrome2 = 11584719, teal3 = 1601145, deep = 1132640;
     const flag2 = flagTurkey(s);
     for (let i = -5; i <= 5; i++) {
       const x = 0.887 * i;
@@ -44330,16 +41917,16 @@ void main() {
           s.box(x, y, -2.86, 0.518, 0.336, 0.081, 4757151, s.matte, 0.016);
           s.box(x, y + 0.084, -2.81, 0.209, 0.036, 0.033, chrome2, s.metal);
         }
-        s.box(x, 1.227, -3.186, 0.58, 0.084, 0.767, white3);
+        s.box(x, 1.227, -3.186, 0.58, 0.084, 0.767, white2);
         s.rod([x, 1.27, -3.105], [x, 1.51, -3.105], 0.069, j % 2 ? 14153978 : 2258340, s.matte, 0.069, 16);
-        s.rod([x, 1.51, -3.105], [x, 1.56, -3.105], 0.048, white3, s.matte);
+        s.rod([x, 1.51, -3.105], [x, 1.56, -3.105], 0.048, white2, s.matte);
       }
-      s.box(side * 1.424, 1.36, -3.553, 0.217, 2.714, 0.196, teal2);
+      s.box(side * 1.424, 1.36, -3.553, 0.217, 2.714, 0.196, teal3);
       s.box(side * 1.424, 1.36, -3.436, 0.089, 2.53, 0.043, 12713983, s.bright);
     }
     s.box(0, 1.26, -3.459, 2.67, 2.66, 0.162, deep);
     for (const side of [-1, 1]) {
-      s.box(0.619 * side, 1.237, -3.356, 1.209, 2.471, 0.1, teal2);
+      s.box(0.619 * side, 1.237, -3.356, 1.209, 2.471, 0.1, teal3);
       s.box(0.619 * side, 1.67, -3.29, 0.83, 0.727, 0.052, chrome2, s.metal, 0.022);
       s.box(0.619 * side, 1.67, -3.252, 0.744, 0.648, 0.051, 10806780, s.bright, 0.014);
       s.box(0.665 * side, 0.93, -3.241, 1.083, 0.11, 0.12, chrome2, s.metal);
@@ -44375,18 +41962,18 @@ void main() {
       s.oval(0.536, -0.454, 0.076, 0.019, 0.014, 8e-3, 4452007, s.bright);
     });
     s.shade(0, -1.38, 2.248, 2.75);
-    s.box(0, 0.106, -1.52, 1.57, 0.21, 1.85, white3, s.matte, 0.07);
+    s.box(0, 0.106, -1.52, 1.57, 0.21, 1.85, white2, s.matte, 0.07);
     s.rod([0, 0.2, -1.52], [0, 0.781, -1.52], 0.314, chrome2, s.metal);
-    s.box(0, 0.753, -1.22, 1.312, 0.15, 1.72, white3, s.matte, 0.044);
-    s.box(0, 0.872, -1.22, 1.211, 0.139, 1.703, teal2, s.matte, 0.044);
+    s.box(0, 0.753, -1.22, 1.312, 0.15, 1.72, white2, s.matte, 0.044);
+    s.box(0, 0.872, -1.22, 1.211, 0.139, 1.703, teal3, s.matte, 0.044);
     s.group(
       0,
       1.156,
       -2.16,
       0,
       () => {
-        s.box(0, 0, 0, 1.28, 0.899, 0.198, white3, s.matte, 0.068);
-        s.box(0, 0, 0.088, 1.185, 0.825, 0.151, teal2, s.matte, 0.041);
+        s.box(0, 0, 0, 1.28, 0.899, 0.198, white2, s.matte, 0.068);
+        s.box(0, 0, 0.088, 1.185, 0.825, 0.151, teal3, s.matte, 0.041);
         s.box(0, 0.45, 0.139, 0.652, 0.346, 0.176, 4758438, s.matte, 0.081);
       },
       -0.54
@@ -44395,9 +41982,9 @@ void main() {
       s.box(i * 0.695, 0.988, -1.32, 0.109, 0.329, 0.12, chrome2, s.metal);
       s.box(i * 0.698, 1.13, -1.32, 0.192, 0.091, 0.732, deep, s.matte, 0.034);
     }
-    s.rod([0.77, 3.7, -1.92], [0.77, 2.699, -1.92], 0.097, white3);
+    s.rod([0.77, 3.7, -1.92], [0.77, 2.699, -1.92], 0.097, white2);
     s.rod([0.77, 2.699, -1.92], [1.62, 2.42, -1.71], 0.073, chrome2);
-    s.rod([1.62, 2.42, -1.71], [2.264, 2.124, -1.35], 0.064, white3);
+    s.rod([1.62, 2.42, -1.71], [2.264, 2.124, -1.35], 0.064, white2);
     s.oval(1.62, 2.42, -1.71, 0.116, 0.116, 0.116, deep, s.metal);
     s.group(
       2.264,
@@ -44405,12 +41992,12 @@ void main() {
       -1.314,
       -0.44,
       () => {
-        s.rod([0, -0.117, 0], [0, 7e-3, 0], 0.387, white3, s.metal, 0.49, 44);
+        s.rod([0, -0.117, 0], [0, 7e-3, 0], 0.387, white2, s.metal, 0.49, 44);
         s.rod([0, 4e-3, 0], [0, 0.083, 0], 0.489, chrome2, s.metal, 0.457, 44);
         s.rod([0, 0.081, 0], [0, 0.094, 0], 0.426, deep, s.matte, 0.426, 44);
         for (let i = 0; i < 9; i++) {
           const a2 = i * Math.PI / 4, x = i === 8 ? 0 : 0.274 * Math.cos(a2), z = i === 8 ? 0 : 0.274 * Math.sin(a2);
-          s.rod([x, 0.089, z], [x, 0.12, z], 0.106, white3, s.metal, 0.097, 18);
+          s.rod([x, 0.089, z], [x, 0.12, z], 0.106, white2, s.metal, 0.097, 18);
           s.rod([x, 0.12, z], [x, 0.131, z], 0.082, 16187391, s.bright, 0.082, 18);
           s.oval(x, 0.132, z, 0.031, 0.013, 0.031, 11595263, s.bright);
         }
@@ -44422,8 +42009,8 @@ void main() {
     s.rod([-1.958, 1.944, -0.231], [-1.958, 1.856, -0.231], 0.012, chrome2);
     s.box(-1.958, 1.693, -0.229, 0.208, 0.371, 0.099, 14875647, s.matte, 0.04);
     s.box(-1.958, 1.618, -0.173, 0.172, 0.166, 0.027, 6150637);
-    s.box(-1.958, 1.769, -0.174, 0.051, 0.118, 0.011, teal2);
-    s.box(-1.958, 1.769, -0.171, 0.118, 0.051, 0.011, teal2);
+    s.box(-1.958, 1.769, -0.174, 0.051, 0.118, 0.011, teal3);
+    s.box(-1.958, 1.769, -0.171, 0.118, 0.051, 0.011, teal3);
     s.tube(
       [
         [-1.958, 1.508, -0.231],
@@ -44505,7 +42092,7 @@ void main() {
         [-2.724 + i * 0.681, 1.088, -3.363],
         [-2.577 + i * 0.681, 1.088, -3.363],
         0.019,
-        i % 2 ? white3 : 16499288
+        i % 2 ? white2 : 16499288
       );
     s.box(1.976, 1.127, -3.377, 0.351, 0.118, 0.139, 9580829, s.timber, 0.03);
     s.box(-3.782, 1.815, -3.598, 1.06, 1.65, 0.214, 8865571, s.timber);
@@ -44538,7 +42125,7 @@ void main() {
     });
     s.rod([3.749, 2.284, -3.536], [3.749, 2.284, -3.359], 0.41, 12270884, s.metal, 0.41, 46);
     const dial2 = new CircleGeometry(0.363, 48).translate(3.749, 2.284, -3.354);
-    s.put(dial2, white3, clock2);
+    s.put(dial2, white2, clock2);
     s.rod([3.749, 2.284, -3.341], [3.636, 2.455, -3.341], 0.015, ebony);
     s.rod([3.749, 2.284, -3.332], [3.918, 2.484, -3.332], 0.012, ebony);
     const bookColors = [11217457, 1534104, 2718775, 15496728, 2712731];
@@ -44569,12 +42156,12 @@ void main() {
         const x = side * (0.91 + i * 1.778);
         s.group(x, 0, -2.224, side * -0.08, () => {
           s.box(0, 0.479, 0, 0.569, 0.089, 0.49, 10506025, s.timber, 0.028);
-          for (const sign2 of [-1, 1]) {
-            leg(s, sign2 * 0.224, 0.195, 0.479, frame2);
-            leg(s, sign2 * 0.224, -0.18, 1.071, frame2);
+          for (const sign3 of [-1, 1]) {
+            leg(s, sign3 * 0.224, 0.195, 0.479, frame2);
+            leg(s, sign3 * 0.224, -0.18, 1.071, frame2);
           }
           s.box(0, 0.925, -0.19, 0.627, 0.34, 0.066, maple, s.timber, 0.026);
-          for (const sign2 of [-1, 1]) s.oval(0.219 * sign2, 0.957, -0.15, 0.021, 0.021, 9e-3, frame2, s.metal);
+          for (const sign3 of [-1, 1]) s.oval(0.219 * sign3, 0.957, -0.15, 0.021, 0.021, 9e-3, frame2, s.metal);
         });
         desk(x, -1.622, -side * 0.13, i + 1);
       }
@@ -44613,7 +42200,7 @@ void main() {
       true
     );
     s.rod([1.935, 1.031, 0.168], [1.935, 1.365, 0.168], 0.046, 10839585);
-    s.put(new SphereGeometry(0.236, 24, 16).rotateZ(-0.366).translate(2.267, 1.104, 0.168), white3, globe);
+    s.put(new SphereGeometry(0.236, 24, 16).rotateZ(-0.366).translate(2.267, 1.104, 0.168), white2, globe);
     s.finish();
     const needle = new SetBuilder(scene);
     needle.rod([0, -0.07, 0], [0, 0.274, 0], 8e-3, 13373456);
@@ -44625,10 +42212,196 @@ void main() {
     };
   }
 
+  // src/score.ts
+  var clamp2 = (x) => Math.max(0, Math.min(1, x));
+  function points(r) {
+    return r.success === true && Number.isFinite(r.q) ? 80 + Math.round(20 * clamp2(r.q)) : 0;
+  }
+  function speed(t, grace, end2) {
+    return clamp2((end2 - t) / (end2 - grace));
+  }
+  var sum = (x) => x.reduce((a2, b2) => a2 + b2, 0);
+  var actionsPerChapter = 3;
+  var total = (x) => Math.round(sum(x.map(points)) * 10 / actionsPerChapter);
+  var chapterCount = 10;
+  function newGame(practiceStage) {
+    return {
+      version: 3,
+      stage: practiceStage ?? 1,
+      practice: practiceStage !== void 0,
+      history: Array.from({ length: chapterCount }, () => []),
+      reveal: 0,
+      finish: ""
+    };
+  }
+  function readSave(raw) {
+    try {
+      if (!raw || raw.length > 9e4) return null;
+      const x = JSON.parse(raw);
+      if (x.version !== 3 || typeof x.practice !== "boolean" || !Number.isInteger(x.stage) || x.stage < 1 || x.stage > chapterCount || !Array.isArray(x.history) || x.history.length !== chapterCount || x.history.some(
+        (a2, i) => !Array.isArray(a2) || a2.length > actionsPerChapter || i < x.stage - 1 && a2.length !== (x.practice ? 0 : actionsPerChapter) || i >= x.stage && a2.length !== 0 || a2.some(
+          (r) => typeof r.success !== "boolean" || typeof r.detail !== "string" || r.detail.length > 200 || !Number.isFinite(r.q) || r.q < 0 || r.q > 1 || r.extra && Object.values(r.extra).some((v) => !["number", "string", "boolean"].includes(typeof v))
+        )
+      ))
+        return null;
+      if (![0, 1, 2, 3].includes(x.reveal) || (x.history[chapterCount - 1].length < 2 ? x.reveal !== 0 : x.history[chapterCount - 1].length > 2 ? x.reveal !== 3 : !x.reveal))
+        return null;
+      if (!["", "crown", "contract", "replace", "renew", "end"].includes(x.finish) || x.finish && (x.practice || x.stage !== chapterCount || x.history[chapterCount - 1].length !== actionsPerChapter))
+        return null;
+      return x;
+    } catch {
+      return null;
+    }
+  }
+
+  // data/broadcast.json
+  var broadcast_default = [
+    [
+      "X02",
+      "G19",
+      "G22b",
+      "G34",
+      "G27",
+      "G23d",
+      "G30",
+      "",
+      "G35",
+      "G04",
+      "G22c",
+      ""
+    ],
+    [
+      "G26g",
+      "G29",
+      "G26f",
+      "G26h",
+      "G26j",
+      "G09",
+      "G21d",
+      "G36",
+      "G10",
+      "G06",
+      "G07",
+      "G15"
+    ],
+    [
+      "G36f",
+      "G26",
+      "G36h",
+      "G36b",
+      "G26b",
+      "G36d",
+      "G23r",
+      "G36e",
+      "G13",
+      "G02",
+      "G11",
+      ""
+    ],
+    [
+      "G26d",
+      "G28",
+      "G22e",
+      "G44",
+      "G23m",
+      "G18",
+      "G23k",
+      "G36g",
+      "G43",
+      "G14",
+      "G38",
+      "G03"
+    ],
+    [
+      "G21c",
+      "G21",
+      "G21b",
+      "G23p",
+      "G23o",
+      "G22f",
+      "G25e",
+      "G22",
+      "G25",
+      "G24",
+      "G20",
+      "G48"
+    ],
+    [
+      "G23c",
+      "G16",
+      "X02c",
+      "G23t",
+      "G26e",
+      "G42",
+      "G26k",
+      "",
+      "G01",
+      "G08",
+      "G32",
+      "X02h"
+    ],
+    [
+      "G26c",
+      "G12",
+      "G23f",
+      "G22d",
+      "G23e",
+      "G25f",
+      "G23h",
+      "X02e",
+      "G23",
+      "G31",
+      "G17",
+      "G50"
+    ],
+    [
+      "G36c",
+      "G26i",
+      "G23l",
+      "G22g",
+      "G25b",
+      "G23b",
+      "",
+      "X02b",
+      "G37",
+      "G49",
+      "X03",
+      "G47"
+    ],
+    [
+      "G23g",
+      "G25c",
+      "G25d",
+      "G33",
+      "G23s",
+      "G39",
+      "X02f",
+      "G23u",
+      "",
+      "G41",
+      "G46",
+      "X02g"
+    ],
+    [
+      "X02d",
+      "G23j",
+      "G23q",
+      "G23i",
+      "G23v",
+      "G05",
+      "G23n",
+      "X01",
+      "G40",
+      "G45",
+      "",
+      "G24b"
+    ]
+  ];
+
   // src/film.ts
-  var { sin: sin5, cos: cos5, PI: PI4 } = Math;
-  var ease4 = (a2) => {
-    const u = clamp3(a2);
+  var { sin: sin3, cos: cos3, PI: PI2 } = Math;
+  var ease2 = (a2) => {
+    const u = clamp2(a2);
     return u * u * (3 - 2 * u);
   };
   var star = ["02", "37", "57", "07", "07", "37", "52", "12", "09", "02"];
@@ -44641,15 +42414,15 @@ void main() {
     const shop = n === 7, ghost = n === 9;
     s.background = new Color(shop ? 5793145 : ghost ? 1575967 : 2559026);
     const dark = surface(shop ? 8689299 : 3218233, 0.23, 0.31);
-    box2(s, 0, -0.14, 0, 18, 0.25, 13, dark);
+    box(s, 0, -0.14, 0, 18, 0.25, 13, dark);
     if (shop) {
       for (const x of [-4, 0, 4]) {
-        box2(s, x, 1.72, -2.2, 4, 3.5, 0.24, 2175303);
+        box(s, x, 1.72, -2.2, 4, 3.5, 0.24, 2175303);
         for (let k = 0; k < 6; k++) {
-          box2(s, x, k * 0.44 + 0.08, -1.88, 4, 0.07, 0.62, 10200488);
-          box2(s, x, k * 0.44 + 0.06, -1.55, 4, 0.047, 0.011, 16539949);
+          box(s, x, k * 0.44 + 0.08, -1.88, 4, 0.07, 0.62, 10200488);
+          box(s, x, k * 0.44 + 0.06, -1.55, 4, 0.047, 0.011, 16539949);
         }
-        box2(
+        box(
           s,
           x,
           2.95,
@@ -44679,7 +42452,7 @@ void main() {
       }
       s.add(cans);
       for (const x of [-2.3, 2.3])
-        box2(s, x, 3.45, -0.9, 3.6, 0.048, 0.44, new MeshBasicMaterial({ color: 16187391 }));
+        box(s, x, 3.45, -0.9, 3.6, 0.048, 0.44, new MeshBasicMaterial({ color: 16187391 }));
       return () => {
       };
     }
@@ -44695,7 +42468,7 @@ void main() {
       );
       if (i % 2 === 0) rod(s, [i * 0.32, 0, -2.96], [i * 0.32, 4, -2.96], 0.014, bronze);
     }
-    box2(
+    box(
       s,
       0,
       2.74,
@@ -44718,19 +42491,19 @@ void main() {
       const x = (k % 42 - 20.5) * 0.249;
       bulbs.setMatrixAt(
         k,
-        new Matrix4().makeTranslation(x, 3.38 - 0.29 * Math.floor(k / 42) + 0.22 * cos5(1.3 * x), -2.4)
+        new Matrix4().makeTranslation(x, 3.38 - 0.29 * Math.floor(k / 42) + 0.22 * cos3(1.3 * x), -2.4)
       );
     }
     s.add(bulbs);
     for (const side of [-1, 1]) {
       for (let j = 0; j < 11; j++) {
-        const x = side * (2.31 + 0.43 * cos5(j * 6.7));
+        const x = side * (2.31 + 0.43 * cos3(j * 6.7));
         if (ghost) {
           const h = 0.41 + j * 0.16;
           cyl(s, x, h / 2, -1 + j * 0.09, 0.072, h, 16761719);
           orb(s, x, h + 0.06, -1 + j * 0.09, 0.042, 0.092, 0.042, new MeshBasicMaterial({ color: 16767121 }));
         } else {
-          const y = 1.76 + sin5(j * 4) * 1.09;
+          const y = 1.76 + sin3(j * 4) * 1.09;
           rod(s, [x, 0, -1], [x, y, -0.86], 5e-3, 16445166);
           orb(s, x, y, -0.86, 0.209, 0.285, 0.211, surface(nightclub[j % 4], 0.34, 0.28));
         }
@@ -44738,58 +42511,58 @@ void main() {
     }
     const lamp = new PointLight(ghost ? 3206362 : 16724364, 8, 6);
     s.add(lamp);
-    return (t) => lamp.position.set(2.1 * sin5(t * 2.3), 1.7 + 0.6 * cos5(t * 3), 1);
+    return (t) => lamp.position.set(2.1 * sin3(t * 2.3), 1.7 + 0.6 * cos3(t * 3), 1);
   }
   function evidence(n, p) {
-    const ink5 = 2825268, gold6 = surface(15245364, 0.47, 0.26), cream3 = 16774108;
+    const ink6 = 2825268, gold6 = surface(15245364, 0.47, 0.26), cream4 = 16774108;
     function label2(title, w, h, y, z, bg = "#271831", fg = "#fff5d7") {
-      box2(p, 0, y, z, w, h, 0.012, lettering(title, bg, fg, 660, Math.round(h / w * 660)));
+      box(p, 0, y, z, w, h, 0.012, lettering(title, bg, fg, 660, Math.round(h / w * 660)));
     }
     if (n === 1) {
-      box2(p, 0, 0, 0, 0.82, 0.94, 0.05, cream3, 0.012);
+      box(p, 0, 0, 0, 0.82, 0.94, 0.05, cream4, 0.012);
       label2("חשבון סופי", 0.75, 0.15, 0.34, 0.034);
       label2("מים מהברז", 0.62, 0.105, 0.12, 0.034, "#fff5dc", "#210b2a");
       label2("אבטחה • קבורה", 0.62, 0.095, -0.021, 0.034, "#fff5dc", "#210b2a");
       label2("₪ 6,666", 0.72, 0.185, -0.25, 0.036, "#ab1131");
       for (let k = 0; k < 13; k++)
-        box2(p, (k - 6) * 0.049, -0.399, 0.033, k % 3 ? 0.015 : 0.028, 0.052, 0.01, ink5);
+        box(p, (k - 6) * 0.049, -0.399, 0.033, k % 3 ? 0.015 : 0.028, 0.052, 0.01, ink6);
     } else if (n === 2) {
-      box2(p, 0, 0, 0, 0.56, 1, 0.09, ink5, 0.043);
-      box2(p, 0, 0, 0.05, 0.51, 0.94, 0.03, 16444415, 0.015);
+      box(p, 0, 0, 0, 0.56, 1, 0.09, ink6, 0.043);
+      box(p, 0, 0, 0.05, 0.51, 0.94, 0.03, 16444415, 0.015);
       label2("אמא", 0.5, 0.18, 0.32, 0.076, "#026c57");
       label2("מקלידה…", 0.44, 0.106, 0.135, 0.08, "#fcefef", "#533746");
       label2("בדיקות דם", 0.46, 0.111, -0.067, 0.08, "#ffcdda", "#83204c");
       label2("1,382 קבצים", 0.45, 0.084, -0.21, 0.08, "#ffcdda", "#83204c");
-      orb(p, 0, -0.39, 0.083, 0.04, 0.04, 0.01, ink5);
+      orb(p, 0, -0.39, 0.083, 0.04, 0.04, 0.01, ink6);
     } else if (n === 3) {
-      cyl(p, 0, -0.112, 0, 0.52, 0.072, cream3, 0.56);
+      cyl(p, 0, -0.112, 0, 0.52, 0.072, cream4, 0.56);
       for (let i = 0; i < 3; i++) {
-        const pastry = group(p, (i - 1) * 0.245, i === 1 ? 0.12 : 0.014, 0);
-        cyl(pastry, 0, 0, 0, 0.245, 0.155, 14255128, 0.198, 3);
-        cyl(pastry, 0, 0.064, 0, 0.218, 0.071, 16628817, 0.182, 3);
+        const pastry3 = group(p, (i - 1) * 0.245, i === 1 ? 0.12 : 0.014, 0);
+        cyl(pastry3, 0, 0, 0, 0.245, 0.155, 14255128, 0.198, 3);
+        cyl(pastry3, 0, 0.064, 0, 0.218, 0.071, 16628817, 0.182, 3);
         for (let k = 0; k < 13; k++)
-          orb(pastry, 0.088 * sin5(k * 7), 0.103, 0.078 * cos5(k * 3), 0.013, 6e-3, 7e-3, cream3);
+          orb(pastry3, 0.088 * sin3(k * 7), 0.103, 0.078 * cos3(k * 3), 0.013, 6e-3, 7e-3, cream4);
       }
       label2("שמור למנוח", 0.78, 0.139, -0.112, 0.51);
       p.rotation.x = 0.31;
     } else if (n === 4) {
-      box2(p, 0, 0, 0, 0.96, 0.53, 0.08, 9183298, 0.038);
+      box(p, 0, 0, 0, 0.96, 0.53, 0.08, 9183298, 0.038);
       label2("טיסת חזור", 0.86, 0.157, 0.125, 0.049, "#8c2042", "#ffdf98");
       label2("לא כולל אף", 0.86, 0.15, -0.11, 0.049, "#ffdd86", "#571239");
-      for (const side of [-1, 1]) box2(p, side * 0.572, 0, 0, 0.196, 0.167, 0.065, cream3, 0.031);
+      for (const side of [-1, 1]) box(p, side * 0.572, 0, 0, 0.196, 0.167, 0.065, cream4, 0.031);
     } else if (n === 5) {
       cyl(p, 0, 0, 0, 0.049, 0.76, bronze);
-      box2(p, 0, 0.302, 0, 0.526, 0.214, 0.202, bronze, 0.027);
-      for (const x of [-0.211, 0.211]) box2(p, x, 0.302, 0, 0.041, 0.223, 0.211, gold6, 0.012);
+      box(p, 0, 0.302, 0, 0.526, 0.214, 0.202, bronze, 0.027);
+      for (const x of [-0.211, 0.211]) box(p, x, 0.302, 0, 0.041, 0.223, 0.211, gold6, 0.012);
       p.rotation.z = -0.6;
     } else if (n === 6) {
-      box2(p, 0, 0.33, 0, 0.34, 0.28, 0.09, ink5, 0.044);
-      box2(p, 0, 0, 0, 0.96, 0.644, 0.3, 14975538, 0.088);
-      for (const x of [-0.31, 0.31]) box2(p, x, 0, 0.156, 0.048, 0.647, 0.021, ink5);
+      box(p, 0, 0.33, 0, 0.34, 0.28, 0.09, ink6, 0.044);
+      box(p, 0, 0, 0, 0.96, 0.644, 0.3, 14975538, 0.088);
+      for (const x of [-0.31, 0.31]) box(p, x, 0, 0.156, 0.048, 0.647, 0.021, ink6);
       label2("בן גוריון", 0.52, 0.159, 0.038, 0.175, "#224a73");
-      for (const x of [-0.33, 0.33]) orb(p, x, -0.34, 0, 0.072, 0.072, 0.072, ink5);
+      for (const x of [-0.33, 0.33]) orb(p, x, -0.34, 0, 0.072, 0.072, 0.072, ink6);
     } else if (n === 7) {
-      box2(p, 0, 0, 0, 0.86, 0.84, 0.18, ink5, 0.052);
+      box(p, 0, 0, 0, 0.86, 0.84, 0.18, ink6, 0.052);
       label2("קופה 4", 0.76, 0.155, 0.266, 0.097);
       label2("פריט לא צפוי", 0.762, 0.144, 0.072, 0.1, "#b62b39");
       label2("במשקל 80 ק״ג", 0.762, 0.13, -0.071, 0.1, "#b62b39");
@@ -44797,8 +42570,8 @@ void main() {
     } else if (n === 8) {
       for (let i = 0; i < 21; i++) {
         const a2 = i * 2.4, r = Math.sqrt(i) * 0.105;
-        rod(p, [0, -0.41, 0], [cos5(a2) * r, 0.13 + sin5(a2) * r, 0.02], 0.012, 2188600);
-        orb(p, cos5(a2) * r, 0.13 + sin5(a2) * r, 0.02, 0.128, 0.13, 0.115, i % 3 ? 16724064 : cream3);
+        rod(p, [0, -0.41, 0], [cos3(a2) * r, 0.13 + sin3(a2) * r, 0.02], 0.012, 2188600);
+        orb(p, cos3(a2) * r, 0.13 + sin3(a2) * r, 0.02, 0.128, 0.13, 0.115, i % 3 ? 16724064 : cream4);
       }
       label2("משתתף בצערי", 1, 0.174, -0.125, 0.2);
     } else if (n === 9) {
@@ -44806,15 +42579,15 @@ void main() {
         cyl(p, 0, -0.19 + k * 0.067, 0, 0.46, 0.068, k % 2 ? 14802918 : 8244410, 0.49);
       cyl(p, 0, 0.285, 0, 0.144, 0.36, 10048555, 0.214);
       for (const y of [0.133, 0.42])
-        mesh(p, new TorusGeometry(y > 0.2 ? 0.208 : 0.151, 0.012, 8, 24), gold6, 0, y, 0).rotation.x = PI4 / 2;
+        mesh(p, new TorusGeometry(y > 0.2 ? 0.208 : 0.151, 0.012, 8, 24), gold6, 0, y, 0).rotation.x = PI2 / 2;
       label2("לא שלי", 0.54, 0.16, 0.041, 0.5);
     } else {
       for (let j = 0; j < 3; j++) {
-        cyl(p, 0, j * 0.179 - 0.19, 0, 0.532 - j * 0.094, 0.19, j % 2 ? 16401522 : cream3);
+        cyl(p, 0, j * 0.179 - 0.19, 0, 0.532 - j * 0.094, 0.19, j % 2 ? 16401522 : cream4);
         cyl(p, 0, j * 0.179 - 0.11, 0, 0.54 - j * 0.094, 0.046, gold6);
       }
       for (let j = 0; j < 9; j++) {
-        const x = 0.23 * sin5(j * 3.67), z = 0.237 * cos5(j * 3.67);
+        const x = 0.23 * sin3(j * 3.67), z = 0.237 * cos3(j * 3.67);
         cyl(p, x, 0.33, z, 0.022, 0.237, 14889578);
         orb(p, x, 0.49, z, 0.025, 0.065, 0.026, new MeshBasicMaterial({ color: 16768867 }));
       }
@@ -44825,27 +42598,27 @@ void main() {
     const world2 = new World({ gravity: new Vec3(0, -9.81, 0) });
     world2.defaultContactMaterial.restitution = 0.49;
     const floor = new Body({ mass: 0, shape: new Plane2() });
-    floor.quaternion.setFromEuler(-PI4 / 2, 0, 0);
+    floor.quaternion.setFromEuler(-PI2 / 2, 0, 0);
     world2.addBody(floor);
     const prop = group(s);
     const dice = [16444631, 16144780, 15707717, 2923434];
     const pile = Array.from({ length: 24 }, (_, i) => {
-      const coin = n === 1 || n === 10, ball = n === 8 || n === 9, pastry = n === 3;
+      const coin = n === 1 || n === 10, ball = n === 8 || n === 9, pastry3 = n === 3;
       const w = n === 2 ? 0.064 : 0.117, h = n === 2 ? 0.113 : 0.056;
       const a2 = i * 2.399;
-      const obj = ball ? orb(prop, 0, 0, 0, 0.073, 0.073, 0.073, dice[i % 4]) : coin ? cyl(prop, 0, 0, 0, 0.107, 0.022, surface(16760353, 0.54, 0.3), 0.107, 16) : pastry ? cyl(prop, 0, 0, 0, 0.158, 0.094, 15899431, 0.121, 3) : box2(prop, 0, 0, 0, w * 2, h * 2, 0.048, dice[i % 4], 0.012);
-      if (n === 2) box2(obj, 0, 0, 0.027, w * 1.74, h * 1.6, 0.01, 1513267);
+      const obj = ball ? orb(prop, 0, 0, 0, 0.073, 0.073, 0.073, dice[i % 4]) : coin ? cyl(prop, 0, 0, 0, 0.107, 0.022, surface(16760353, 0.54, 0.3), 0.107, 16) : pastry3 ? cyl(prop, 0, 0, 0, 0.158, 0.094, 15899431, 0.121, 3) : box(prop, 0, 0, 0, w * 2, h * 2, 0.048, dice[i % 4], 0.012);
+      if (n === 2) box(obj, 0, 0, 0.027, w * 1.74, h * 1.6, 0.01, 1513267);
       const body = new Body({
         mass: 0.12,
-        shape: ball ? new Sphere2(0.073) : new Box(new Vec3(w, coin ? 0.012 : h, coin || pastry ? 0.11 : 0.024))
+        shape: ball ? new Sphere2(0.073) : new Box(new Vec3(w, coin ? 0.012 : h, coin || pastry3 ? 0.11 : 0.024))
       });
-      body.position.set(0.2 + 0.32 * cos5(a2), 1.07 + i * 0.068, 0.56 + 0.32 * sin5(a2));
-      body.velocity.set(2.35 * cos5(a2), 1.5 + 1.17 * sin5(i * 7), 1.23 * sin5(a2));
-      body.angularVelocity.set(7 * sin5(a2), 6 * cos5(a2), 12 * sin5(i * 6));
+      body.position.set(0.2 + 0.32 * cos3(a2), 1.07 + i * 0.068, 0.56 + 0.32 * sin3(a2));
+      body.velocity.set(2.35 * cos3(a2), 1.5 + 1.17 * sin3(i * 7), 1.23 * sin3(a2));
+      body.angularVelocity.set(7 * sin3(a2), 6 * cos3(a2), 12 * sin3(i * 6));
       world2.addBody(body);
       return { body, obj };
     });
-    let at = 0;
+    let at2 = 0;
     return (t) => {
       prop.visible = t >= 0;
       if (t < 0) return;
@@ -44853,8 +42626,8 @@ void main() {
         prop.visible = false;
         return;
       }
-      world2.step(1 / 60, Math.min(0.3, t - at), 18);
-      at = t;
+      world2.step(1 / 60, Math.min(0.3, t - at2), 18);
+      at2 = t;
       for (const { body, obj } of pile) {
         obj.position.copy(body.position);
         obj.quaternion.copy(body.quaternion);
@@ -44862,7 +42635,7 @@ void main() {
     };
   }
   function film({ n, i, scene: s, cam }) {
-    const backdrop = n === 1 || n === 3 ? cemetery(s) : n === 2 ? home(s) : n === 4 ? clinic2(s) : n === 5 ? studio(s) : n === 6 ? exam(s) : hall(s, n);
+    const backdrop = n === 1 || n === 3 ? cemetery(s) : n === 2 ? home(s) : n === 4 ? clinic(s) : n === 5 ? studio(s) : n === 6 ? exam(s) : hall(s, n);
     const [z, a2, g] = players(n);
     const ziv2 = performer(s, z, 1648970, "suit");
     const alon = performer(s, a2, n === 4 ? 1741963 : 15852742, n === 4 ? "doctor" : "suit");
@@ -44880,8 +42653,8 @@ void main() {
       orb(ziv2.spine, 0, 0.475, 0.197, 0.037, 0.04, 0.022, tieColor);
     }
     if (n === 2 || n === 6) {
-      box2(keepsake, 0, 0, 0, 0.167, 0.291, 0.043, 1381167, 0.019);
-      box2(
+      box(keepsake, 0, 0, 0, 0.167, 0.291, 0.043, 1381167, 0.019);
+      box(
         keepsake,
         0,
         0.01,
@@ -44899,12 +42672,12 @@ void main() {
     if (n === 4 || n === 9 || n === 10) {
       for (let j = 0; j < 8; j++) {
         const a3 = j * 0.785;
-        cyl(ziv2.neck, 0.19 * cos5(a3), 0.312, 0.19 * sin5(a3), 0.074, 0.153, n === 4 ? 2530960 : 16495423, 4e-3);
+        cyl(ziv2.neck, 0.19 * cos3(a3), 0.312, 0.19 * sin3(a3), 0.074, 0.153, n === 4 ? 2530960 : 16495423, 4e-3);
       }
       cyl(ziv2.neck, 0, 0.252, 0, 0.24, 0.064, n === 4 ? 2530960 : 16495423);
     }
     if (n === 7) {
-      box2(keepsake, 0, 0, 0, 0.341, 0.232, 0.06, lettering("שקית?", "#e42a38", "#fff7d9", 474, 328));
+      box(keepsake, 0, 0, 0, 0.341, 0.232, 0.06, lettering("שקית?", "#e42a38", "#fff7d9", 474, 328));
     }
     evidence(n, piece);
     const clue = group(s);
@@ -44937,12 +42710,12 @@ void main() {
     ]);
     const ride = group(s);
     if (n === 7 || n === 1 || n === 6) {
-      box2(ride, 0, 0.3, 0, 1.02, 0.09, 0.53, 4212312, 0.032);
+      box(ride, 0, 0.3, 0, 1.02, 0.09, 0.53, 4212312, 0.032);
       for (const x of [-0.36, 0.36])
-        for (const y of [-0.205, 0.205]) cyl(ride, x, 0.146, y, 0.13, 0.085, 1644331).rotation.x = PI4 / 2;
+        for (const y of [-0.205, 0.205]) cyl(ride, x, 0.146, y, 0.13, 0.085, 1644331).rotation.x = PI2 / 2;
       for (const x of [-0.458, 0.458]) rod(ride, [x, 0.28, 0], [x, 1, 0], 0.021, 11184810);
-      for (let i2 = 0; i2 < 4; i2++) box2(ride, 0, 0.486 + i2 * 0.123, 0.19, 0.96, 0.041, 0.04, bronze);
-      box2(
+      for (let i2 = 0; i2 < 4; i2++) box(ride, 0, 0.486 + i2 * 0.123, 0.19, 0.96, 0.041, 0.04, bronze);
+      box(
         ride,
         0,
         0.681,
@@ -44971,36 +42744,36 @@ void main() {
       backdrop(t);
       if (zTime === -100) {
         const u2 = Math.min(8, t);
-        const hand2 = ease4((u2 - 0.69) / 2.51), land = ease4((u2 - 3.16) / 0.88);
-        const rush2 = ease4((u2 - 4.96) / 2.3);
+        const hand2 = ease2((u2 - 0.69) / 2.51), land2 = ease2((u2 - 3.16) / 0.88);
+        const rush2 = ease2((u2 - 4.96) / 2.3);
         ride.visible = false;
         keepsake.visible = false;
         ziv2.root.position.set(-1.14 + 0.42 * hand2, 0, 0.74);
         guest2.root.position.set(1.18, 0, 0.55);
-        alon.root.position.set(0.17 - 0.26 * rush2, 0.08 * sin5(PI4 * rush2), -0.23 - 0.94 * rush2);
-        alon.root.rotation.set(0, 0.24 * sin5(t * 3), 0.19 * sin5(t * 3));
+        alon.root.position.set(0.17 - 0.26 * rush2, 0.08 * sin3(PI2 * rush2), -0.23 - 0.94 * rush2);
+        alon.root.rotation.set(0, 0.24 * sin3(t * 3), 0.19 * sin3(t * 3));
         ziv2.act(t, hand2 === 1 ? "shock" : "carry");
         guest2.act(t, guestTime >= 500 ? "dance" : "cry");
         alon.act(t, u2 < 3 ? "stand" : "walk");
         piece.visible = hand2 < 0.92;
         piece.scale.setScalar(1 - hand2 * 0.85);
-        piece.position.set(0.58 + 0.56 * hand2, 0.82 + 0.11 * sin5(t * 3), 1.13);
+        piece.position.set(0.58 + 0.56 * hand2, 0.82 + 0.11 * sin3(t * 3), 1.13);
         piece.rotation.y = t * 0.78;
         clue.visible = u2 > 0.67;
         clue.scale.setScalar(0.19 + 0.81 * hand2);
-        clue.rotation.y = 2 * PI4 * hand2 + 0.22 * sin5(t * 2.6);
+        clue.rotation.y = 2 * PI2 * hand2 + 0.22 * sin3(t * 2.6);
         clue.position.set(
           1.17 - 1.21 * hand2,
-          1.02 + sin5(PI4 * hand2) * 1.06 + 0.26 * hand2 + 0.041 * sin5(t * 4),
+          1.02 + sin3(PI2 * hand2) * 1.06 + 0.26 * hand2 + 0.041 * sin3(t * 4),
           0.68 + 0.84 * hand2
         );
         spotlight.position.set(-0.3, 1.73, 2.53);
         cam.position.set(
-          -2.28 * (1 - hand2) + 0.49 * sin5(t) * rush2,
-          1.76 + 0.41 * sin5(PI4 * hand2),
-          5.46 - 1.55 * land + 1.01 * rush2
+          -2.28 * (1 - hand2) + 0.49 * sin3(t) * rush2,
+          1.76 + 0.41 * sin3(PI2 * hand2),
+          5.46 - 1.55 * land2 + 1.01 * rush2
         );
-        cam.lookAt(0.25 * (1 - hand2), 1.2 + 0.43 * sin5(PI4 * hand2) + 0.092 * land, 0.49 + hand2);
+        cam.lookAt(0.25 * (1 - hand2), 1.2 + 0.43 * sin3(PI2 * hand2) + 0.092 * land2, 0.49 + hand2);
         cam.fov = 34 + 4 * rush2;
         cam.updateProjectionMatrix();
         return;
@@ -45008,28 +42781,28 @@ void main() {
       const u = t - zTime, v = t - guestTime, spilling = u - 3.82;
       const close = u >= 0 && u < 3.33, response = v >= 0 && v < 2.81;
       const driving = [1, 6, 7].includes(n);
-      const rush = ease4((u - 3.36) / 2.15);
-      const x = driving ? 2.64 - 4.86 * rush : raised ? 1.37 : 1.03 * sin5(n * 6.7) * ease4((u - 3.5) * 0.9);
-      const hop2 = Math.max(0, sin5(spilling * 4)) * Number(spilling > 0 && spilling < 0.78);
+      const rush = ease2((u - 3.36) / 2.15);
+      const x = driving ? 2.64 - 4.86 * rush : raised ? 1.37 : 1.03 * sin3(n * 6.7) * ease2((u - 3.5) * 0.9);
+      const hop2 = Math.max(0, sin3(spilling * 4)) * Number(spilling > 0 && spilling < 0.78);
       ziv2.root.position.set(-1.15, 0.02, lift + 0.18);
-      ziv2.root.rotation.y = 0.26 - 0.32 * ease4(u * 3);
+      ziv2.root.rotation.y = 0.26 - 0.32 * ease2(u * 3);
       ziv2.act(t, close ? emotion(u) : spilling > 0 ? n % 2 ? "shock" : "dance" : "stand", n * 0.47);
-      if (close) ziv2.spine.rotation.z += lean * 0.35 * sin5(u * 3.2);
-      keepsake.rotation.set(0.21, 0.23, 0.26 * sin5(t * 3));
-      keepsake.position.y = 0.29 + 0.13 * sin5(t * 2);
+      if (close) ziv2.spine.rotation.z += lean * 0.35 * sin3(u * 3.2);
+      keepsake.rotation.set(0.21, 0.23, 0.26 * sin3(t * 3));
+      keepsake.position.y = 0.29 + 0.13 * sin3(t * 2);
       keepsake.visible = close;
       guest2.root.position.set(raised ? 0 : 1.26, 0, raised ? 0 : lift + 0.016);
       guest2.root.rotation.y = response ? 0 : -0.36;
       guest2.act(t, response ? "argue" : u > 3 ? "wave" : n === 1 ? "cry" : "stand", 0.64);
       alon.root.position.set(
         x,
-        (driving ? 0.27 : 0) + hop2 * 0.34 + (n === 9 ? 0.23 + 0.14 * sin5(t * 3) : 0),
+        (driving ? 0.27 : 0) + hop2 * 0.34 + (n === 9 ? 0.23 + 0.14 * sin3(t * 3) : 0),
         driving ? -0.28 : lift - 0.39
       );
       alon.root.rotation.set(
         n === 1 ? -0.36 : 0,
-        0.32 * sin5(t * 2),
-        n === 9 ? 0.37 * sin5(t * 4) : driving ? -0.35 * hop2 : 0.09 * cos5(t * 4)
+        0.32 * sin3(t * 2),
+        n === 9 ? 0.37 * sin3(t * 4) : driving ? -0.35 * hop2 : 0.09 * cos3(t * 4)
       );
       alon.act(
         t,
@@ -45041,10 +42814,10 @@ void main() {
       piece.visible = !close && !response;
       piece.position.set(
         raised && t > 2 ? 0.53 : 0,
-        insert ? 1.27 : (raised ? 1.145 : 0.75) + 0.04 * cos5(t * 4) + 0.47 * hop2,
+        insert ? 1.27 : (raised ? 1.145 : 0.75) + 0.04 * cos3(t * 4) + 0.47 * hop2,
         raised ? 1.042 : 1.24
       );
-      piece.rotation.y = 0.19 * sin5(t * 2) + 2 * PI4 * ease4(spilling / 0.82);
+      piece.rotation.y = 0.19 * sin3(t * 2) + 2 * PI2 * ease2(spilling / 0.82);
       if (n === 5) piece.rotation.z = -0.6 + 1.4 * hop2;
       spotlight.position.set(piece.position.x, 1.9, 1.96);
       fall(spilling);
@@ -45054,49 +42827,1744 @@ void main() {
         target.copy(piece.position);
       } else if (close || response) {
         const star2 = response ? guest2 : ziv2;
-        const sign2 = response ? 1 : n % 2 ? 1 : -1;
+        const sign3 = response ? 1 : n % 2 ? 1 : -1;
         cam.position.copy(star2.root.position).add(
           new Vector3(
-            sign2 * (0.45 - 0.126 * (response ? v : u)),
+            sign3 * (0.45 - 0.126 * (response ? v : u)),
             1.56 + lean * 0.48,
-            2.36 + 0.092 * cos5(t * 2) + 0.14 * cos5(n)
+            2.36 + 0.092 * cos3(t * 2) + 0.14 * cos3(n)
           )
         );
-        target.copy(star2.root.position).add(new Vector3(-sign2 * 0.158, 1.438, 0.04));
+        target.copy(star2.root.position).add(new Vector3(-sign3 * 0.158, 1.438, 0.04));
         fov2 = 34;
       } else {
-        cam.position.copy(dolly.getPoint(ease4((t + 2) / 5)));
-        cam.position.z += lift + 0.11 * cos5(t * 2.6);
+        cam.position.copy(dolly.getPoint(ease2((t + 2) / 5)));
+        cam.position.z += lift + 0.11 * cos3(t * 2.6);
         if (u >= 3.33)
-          cam.position.set(-0.71 * sin5(u * 1.3), 1.52 + 0.51 * hop2, 4.69 + lift + 0.09 * sin5(t * 2));
+          cam.position.set(-0.71 * sin3(u * 1.3), 1.52 + 0.51 * hop2, 4.69 + lift + 0.09 * sin3(t * 2));
         target.set(0, 1.143 + 0.084 * hop2, lift - 0.17);
         if (v > 2.81) {
-          cam.position.x = 0.55 * sin5(t * 0.57);
+          cam.position.x = 0.55 * sin3(t * 0.57);
           cam.position.z += 1.04;
           target.x = -0.05;
         }
       }
       cam.lookAt(target);
-      if (close || response) cam.rotateZ(lean * (response ? -0.21 : 0.27) * sin5((response ? v : u) * 1.73));
+      if (close || response) cam.rotateZ(lean * (response ? -0.21 : 0.27) * sin3((response ? v : u) * 1.73));
       cam.fov = fov2;
       cam.updateProjectionMatrix();
     };
   }
 
-  // src/props.ts
+  // src/dispatch.ts
+  var { PI: PI3, cos: cos4, sin: sin4 } = Math;
+  var ivory = 16773579;
+  var teal = 554094;
+  var ink = 1124659;
+  var coral = 15481916;
+  var brass = 15181122;
+  var cream3 = "#fff3d5";
+  var petrol = "#053e44";
+  var red = "#b72032";
+  var mix = (x, y, u) => x + (y - x) * u;
+  var ramp = (t, a2, b2) => clamp2((t - a2) / (b2 - a2));
+  var ease3 = (t, a2, b2) => {
+    const u = ramp(t, a2, b2);
+    return u * u * (3 - 2 * u);
+  };
+  var arc = (u) => 4 * u * (1 - u);
+  var glow = (color2) => new MeshBasicMaterial({ color: color2, toneMapped: false });
+  function sign2(p, text3, x, y, z, w, h, bg = petrol, fg = cream3) {
+    const width = Math.round(Math.min(896, Math.max(192, w * 570)));
+    const material = lettering(text3, bg, fg, width, Math.min(420, Math.round(width * h / w)));
+    const face3 = mesh(p, new PlaneGeometry(w, h), material, x, y, z);
+    face3.castShadow = false;
+    face3.receiveShadow = false;
+    return face3;
+  }
+  function office(s) {
+    s.background = new Color(10411209);
+    const props = group(s);
+    const blocks = [];
+    function panel2(x, y, z, w, h, d, color2) {
+      blocks.push([new Matrix4().makeScale(w, h, d).setPosition(x, y, z), color2]);
+    }
+    panel2(0, 2.7, -2.45, 17, 7, 0.18, 7650986);
+    panel2(0, 0.72, -2.29, 17, 1.52, 0.14, 1402465);
+    for (let i = -15; i <= 15; i++) panel2(i * 0.38, 0.75, -2.205, 0.021, 1.48, 0.04, 3379846);
+    for (const y of [1.48, 3.4]) panel2(0, y, -2.19, 13, 0.068, 0.09, 15721659);
+    panel2(0, 0, 0.3, 17, 0.06, 8, 4681329);
+    box(props, 0, 2.46, -2.25, 3.66, 0.69, 0.2, glow(12517349), 0.085);
+    box(props, 0, 2.46, -2.125, 3.59, 0.63, 0.11, brass, 0.05);
+    box(props, 0, 2.46, -2.05, 3.51, 0.56, 0.062, ink, 0.025);
+    sign2(props, "מחלקת החזרת נפטרים", 0, 2.46, -2.014, 3.43, 0.51);
+    sign2(props, "ביטוח לאומי  •  קומה 66 וחצי", 0, 2.965, -2.19, 2.66, 0.292, "#086b64");
+    panel2(0, 1.778, -2.14, 1.17, 0.5, 0.18, ink);
+    sign2(props, "תור", 0.266, 1.78, -2.045, 0.46, 0.32, "#162631");
+    sign2(props, "67", -0.217, 1.777, -2.044, 0.55, 0.41, "#162631", "#ff7049");
+    const led = glow(16737610);
+    orb(props, -0.49, 1.955, -2.032, 0.034, 0.034, 0.022, led);
+    for (const x of [-3.2, 3.2]) {
+      panel2(x, 2.3, -2.282, 2.24, 1.65, 0.16, 2578780);
+      box(props, x, 2.31, -2.185, 2.11, 1.53, 0.04, glow(14153966));
+      for (let j = 0; j < 10; j++)
+        panel2(x, 3.01 - j * 0.148, -2.096, 2.15, 0.099, 0.136, j % 3 ? 10410183 : 8700590);
+      for (const dx of [-0.71, 0.71]) panel2(x + dx, 2.33, -2, 0.019, 1.54, 0.012, 4548964);
+      panel2(x, 1.49, -2.04, 2.35, 0.1, 0.49, ivory);
+      const cx = x * 0.72;
+      panel2(cx, 0.69, -1.64, 1.12, 1.33, 0.72, 1328972);
+      for (let j = 0; j < 4; j++) {
+        panel2(cx, 0.24 + j * 0.316, -1.25, 1.05, 0.291, 0.082, 3768185);
+        panel2(cx, 0.24 + j * 0.316, -1.194, 0.29, 0.061, 0.07, 15124359);
+      }
+      for (let j = 0; j < 7; j++) {
+        const h = 0.38 + 0.05 * (j % 3);
+        const xx = cx - 0.43 + j * 0.143;
+        panel2(xx, 1.36 + h / 2, -1.65, 0.126, h, 0.38, [ivory, teal, 15175250, 3294547][j % 4]);
+        panel2(xx, 1.61, -1.45, 0.088, 0.14, 0.02, 16245938);
+        panel2(xx, 1.457, -1.45, 0.046, 0.046, 0.02, ink);
+      }
+    }
+    const bank = new InstancedMesh(new BoxGeometry(1, 1, 1), surface(16777215), blocks.length);
+    blocks.forEach(([matrix, color2], i) => {
+      bank.setMatrixAt(i, matrix);
+      bank.setColorAt(i, new Color(color2));
+    });
+    bank.receiveShadow = true;
+    props.add(bank);
+    props.traverse((o) => {
+      o.castShadow = false;
+    });
+    box(s, 0, 0.38, 0.66, 5.77, 0.83, 1.23, 1145197, 0.078);
+    box(s, 0, 0.788, 0.66, 5.89, 0.11, 1.29, brass, 0.052);
+    box(s, 0, 0.836, 0.66, 5.92, 0.092, 1.32, 15980719, 0.043);
+    box(s, 0, 0.31, 1.28, 5.64, 0.48, 0.033, 737864);
+    box(s, 0.38, 0.889, 0.687, 1.19, 0.024, 0.85, ink, 9e-3);
+    for (const x of [1.98, -1.96]) {
+      const pile = group(s, x, 0.88, 0.78);
+      for (let j = 0; j < (x > 0 ? 6 : 3); j++) {
+        const file = group(pile, 0, 0.043 + j * 0.083, 0);
+        file.rotation.y = 0.28 * sin4(5 * j + x);
+        box(file, 0, 0, 0, 0.59, 0.079, 0.42, ivory);
+        box(file, 0, 0.036, 0, 0.606, 0.017, 0.429, j % 2 ? teal : 15565396);
+        box(file, -0.157, 0.041, 0.224, 0.17, 0.013, 0.055, brass);
+      }
+    }
+    const dial2 = group(s, 1.687, 1.795, -1.79);
+    cyl(dial2, 0, 0, 0, 0.265, 0.082, ink).rotation.x = PI3 / 2;
+    cyl(dial2, 0, 0, 0.043, 0.236, 0.018, ivory).rotation.x = PI3 / 2;
+    for (let i = 0; i < 12; i++) {
+      const angle = i * PI3 / 6;
+      box(dial2, 0.2 * cos4(angle), 0.2 * sin4(angle), 0.056, 0.031, 0.011, 4e-3, teal).rotation.z = angle;
+    }
+    const minute = group(dial2);
+    box(minute, 0, 0.093, 0.071, 0.015, 0.19, 0.012, coral);
+    box(dial2, -0.062, 0.019, 0.06, 0.13, 0.025, 0.014, ink).rotation.z = -0.29;
+    return (t) => {
+      minute.rotation.z = t * 2.4;
+      led.color.setHex(t % 1 < 0.8 ? 16737345 : 6822421);
+    };
+  }
+  function switchboard(s) {
+    const unit3 = group(s, -0.654, 0.882, 0.56);
+    unit3.scale.setScalar(0.819);
+    const enamel = surface(13577779, 0.18, 0.32);
+    box(unit3, 0, 0.044, 0, 0.757, 0.084, 0.43, ink, 0.039);
+    const casework = group(unit3, 0, 0.075, 0);
+    box(casework, 0, 0.258, 0, 0.715, 0.535, 0.338, enamel, 0.077);
+    box(casework, -0.087, 0.28, 0.17, 0.409, 0.391, 0.029, ivory, 0.014);
+    const cone = group(casework, -0.087, 0.293, 0.195);
+    for (let i = -3; i <= 3; i++) {
+      const w = Math.sqrt(0.024 - (i * 0.042) ** 2);
+      box(cone, 0, i * 0.042, 0, 2 * w, 0.022, 0.028, ink, 0.01);
+    }
+    box(casework, 0.225, 0.292, 0.17, 0.136, 0.381, 0.036, ink, 0.016);
+    const level = glow(16768349);
+    const bars = Array.from(
+      { length: 7 },
+      (_, i) => box(casework, 0.225, 0.15 + 0.047 * i, 0.194, 0.087, 0.025, 0.016, level)
+    );
+    const handle = group(casework, 0, 0.564, -0.014);
+    box(handle, 0, 0.045, 0, 0.706, 0.092, 0.157, enamel, 0.044);
+    for (const x of [-0.288, 0.288]) {
+      cyl(handle, x, 0.014, 0, 0.114, 0.124, enamel, 0.095);
+      cyl(handle, x, -0.046, 0, 0.113, 0.033, ink);
+    }
+    const cord = Array.from({ length: 112 }, (_, i) => {
+      const u = i / 111;
+      return new Vector3(
+        -0.33 - 0.27 * sin4(PI3 * u) + 0.031 * sin4(u * PI3 * 28),
+        0.595 - 0.475 * u,
+        0.028 + 0.03 * cos4(u * PI3 * 28)
+      );
+    });
+    mesh(casework, new TubeGeometry(new CatmullRomCurve3(cord), 126, 0.012, 5, false), ink);
+    return (t, first, impact) => {
+      const voice = 0.32 + 0.38 * Math.abs(sin4(t * 12.3)) + 0.3 * sin4(t * 23.5);
+      level.color.setHex(first ? 16768349 : 8126430);
+      bars.forEach((o, i) => {
+        o.visible = i < 1 + voice * 6;
+      });
+      casework.rotation.z = (first ? 0.022 * voice * sin4(t * 50) : 0) - impact * 0.092;
+      cone.scale.setScalar(1 + (first ? 0.069 : 0.015) * voice);
+      handle.position.y = 0.564 + (first ? 0.045 * voice : 0) + 0.09 * impact;
+      handle.rotation.z = (first ? 0.053 * sin4(21 * t) : 0) + 0.13 * impact;
+    };
+  }
+  function ticket(parent) {
+    const p = group(parent);
+    box(p, 0, 0, 0, 0.383, 0.435, 0.016, ivory);
+    sign2(p, "מספרך בתור", 0, 0.142, 9e-3, 0.36, 0.096, red);
+    sign2(p, "67", 0, -0.014, 9e-3, 0.354, 0.227, cream3, petrol);
+    for (let j = -6; j <= 6; j++) box(p, j * 0.024, -0.161, 0.01, j % 2 ? 0.015 : 6e-3, 0.059, 4e-3, ink);
+    return p;
+  }
+  function queue(p) {
+    box(p, 0, 0.228, 0, 0.776, 0.45, 0.507, teal, 0.067);
+    box(p, 0, 0.456, 0, 0.575, 0.063, 0.104, ink, 0.019);
+    sign2(p, "תעודת פטירה", 0, 0.281, 0.256, 0.68, 0.171);
+    sign2(p, "העתק נאמן למת", 0, 0.122, 0.256, 0.63, 0.124, cream3, red);
+    const slip = ticket(p);
+    const paper4 = Array.from({ length: 12 }, () => {
+      const form = group(p);
+      box(form, 0, 0, 0, 0.365, 0.239, 9e-3, ivory);
+      box(form, 0, 0.073, 6e-3, 0.31, 0.02, 3e-3, teal);
+      return form;
+    });
+    return (u) => {
+      const up = ease3(u, 0.49, 0.66), drop = ramp(u, 1.35, 1.61);
+      slip.position.set(-0.46 * drop, 0.27 + 0.427 * up - 0.42 * drop + 0.43 * arc(drop), 0.025 + 0.43 * drop);
+      slip.rotation.z = 0.36 * drop;
+      slip.visible = up > 0;
+      paper4.forEach((form, i) => {
+        const q2 = ramp(u, 1.34 + i * 0.023, 1.66 + i * 0.023);
+        form.visible = q2 > 0;
+        form.position.set(
+          (0.578 * sin4(i * 7.6) - 0.292) * q2,
+          0.477 - 0.408 * q2 + 0.022 * i * q2 + (0.64 + 0.23 * cos4(i)) * arc(q2),
+          0.012 + 0.5 * q2
+        );
+        form.rotation.set(q2 * PI3 * 1.5, q2 * i * 0.23, arc(q2) * i);
+      });
+    };
+  }
+  function mother(p) {
+    box(p, -0.201, 0.422, 0, 0.498, 0.841, 0.102, ink, 0.049);
+    box(p, -0.201, 0.43, 0.055, 0.442, 0.724, 0.016, ivory, 8e-3);
+    sign2(p, "אמא", -0.201, 0.706, 0.066, 0.431, 0.148, "#167e68");
+    sign2(p, "מקלידה…", -0.201, 0.559, 0.066, 0.431, 0.13, cream3, petrol);
+    sign2(p, "בדיקות דם", -0.201, 0.31, 0.066, 0.417, 0.12, red);
+    const alert = group(p, -0.201, 0.168, 0.072);
+    sign2(alert, "דחוף!!!", 0, 0, 0, 0.38, 0.113, red);
+    const messages = ["ראית?", "אלון?", "אלון??", "אלון???", "איפה אתה", "נו", "מחובר!", "טוב", "לא משנה"].map(
+      (line3, i) => {
+        const bubble = group(p);
+        box(bubble, 0, 0, 0, 0.68, 0.165, 0.062, 6475441, 0.03);
+        sign2(bubble, line3, 0, 0, 0.032, 0.637, 0.144, i < 6 ? "#11624e" : red);
+        return bubble;
+      }
+    );
+    return (u, t) => {
+      alert.visible = sin4(t * 8) > -0.55;
+      messages.forEach((o, i) => {
+        const q2 = ease3(u, 0.48 + i * 0.055, 0.55 + i * 0.055);
+        const burst = ramp(u, 1.33 + i * 0.025, 1.65 + i * 0.025);
+        o.visible = q2 > 0;
+        o.scale.setScalar(0.26 + 0.74 * q2 + 0.17 * arc(q2));
+        const side = i % 2 ? 1 : -1;
+        o.position.set(
+          0.35 * q2 + side * (0.036 + 0.61 * burst),
+          0.106 + 0.168 * i * q2 + 0.34 * arc(burst) - i * 0.152 * burst,
+          0.12 + i * 0.02 + 0.24 * burst
+        );
+        o.rotation.z = side * (0.15 * arc(q2) + 0.36 * burst);
+        o.rotation.x = -1.3 * burst;
+      });
+    };
+  }
+  function pastry(p) {
+    cyl(p, 0, 0.034, 0, 0.34, 0.067, teal, 0.426);
+    cyl(p, 0, 0.077, 0, 0.444, 0.049, ivory);
+    const layers = Array.from({ length: 6 }, (_, i) => {
+      const cake2 = group(p);
+      cyl(cake2, 0, 0, 0, 0.323, 0.109, 12146713, 0.309, 3);
+      cyl(cake2, 0, 0.048, 0, 0.322, 0.067, 16758848, 0.267, 3);
+      for (let j = 0; j < 5; j++)
+        orb(cake2, 0.087 * cos4(4 * j), 0.081, 0.087 * sin4(4 * j), 9e-3, 5e-3, 0.023, ivory).rotation.y = j;
+      cake2.rotation.y = i * 1.9;
+      return cake2;
+    });
+    return (u, t) => {
+      layers.forEach((layer, i) => {
+        const add = ramp(u, 0.425 + 0.052 * i, 0.536 + 0.052 * i);
+        const fall = ramp(u, 1.35 + (5 - i) * 0.013, 1.633 + i * 0.022);
+        layer.visible = add > 0;
+        layer.position.set(
+          (i - 2.5) * 0.339 * fall + 7e-3 * i * sin4(8 * t) * (1 - fall),
+          0.162 + i * 0.132 * (1 - fall) + 0.24 * arc(add) + 0.45 * arc(fall),
+          0.02 - 0.034 * i + 0.266 * fall
+        );
+        layer.rotation.set(0.19 * arc(add) + PI3 * 2 * fall, i * 1.9 + fall * 2, (i - 2.5) * 0.23 * arc(fall));
+      });
+    };
+  }
+  function departure(p) {
+    const pad2 = group(p);
+    box(pad2, 0, 0.139, 0, 0.84, 0.272, 0.575, 2442601, 0.04);
+    sign2(pad2, "אף • הלוך בלבד", 0, 0.14, 0.296, 0.78, 0.171, "#183257", "#ffda63");
+    const jet = group(p);
+    orb(jet, 0, 0, 0, 0.432, 0.116, 0.133, ivory);
+    box(jet, 0.015, -0.021, 0, 0.178, 0.046, 0.84, teal, 0.02);
+    box(jet, 0.329, 0.115, 0, 0.142, 0.226, 0.048, coral, 0.017).rotation.z = -0.32;
+    for (let k = 0; k < 5; k++) orb(jet, -0.22 + k * 0.094, 0.021, 0.125, 0.027, 0.036, 0.013, ink);
+    const nose = group(p);
+    const skin3 = 16755592;
+    orb(nose, 0, 0, 0, 0.088, 0.163, 0.098, skin3).rotation.x = -0.32;
+    orb(nose, 0, -0.072, 0.038, 0.146, 0.085, 0.095, skin3);
+    for (const side of [-1, 1]) orb(nose, side * 0.066, -0.111, 0.118, 0.028, 0.018, 0.023, 8206644);
+    return (u) => {
+      const board = ramp(u, 0.49, 0.721);
+      const fly = ease3(u, 1.345, 1.937);
+      jet.position.set(0.19 * (1 - board) - 2.56 * fly, 0.41 + 1.14 * fly, 0.027 + 0.902 * fly);
+      jet.rotation.set(0.27 + 0.67 * sin4(PI3 * fly), -0.21 * fly, -0.49 * sin4(PI3 * fly));
+      nose.position.copy(jet.position);
+      nose.position.x -= 0.36 + 0.31 * (1 - board);
+      nose.position.y += 0.365 * (1 - board) + 0.31 * arc(board) + 0.15 * sin4(PI3 * fly);
+      nose.position.z += 0.063;
+      nose.rotation.z = -0.22 + 0.22 * arc(board);
+    };
+  }
+  function committee(p) {
+    box(p, 0, 0.141, 0, 0.862, 0.26, 0.458, ink, 0.038);
+    sign2(p, "השתק", 0, 0.144, 0.235, 0.76, 0.197, red);
+    const bell = group(p);
+    cyl(bell, 0, 0, 0, 0.227, 0.056, brass);
+    orb(bell, 0, 0.047, 0, 0.211, 0.127, 0.211, coral);
+    const gavel2 = group(p);
+    rod(gavel2, [0.01, 0, 0], [-0.542, 0, 0], 0.043, 6696990);
+    cyl(gavel2, -0.489, -0.019, 0, 0.113, 0.298, 7879459);
+    for (const y of [-0.116, 0.082]) cyl(gavel2, -0.489, y, 0, 0.12, 0.038, brass);
+    const flash = glow(16764219);
+    const stars = Array.from({ length: 7 }, () => box(p, 0, 0, 0, 0.025, 0.172, 0.026, flash));
+    return (u) => {
+      const blow = Math.max(
+        ...[0.585, 0.72, 1.4, 1.52, 1.645, 1.763].map((x) => ease3(u, x - 0.037, x) - ease3(u, x, x + 0.061))
+      );
+      gavel2.position.set(0.489, 0.625 - 0.07 * blow, 0);
+      gavel2.rotation.z = -0.624 * (1 - blow);
+      bell.position.y = 0.278 - 0.067 * blow;
+      stars.forEach((o, i) => {
+        const a2 = (i - 3) * 0.485;
+        o.visible = blow > 0.16;
+        o.position.set(sin4(a2) * (0.28 + 0.195 * blow), 0.33 + cos4(a2) * (0.28 + 0.195 * blow), 0.209);
+        o.rotation.z = -a2;
+      });
+    };
+  }
+  function visit(p) {
+    const valise = group(p);
+    const orange = 16022821;
+    box(valise, 0, 0.313, -0.076, 0.824, 0.539, 0.233, orange, 0.066);
+    box(valise, 0, 0.6, -0.07, 0.29, 0.154, 0.084, ink, 0.04);
+    box(valise, 0, 0.604, -0.021, 0.179, 0.071, 0.014, orange, 6e-3);
+    const lid = group(valise, 0, 0.073, 0.068);
+    box(lid, 0, 0.238, 0.021, 0.821, 0.519, 0.151, orange, 0.07);
+    for (const x of [-0.29, 0.29]) {
+      box(lid, x, 0.235, 0.096, 0.044, 0.482, 0.018, ink, 7e-3);
+      orb(valise, x, 0.056, 0, 0.062, 0.062, 0.062, ink);
+    }
+    sign2(lid, "לאמא", 0, 0.256, 0.1, 0.49, 0.194);
+    const files = Array.from({ length: 9 }, (_, i) => {
+      const slip = group(valise);
+      box(slip, 0, 0, 0, 0.292, 0.394, 0.011, ivory);
+      sign2(slip, i % 2 ? "אישור" : "יציאה", 0, 0.107, 7e-3, 0.266, 0.094, i % 2 ? red : petrol);
+      for (let j = 0; j < 3; j++) box(slip, 0, -0.047 * j, 8e-3, 0.22, 0.01, 3e-3, ink);
+      return slip;
+    });
+    return (u, t) => {
+      const open = ease3(u, 1.318, 1.423);
+      valise.position.x = -0.175 + 0.456 * ease3(u, 0.48, 0.784) - 0.44 * open;
+      valise.rotation.z = 0.063 * sin4(t * 19) * (1 - open);
+      lid.rotation.x = open * 1.55;
+      files.forEach((file, i) => {
+        const q2 = ramp(u, 1.369 + 0.018 * i, 1.709 + 0.022 * i);
+        file.visible = q2 > 0;
+        file.position.set(
+          ((i - 4) * 0.182 - 0.265) * q2,
+          0.313 + (0.78 + 0.27 * sin4(i * 2)) * arc(q2) - 0.247 * q2,
+          0.044 + (0.21 + 0.07 * (i % 4)) * q2
+        );
+        file.rotation.set(1.51 * q2, (i - 4) * q2, (i - 4) * 0.207 * arc(q2));
+      });
+    };
+  }
+  function checkout(p) {
+    box(p, 0, 0.096, 0.021, 0.826, 0.189, 0.58, 5402747, 0.037);
+    box(p, 0, 0.183, 0.049, 0.659, 0.029, 0.439, ink);
+    rod(p, [0, 0.13, -0.2], [0, 0.702, -0.2], 0.038, teal);
+    box(p, 0, 0.712, -0.195, 0.887, 0.305, 0.081, ink, 0.04);
+    const ask2 = sign2(p, "שקית?", 0, 0.712, -0.15, 0.796, 0.218);
+    const price = sign2(p, "₪ 6,666", 0, 0.712, -0.147, 0.796, 0.218, red);
+    const bag = group(p);
+    for (const side of [-1, 1])
+      mesh(bag, new TorusGeometry(0.088, 0.021, 6, 18), ivory, 0, 0.137, side * 0.062);
+    box(bag, 0, 0, 0, 0.393, 0.285, 0.155, 16372891, 0.019);
+    sign2(bag, "מבצע", 0, 0.024, 0.081, 0.348, 0.119, "#c82f44");
+    const scan = box(p, 0, 0.215, 0.158, 0.64, 0.016, 0.019, glow(16725293));
+    const coins = Array.from({ length: 10 }, () => cyl(p, 0, 0, 0, 0.104, 0.028, brass, 0.104, 16));
+    return (u) => {
+      const on = ramp(u, 0.457, 0.717);
+      const off = ramp(u, 1.372, 1.67);
+      bag.position.set(
+        0.52 * (1 - on) - 0.873 * off,
+        0.345 + 0.142 * arc(on) + 0.57 * arc(off) - 0.198 * off,
+        0.02 + 0.24 * off
+      );
+      bag.rotation.z = 2 * PI3 * off + 0.17 * arc(on);
+      scan.visible = u > 0.59 && u < 0.838;
+      scan.position.y = 0.207 + 0.271 * arc(ramp(u, 0.59, 0.838));
+      ask2.visible = u < 0.786;
+      price.visible = !ask2.visible;
+      coins.forEach((o, i) => {
+        const q2 = ramp(u, 1.355 + 0.022 * i, 1.68 + 0.026 * i);
+        o.visible = q2 > 0;
+        o.position.set(
+          (i - 4.5) * 0.177 * q2,
+          0.372 - 0.289 * q2 + (0.4 + 0.26 * sin4(4 * i)) * arc(q2),
+          0.26 + i % 3 * 0.08
+        );
+        o.rotation.set(PI3 * 3 * q2, 0, 0.49 * sin4(i) * arc(q2));
+      });
+    };
+  }
+  function fridge(p) {
+    box(p, 0.1, 0.47, -0.111, 0.682, 0.936, 0.442, 2970715, 0.048);
+    for (const [y, h] of [
+      [0.756, 0.302],
+      [0.299, 0.576]
+    ]) {
+      box(p, 0.1, y, 0.12, 0.665, h, 0.078, ivory, 0.038);
+      box(p, 0.359, y, 0.175, 0.038, 0.16, 0.046, brass, 0.02);
+    }
+    sign2(p, "מזל טוב!", 0.047, 0.783, 0.163, 0.441, 0.129, "#9e2751");
+    const magnets = Array.from({ length: 6 }, (_, i) => {
+      const magnet2 = group(p);
+      box(magnet2, 0, 0, 0, 0.194, 0.179, 0.026, 16775667, 9e-3);
+      box(magnet2, 0, 0.017, 0.013, 0.17, 0.126, 6e-3, [15353722, 5083545, brass][i % 3]);
+      for (const x of [-0.023, 0.023])
+        mesh(magnet2, new TorusGeometry(0.039, 8e-3, 5, 12), ivory, x, 0.02, 0.026);
+      return magnet2;
+    });
+    return (u) => {
+      magnets.forEach((magnet2, i) => {
+        const from = i < 2 ? 0.48 + i * 0.174 : 1.292 + (i - 2) * 0.085;
+        const q2 = ease3(u, from, from + 0.099);
+        magnet2.visible = u >= from;
+        magnet2.position.set(
+          mix(i % 2 ? 0.846 : -0.82, -0.047 + 0.244 * (i % 2), q2),
+          mix(0.14, 0.119 + 0.216 * Math.floor(i / 2), q2) + 0.46 * arc(q2),
+          0.18 + 0.374 * (1 - q2)
+        );
+        magnet2.rotation.set(0, 0.91 * arc(q2), (i % 2 ? 1 : -1) * (4.7 * (1 - q2) + 0.13));
+      });
+    };
+  }
+  function seance(p) {
+    cyl(p, 0, 0.057, 0, 0.462, 0.114, 4007495, 0.485, 32);
+    const board = group(p, 0, 0.118, 0);
+    for (let j = 0; j < 12; j++) {
+      const a2 = j * PI3 / 6;
+      const tick3 = box(board, 0.412 * sin4(a2), 0, 0.412 * cos4(a2), 0.017, 0.012, 0.089, brass);
+      tick3.rotation.y = a2;
+    }
+    for (const x of [-0.238, 0.238])
+      sign2(board, x < 0 ? "כן" : "לא", x, 0.013, 0, 0.208, 0.171, "#382047").rotation.x = -PI3 / 2;
+    const cup = group(p);
+    const jade = new MeshStandardMaterial({
+      color: 5896149,
+      transparent: true,
+      opacity: 0.55,
+      roughness: 0.18
+    });
+    cyl(cup, 0, 0, 0, 0.152, 0.269, jade, 0.105);
+    for (const y of [-0.136, 0.136])
+      mesh(cup, new TorusGeometry(y < 0 ? 0.156 : 0.109, 0.012, 7, 24), brass, 0, y, 0).rotation.x = PI3 / 2;
+    const ghost = group(cup, 0, -0.13, 0);
+    orb(ghost, 0, 0, 0, 0.092, 0.14, 0.092, glow(11534314));
+    for (const x of [-0.042, 0.042]) orb(ghost, x, 0.022, 0.087, 0.017, 0.03, 0.016, ink);
+    const signpost = group(p, 0, 0.137, 0.24);
+    sign2(signpost, "אולי", 0, 0, 0, 0.4, 0.172, "#6b2884");
+    return (u, t) => {
+      const rise = ease3(u, 1.316, 1.583);
+      cup.position.set(
+        0.238 * sin4(18 * u) * (1 - rise),
+        0.269 + rise * (0.481 + 0.063 * sin4(t * 8)),
+        0.019 + 0.078 * cos4(u * 25)
+      );
+      cup.rotation.z = 0.17 * rise * sin4(t * 9);
+      ghost.visible = rise > 0.21;
+      ghost.position.y = -0.232 * rise;
+      signpost.position.y = 0.155 + 0.137 * rise;
+      signpost.visible = rise > 0.64;
+    };
+  }
+  function birthday(p) {
+    for (let j = 0; j < 3; j++) {
+      const r = 0.417 - 0.077 * j;
+      cyl(p, 0, 0.078 + j * 0.148, 0, r, 0.154, j === 1 ? 16476510 : ivory);
+      cyl(p, 0, 0.136 + j * 0.148, 0, r + 0.012, 0.043, 16293039);
+    }
+    const candles = Array.from({ length: 7 }, (_, i) => {
+      const stick = group(p);
+      cyl(stick, 0, 0, 0, 0.019, 0.194, i % 2 ? teal : coral);
+      const flame = orb(stick, 0, 0.155, 0, 0.034, 0.068, 0.034, glow(16761131));
+      return { stick, flame };
+    });
+    const card = group(p);
+    box(card, 0, 0, 0, 0.624, 0.361, 0.033, 6693701, 0.016);
+    box(card, -0.211, 0.099, 0.02, 0.104, 0.07, 0.018, brass, 9e-3);
+    sign2(card, "נדחה", 0.028, -0.05, 0.021, 0.483, 0.16, red);
+    const slip = ticket(p);
+    return (u, t) => {
+      const land2 = ramp(u, 0.467, 0.691);
+      const leave = ramp(u, 1.336, 1.627);
+      card.visible = u > 0.46;
+      card.position.set(
+        0.54 * (1 - land2) + 0.609 * leave,
+        0.318 + 0.54 * (1 - land2 * land2) - 0.216 * leave + 0.387 * arc(leave),
+        0.443
+      );
+      card.rotation.set(-1.52 * leave, -0.49 * (1 - land2), 0.32 * (1 - land2) + PI3 * leave);
+      candles.forEach(({ stick, flame }, i) => {
+        const a2 = i * PI3 * 2 / 7;
+        const q2 = ramp(u, 1.345 + i * 9e-3, 1.629 + i * 0.027);
+        stick.position.set(
+          0.203 * cos4(a2) + q2 * cos4(a2),
+          0.546 - 0.479 * q2 + 0.39 * arc(q2),
+          0.178 * sin4(a2) + 0.205 * q2
+        );
+        stick.rotation.z = 2.5 * PI3 * q2;
+        flame.visible = q2 < 0.19;
+        flame.scale.y = 0.064 + 0.012 * sin4(15 * t + i);
+      });
+      const pop = ease3(u, 1.49, 1.697);
+      slip.visible = pop > 0;
+      slip.position.set(0, 0.202 + 0.496 * pop + 0.122 * arc(pop), 0.08 + 0.16 * pop);
+      slip.rotation.z = -0.133 * pop;
+    };
+  }
+  var gags = [queue, mother, pastry, departure, committee, visit, checkout, fridge, seance, birthday];
+  function dispatch({ n, scene: s, cam }) {
+    const clock2 = office(s);
+    const phone2 = switchboard(s);
+    const ziv2 = performer(s, "Z02", 1978956, "suit");
+    const alon = performer(s, players(n)[1], n === 4 ? 1610888 : 14521154, n === 4 ? "doctor" : "suit");
+    const tray = group(s, 0.38, 0.908, 0.687);
+    box(tray, 0, 8e-3, 0, 1.141, 0.041, 0.81, brass, 0.02);
+    const act2 = gags[n - 1](group(tray, 0, 0.028, 0));
+    const lamp = new PointLight(16764050, 1.45, 3.25);
+    lamp.position.set(0.2, 2.65, 1.62);
+    s.add(lamp);
+    const face3 = new Vector3();
+    const side = n % 2 ? 1 : -1;
+    const reaction = [
+      "cry",
+      "shock",
+      "dance",
+      "shock",
+      "argue",
+      "cry",
+      "argue",
+      "wave",
+      "shock",
+      "dance"
+    ];
+    const answer = ["argue", "cry", "argue", "wave", "argue", "argue", "shock", "wave", "cry", "dance"];
+    function frame2(x, y, z, ax, ay, az, fov2) {
+      cam.position.set(x, y, z);
+      cam.lookAt(ax, ay, az);
+      cam.fov = fov2;
+    }
+    return (t, _elapsed, _win, a2, b2) => {
+      const change = a2 > 0 ? a2 : 10;
+      const end2 = b2 > change ? b2 : change + 10;
+      const u = t < change ? clamp2(t / change) : 1 + ramp(t, change, end2);
+      const ringing = u < 1;
+      const raise = ease3(u, 0.335, 0.491);
+      const hit = arc(ramp(u, 1.359, 1.469));
+      const land2 = arc(ramp(u, 1.645, 1.778));
+      const lean = ease3(u, 0.144, 0.33) - ease3(u, 0.717, 0.872);
+      const retort = ease3(u, 0.939, 1.097) - ease3(u, 1.29, 1.446);
+      const flinch = ease3(u, 1.36, 1.442) - ease3(u, 1.65, 1.839);
+      clock2(t);
+      phone2(t, ringing, hit + land2 * 0.65);
+      tray.visible = raise > 0;
+      tray.position.y = 0.908 - (1 - raise) * 1.28 + 0.023 * arc(ramp(u, 0.491, 0.546));
+      act2(u, t);
+      lamp.intensity = (n >= 8 ? 2.13 : 1.42) + 0.62 * (hit + land2);
+      lamp.position.x = mix(-0.75, 0.35, raise);
+      ziv2.root.position.set(-1.15 + 0.15 * lean - 0.113 * flinch, 0.082 * hit, -0.233 + 0.109 * retort);
+      ziv2.root.rotation.set(-0.12 * flinch, 0.29 + 0.19 * lean - 0.35 * retort, -0.069 * lean + 0.096 * flinch);
+      ziv2.act(
+        t,
+        u < 0.21 ? "stand" : u < 0.75 ? "carry" : u < 1 ? "stand" : u < 1.36 ? answer[n - 1] : u < 1.709 ? "shock" : n === 10 ? "dance" : "argue",
+        0.323 * n
+      );
+      ziv2.spine.rotation.x += 0.139 * lean + 0.122 * retort;
+      ziv2.neck.rotation.z += 0.138 * sin4(7.32 * t) * retort;
+      ziv2.neck.rotation.x += 0.174 * lean;
+      alon.root.position.set(1.213 - 0.216 * lean + 0.164 * flinch, 0.121 * land2, -0.317 + 0.095 * lean);
+      alon.root.rotation.set(-0.166 * flinch, -0.39 - 0.126 * lean, 0.084 * lean - 0.122 * flinch);
+      alon.act(
+        t,
+        u < 0.395 ? "stand" : u < 0.735 ? "carry" : u < 1 ? reaction[n - 1] : u < 1.389 ? "stand" : u < 1.667 ? "shock" : reaction[n - 1],
+        0.93
+      );
+      alon.spine.rotation.x += 0.215 * lean;
+      alon.neck.rotation.z -= 0.157 * retort;
+      alon.neck.rotation.x += 0.163 * lean;
+      let roll = 0;
+      if (u < 0.157) {
+        const q2 = ease3(u, 0, 0.157);
+        frame2(-1.08 + 0.514 * q2, 1.53 - 0.109 * q2, 1.886 + 0.645 * q2, -0.689, 1.152, 0.657, 34);
+        roll = -0.053 * (1 - q2);
+      } else if (u < 0.446) {
+        const q2 = ease3(u, 0.157, 0.446);
+        frame2(
+          side * mix(-0.858, 0.214, q2),
+          1.632 + 0.144 * q2,
+          4.622 - 0.717 * q2,
+          0,
+          1.342 - 0.153 * q2,
+          -0.198,
+          33
+        );
+      } else if (u < 0.786 || u >= 1.327 && u < 1.681) {
+        const response = u >= 1;
+        const q2 = response ? ease3(u, 1.327, 1.681) : ease3(u, 0.446, 0.786);
+        const angle = response ? -side : side;
+        const plane = n === 4 && response ? ease3(q2, 0.29, 1) : 0;
+        const high = n === 9 ? 0.98 : n === 3 || n === 8 ? 0.35 : 0;
+        const out = response ? q2 * 0.52 : (1 - q2) * 0.21;
+        frame2(
+          0.398 + angle * (0.406 - 0.616 * q2) - 0.28 * plane,
+          1.558 + high + 0.151 * q2,
+          2.905 + out + high * 0.17,
+          0.38 - 0.56 * plane,
+          1.306 + 0.106 * plane + (n === 2 ? 0.11 : 0),
+          0.741,
+          33 + (n === 2 ? 4 : 0)
+        );
+        roll = 0.023 * angle * (2 * q2 - 1);
+      } else if (u < 1.327) {
+        const listening = u < 1;
+        const lead = listening ? alon : ziv2;
+        const q2 = listening ? ease3(u, 0.786, 1) : ease3(u, 1, 1.327);
+        const reverse = listening ? 1 : -1;
+        lead.neck.getWorldPosition(face3);
+        frame2(
+          reverse * (1.087 + 0.276 * q2),
+          1.813 - 0.179 * q2,
+          2.065 - 0.224 * q2,
+          face3.x - reverse * 0.132,
+          face3.y - 0.09,
+          face3.z,
+          34
+        );
+        roll = -0.028 * reverse * sin4(q2 * PI3);
+      } else {
+        const q2 = ease3(u, 1.681, 1.961);
+        frame2(
+          side * (0.624 - 0.93 * q2),
+          1.85 - 0.368 * q2,
+          3.577 + 0.858 * q2,
+          0.118 - 0.106 * q2,
+          1.257 + 0.061 * q2,
+          0.099,
+          35
+        );
+        roll = side * 0.038 * land2;
+        if (n === 10 && u > 1.847) {
+          const closer = ease3(u, 1.847, 1.958);
+          cam.position.lerp(face3.set(0.349, 1.696, 2.298), closer);
+          cam.lookAt(
+            mix(0.118 - 0.106 * q2, 0.38, closer),
+            mix(1.257 + 0.061 * q2, 1.547, closer),
+            mix(0.099, 0.927, closer)
+          );
+        }
+      }
+      cam.rotateZ(roll + 0.015 * side * hit * cos4(45 * t));
+      cam.updateProjectionMatrix();
+    };
+  }
+
+  // src/ambulance.ts
+  var { PI: PI4, sin: sin5, cos: cos5 } = Math;
+  var ink2 = 1515570;
+  var red2 = 14293041;
+  var ivory2 = 16775402;
+  var gold2 = 16759841;
+  var clamp3 = (x) => Math.max(0, Math.min(1, x));
+  var ease4 = (x) => clamp3(x) ** 2 * (3 - 2 * clamp3(x));
+  var both = [-1, 1];
+  function batchPaintedParts(root) {
+    const joints = [];
+    root.traverse((o) => {
+      if (o instanceof Group) joints.push(o);
+    });
+    for (const joint of joints) {
+      const parts = joint.children.filter(
+        (o) => o instanceof Mesh && !o.children.length && o.material instanceof MeshStandardMaterial && !o.material.map
+      );
+      if (parts.length < 2) continue;
+      const buffers = parts.map((o) => {
+        o.updateMatrix();
+        const geo = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone();
+        geo.applyMatrix4(o.matrix);
+        const count = geo.getAttribute("position").count, colors = new Float32Array(3 * count);
+        for (let i = 0; i < count; i++) o.material.color.toArray(colors, i * 3);
+        geo.setAttribute("color", new BufferAttribute(colors, 3));
+        return geo;
+      });
+      const combined = mergeGeometries(buffers);
+      mesh(
+        joint,
+        combined,
+        new MeshStandardMaterial({ vertexColors: true, roughness: 0.5, metalness: 0.074 })
+      );
+      joint.remove(...parts);
+      buffers.forEach((geo) => geo.dispose());
+    }
+  }
+  function placard(rows, accent) {
+    const cv = document.createElement("canvas");
+    cv.width = 800;
+    cv.height = 386;
+    const c2 = cv.getContext("2d");
+    c2.fillStyle = "#FFF6D9";
+    c2.fillRect(0, 0, 800, 386);
+    c2.strokeStyle = "#AB7554";
+    c2.lineWidth = 6;
+    c2.strokeRect(3, 3, 794, 380);
+    for (let i = 0; i < 730; i++) {
+      c2.fillStyle = i % 2 ? "#72524522" : "#FFFFFF8C";
+      c2.fillRect(i * 611 % 800, i * i * 478.7 % 386, 1 + i % 8, 1 + i % 3);
+    }
+    c2.textAlign = "center";
+    c2.textBaseline = "middle";
+    c2.direction = "rtl";
+    rows.forEach((s, i) => {
+      c2.save();
+      c2.translate(400, i ? 254 : 108);
+      c2.rotate(i ? 0.014 : -0.025);
+      c2.font = "900 " + (i ? 150 : 127) + "px Rubik,Arial";
+      c2.fillStyle = i ? accent : "#231F31";
+      c2.fillText(s, 0, 0, 721);
+      c2.restore();
+    });
+    c2.strokeStyle = accent;
+    c2.lineCap = "round";
+    c2.lineWidth = 11;
+    c2.beginPath();
+    c2.moveTo(134, 346);
+    c2.quadraticCurveTo(286, 323, 678, 348);
+    c2.lineTo(486, 355);
+    c2.stroke();
+    for (const x of [24, 691]) {
+      c2.save();
+      c2.translate(x, 28);
+      c2.rotate(-0.22);
+      c2.fillStyle = "#D5A26091";
+      c2.fillRect(0, -10, 87, 26);
+      c2.restore();
+    }
+    const map = new CanvasTexture(cv);
+    map.colorSpace = SRGBColorSpace;
+    map.anisotropy = 4;
+    return new MeshBasicMaterial({ map, toneMapped: false });
+  }
+  function flare() {
+    const cv = document.createElement("canvas");
+    cv.width = cv.height = 128;
+    const c2 = cv.getContext("2d"), g = c2.createRadialGradient(64, 64, 0, 64, 64, 64);
+    ["#ffffffff", "#ffffffcb", "#ffffff44", "#ffffff17", "#ffffff00"].forEach(
+      (v, i) => g.addColorStop([0, 0.09, 0.27, 0.51, 1][i], v)
+    );
+    c2.fillStyle = g;
+    c2.fillRect(0, 0, 128, 128);
+    return new CanvasTexture(cv);
+  }
+  function vehicle(scene) {
+    const van = group(scene), body = group(van);
+    const white4 = surface(ivory2, 0.11, 0.31), metal3 = surface(11979219, 0.46, 0.24), glass2 = surface(1063252, 0.3, 0.17);
+    const tire = surface(1381146, 0.04, 0.9), wheels = [];
+    const bulb = new MeshBasicMaterial({ color: 16772541, toneMapped: false });
+    const stop = new MeshBasicMaterial({ color: 10227749, toneMapped: false });
+    const beacon = [16323891, 1465087].map((color2) => new MeshBasicMaterial({ color: color2, toneMapped: false }));
+    const halo2 = flare();
+    function light(x, y, z, size, color2) {
+      const sprite = new Sprite(
+        new SpriteMaterial({
+          map: halo2,
+          blending: AdditiveBlending,
+          color: color2,
+          depthWrite: false,
+          transparent: true,
+          toneMapped: false
+        })
+      );
+      body.add(sprite);
+      sprite.position.set(x, y, z);
+      sprite.scale.setScalar(size);
+      return sprite.material;
+    }
+    const bars = [[], []];
+    box(body, 0, 0.47, 0, 1.93, 0.39, 5.14, ink2, 0.12);
+    box(body, 0, 1.61, -0.81, 2.19, 2.32, 3.81, white4, 0.14);
+    box(body, 0, 1.02, 1.71, 2.09, 1.14, 1.92, white4, 0.19);
+    box(body, 0, 1.8, 1.36, 2.03, 1.25, 1.26, white4, 0.11);
+    box(body, 0, 2.4, 1.37, 2.1, 0.16, 1.52, white4, 0.075);
+    box(body, 0, 1.91, 2.14, 1.89, 0.88, 0.083, ink2, 0.038).rotation.x = -0.39;
+    box(body, 0, 1.92, 2.177, 1.8, 0.79, 0.06, glass2, 0.03).rotation.x = -0.39;
+    const windshield = group(body, 0, 1.92, 2.218);
+    windshield.rotation.x = -0.39;
+    const reflection = new MeshBasicMaterial({
+      color: 9617883,
+      transparent: true,
+      opacity: 0.22,
+      depthWrite: false
+    });
+    for (const sign3 of both) {
+      box(windshield, sign3 * 0.5, 0.018, 0, 0.176, 0.749, 2e-3, reflection).rotation.z = -0.407;
+      box(windshield, sign3 * 0.5 + 0.148, 0.018, 0, 0.041, 0.749, 2e-3, reflection).rotation.z = -0.407;
+      rod(body, [sign3 * 0.971, 1.532, 2.311], [sign3 * 0.964, 2.324, 1.988], 0.043, white4);
+      box(body, sign3 * 1.107, 1.719, 0.855, 0.019, 1.277, 0.026, metal3);
+      box(body, sign3 * 1.106, 1.59, -1.144, 0.021, 1.571, 0.022, metal3);
+      box(body, sign3 * 1.123, 1.44, 0.682, 0.034, 0.062, 0.201, ink2, 0.014);
+      box(body, sign3 * 1.11, 0.707, -0.444, 0.036, 0.068, 1.547, metal3);
+      box(body, sign3 * 1.109, 2.553, -1.931, 0.039, 0.079, 0.311, gold2, 0.016);
+    }
+    for (const side of both) rod(body, [0.79 * side, 1.62, 2.35], [0.22 * side, 1.66, 2.33], 0.013, ink2);
+    box(body, 0, 1.41, 2.41, 2.035, 0.15, 0.66, white4, 0.06).rotation.x = 0.15;
+    box(body, 0, 0.56, 2.65, 2.16, 0.32, 0.22, ink2, 0.07);
+    box(body, 0, 0.62, 2.775, 1.95, 0.036, 0.01, metal3);
+    box(body, 0, 0.94, 2.694, 1.16, 0.42, 0.085, ink2, 0.04);
+    for (let j = 0; j < 5; j++) box(body, 0, 0.786 + 0.077 * j, 2.74, 1.085, 0.023, 0.015, metal3);
+    box(body, 0, 0.91, 2.76, 0.18, 0.18, 0.04, red2, 0.016).rotation.z = PI4 / 4;
+    box(body, 0, 1.255, 2.691, 1.43, 0.237, 0.044, lettering("אמבולנס", "#fff9ed", "#db0934", 768, 127));
+    box(body, 0, 2.5, 1.65, 1.85, 0.082, 0.33, ink2, 0.023);
+    box(body, 0, 2.61, 1.65, 1.77, 0.17, 0.29, white4, 0.04);
+    box(body, 0, 2.79, -0.86, 1.27, 0.11, 1.26, metal3, 0.055);
+    for (let i = 0; i < 8; i++) box(body, 0, 2.851, -1.23 + i * 0.106, 1.07, 0.01, 0.046, ink2);
+    const star2 = group(body, 0, 2.786, 0.38);
+    for (let i = 0; i < 3; i++) box(star2, 0, 0, 0, 0.929, 0.02, 0.241, red2).rotation.y = i * PI4 / 3;
+    const tag = lettering("101-33-101", "#ffcc00", "#110d14", 480, 104);
+    for (const d of both) {
+      box(body, 0, 0.586, d * 2.79, 0.68, 0.152, 0.033, tag).rotation.y = d < 0 ? PI4 : 0;
+      const idx = d < 0 ? 0 : 1;
+      box(body, d * 0.56, 2.629, 1.65, 0.674, 0.182, 0.316, beacon[idx], 0.049);
+      for (const z of [1.849, 1.456, -2.777]) {
+        bars[idx].push(light(d * 0.667, 2.635, z, 1.84, idx ? 3248639 : 16719651));
+      }
+      box(body, d * 0.76, 2.62, -2.694, 0.446, 0.169, 0.107, beacon[idx], 0.022);
+      box(body, d * 0.797, 0.95, 2.664, 0.406, 0.255, 0.116, ink2, 0.053);
+      box(body, d * 0.79, 0.981, 2.729, 0.353, 0.138, 0.034, bulb, 0.013);
+      box(body, d * 0.79, 0.85, 2.731, 0.33, 0.049, 0.032, gold2);
+      light(d * 0.79, 0.99, 2.795, 1.05, 16767892).opacity = 0.8;
+      box(body, d * 1.021, 1.923, 1.358, 0.045, 0.78, 1.05, glass2, 0.02);
+      rod(body, [d * 1.04, 1.67, 1.93], [d * 1.267, 1.73, 1.972], 0.039, ink2);
+      box(body, d * 1.263, 1.87, 1.97, 0.176, 0.353, 0.149, ink2, 0.062);
+      box(body, d * 1.262, 1.887, 1.89, 0.132, 0.284, 0.025, metal3, 0.012);
+      box(body, d * 1.049, 1.43, 1.065, 0.046, 0.064, 0.227, ink2, 0.016);
+      box(body, d * 1.05, 1.21, 1.76, 0.012, 0.15, 1.55, red2);
+      box(body, d * 1.1, 1.21, -0.79, 0.018, 0.15, 3.625, red2);
+      box(body, d * 1.1, 1.091, -0.79, 0.018, 0.046, 3.625, gold2);
+      box(body, d * 1.1, 2.47, -0.79, 0.018, 0.083, 3.625, red2);
+      box(body, d * 1.101, 1.796, -1.9, 0.022, 0.866, 1.11, glass2, 0.01);
+      box(
+        body,
+        d * 1.101,
+        2.131,
+        -0.204,
+        1.853,
+        0.37,
+        0.022,
+        lettering("טיפול נמרץ", "#fff9ed", "#dd1435", 768, 161)
+      ).rotation.y = d * PI4 / 2;
+      box(
+        body,
+        d * 1.102,
+        1.653,
+        -0.204,
+        1.57,
+        0.487,
+        0.02,
+        lettering("101", "#fff9ed", "#152642", 576, 185)
+      ).rotation.y = d * PI4 / 2;
+      for (let j = 0; j < 3; j++)
+        box(body, d * 1.132, 1.805, -1.901, 0.029, 0.193, 0.75, red2).rotation.x = j * PI4 / 3;
+      for (let j = 0; j < 8; j++)
+        box(body, d * 1.102, 0.906, -0.88 + j * 0.185, 0.025, 0.118, 0.176, j % 2 ? gold2 : red2);
+      box(body, d * 0.473, 1.581, -2.728, 0.916, 1.809, 0.064, white4, 0.024);
+      box(body, d * 0.473, 2.033, -2.765, 0.778, 0.569, 0.018, glass2, 8e-3);
+      box(body, d * 0.924, 1.131, -2.774, 0.098, 0.625, 0.067, stop, 0.021);
+      for (let k = 0; k < 4; k++)
+        box(body, d * 0.445, 0.809 + k * 0.199, -2.777, 0.8, 0.111, 0.016, k % 2 ? red2 : gold2).rotation.z = d * 0.22;
+      for (const z of [-1.63, 1.768]) {
+        const well = group(body, d * (z < 0 ? 1.092 : 1.04), 0.431, z);
+        mesh(well, new CylinderGeometry(0.491, 0.491, 0.041, 25), ink2).rotation.z = PI4 / 2;
+        const hub = group(van, d * 1.008, 0.43, z);
+        wheels.push(hub);
+        const wheel2 = (r, w, offset2, m) => {
+          const o = cyl(hub, d * offset2, 0, 0, r, w, m, r, 24);
+          o.rotation.z = PI4 / 2;
+        };
+        wheel2(0.43, 0.288, 0, tire);
+        wheel2(0.28, 0.053, 0.137, metal3);
+        wheel2(0.206, 0.028, 0.168, ink2);
+        wheel2(0.115, 0.041, 0.188, metal3);
+        for (let j = 0; j < 6; j++) {
+          const a2 = j * PI4 / 3;
+          box(hub, d * 0.188, 0.179 * cos5(a2), 0.179 * sin5(a2), 0.033, 0.149, 0.055, metal3).rotation.x = a2;
+        }
+      }
+    }
+    box(body, 0, 0.425, -2.693, 2.191, 0.195, 0.22, ink2, 0.045);
+    box(body, 0, 1.703, -2.81, 1.613, 0.207, 0.025, lettering("אמבולנס", "#fff9ed", "#e51b29")).rotation.y = PI4;
+    const shadow = mesh(
+      van,
+      new PlaneGeometry(5.94, 12),
+      new MeshBasicMaterial({
+        color: 328474,
+        map: halo2,
+        transparent: true,
+        opacity: 0.88,
+        depthWrite: false
+      }),
+      0,
+      0.023,
+      0
+    );
+    shadow.rotation.x = -PI4 / 2;
+    shadow.castShadow = false;
+    batchPaintedParts(van);
+    const dust = Array.from({ length: 12 }, () => {
+      const sprite = new Sprite(
+        new SpriteMaterial({
+          map: halo2,
+          color: 14208704,
+          transparent: true,
+          depthWrite: false
+        })
+      );
+      van.add(sprite);
+      return sprite;
+    });
+    const dashboard = group(scene);
+    box(dashboard, 0, 1.366, 1.972, 3.52, 0.245, 0.302, ink2, 0.041);
+    const wheel = mesh(dashboard, new TorusGeometry(0.32, 0.037, 8, 38), ink2, 0.421, 1.39, 1.65);
+    wheel.rotation.x = 0.26;
+    for (const side of both) {
+      rod(dashboard, [0.85 * side, 1.483, 2.11], [0.21 * side, 1.544, 2.104], 0.014, ink2);
+      box(dashboard, side * 0.352, 1.497, 1.899, 0.259, 0.029, 0.132, side > 0 ? beacon[0] : beacon[1], 0.014);
+    }
+    return (t, travel, brake) => {
+      van.visible = t < 9;
+      dashboard.visible = t >= 12.34;
+      dashboard.rotation.z = 0.013 * sin5(t * 37);
+      dust.forEach((p, i) => {
+        const age = clamp3((t - 5.21 - i * 0.126) / 1.36);
+        p.visible = age > 0 && age < 1;
+        p.material.opacity = 0.51 * sin5(PI4 * age);
+        p.scale.setScalar(0.7 + age * 2.671);
+        p.position.set(
+          (i % 2 ? -1 : 1) * (1.16 + 0.376 * age),
+          0.17 + age * 0.89,
+          -1.644 - age * (4.7 - 3.9 * brake)
+        );
+      });
+      const pulse = sin5(t * 17) > 0 ? 0 : 1;
+      bars.forEach((g, i) => {
+        const on = i === pulse;
+        g.forEach((m) => m.opacity = on ? 1 : 0.09);
+        beacon[i].color.set(i ? on ? 7924479 : 1451956 : on ? 16741733 : 11796504);
+      });
+      stop.color.set(brake > 0 ? 16729379 : 9243158);
+      wheels.forEach((w) => w.rotation.x = travel / 0.43);
+      van.position.x = (1 - brake) * 0.143 * sin5(t * 2.6);
+      const shudder = Math.max(0, t - 7);
+      body.position.y = 8e-3 * sin5(t * 42) + 0.016 * sin5(t * 16);
+      body.rotation.z = 0.014 * sin5(t * 3) + 0.017 * brake * sin5(t * 32);
+      body.rotation.x = 0.061 * sin5(PI4 * brake) + 0.041 * Math.exp(-shudder * 5) * sin5(shudder * 23);
+    };
+  }
+  function avenue(scene) {
+    scene.background = new Color(11655913);
+    scene.fog = new FogExp2(16771533, 0.026);
+    const boulevard = group(scene);
+    const cube = new BoxGeometry(), post = new CylinderGeometry(0.5, 0.5, 1, 10), leaf2 = new SphereGeometry(0.5, 6, 4);
+    const batches = /* @__PURE__ */ new Map();
+    const dummy = new Object3D();
+    function add(x, y, z, w, h, d, color2, geo = cube, rz = 0, ry = 0, rx = 0) {
+      let entry = batches.get(geo);
+      if (!entry) {
+        entry = { transforms: [], colors: [] };
+        batches.set(geo, entry);
+      }
+      dummy.position.set(x, y, z);
+      dummy.scale.set(w, h, d);
+      dummy.rotation.set(rx, ry, rz, "YXZ");
+      dummy.updateMatrix();
+      entry.transforms.push(dummy.matrix.clone());
+      entry.colors.push(new Color(color2));
+    }
+    const asphalt = document.createElement("canvas");
+    asphalt.width = asphalt.height = 512;
+    const c2 = asphalt.getContext("2d");
+    c2.fillStyle = "#52505a";
+    c2.fillRect(0, 0, 512, 512);
+    let seed = 89;
+    function random() {
+      seed = Math.imul(1664525, seed) + 1013904223 >>> 0;
+      return seed / 4294967296;
+    }
+    for (let i = 0; i < 2e4; i++) {
+      c2.fillStyle = i % 2 ? "#1F16352B" : "#F8DDBB1E";
+      c2.fillRect(random() * 512, random() * 512, random() * 2 + 1, random() * 2 + 1);
+    }
+    for (let j = 0; j < 4; j++) {
+      c2.fillStyle = "#10081C17";
+      c2.fillRect(59 + j * 126, 0, 20, 512);
+    }
+    const map = new CanvasTexture(asphalt);
+    map.wrapS = map.wrapT = RepeatWrapping;
+    map.repeat.set(2, 32);
+    map.colorSpace = SRGBColorSpace;
+    map.anisotropy = 4;
+    const road = mesh(boulevard, new PlaneGeometry(14, 224), new MeshStandardMaterial({ map }), 0, 0, -34);
+    road.rotation.x = -PI4 / 2;
+    road.castShadow = false;
+    add(-4, 7e-3, -38, 0.09, 0.012, 194, gold2);
+    add(4, 7e-3, -38, 0.09, 0.012, 194, gold2);
+    for (let j = -25; j < 11; j++) add(-1.83, 8e-3, j * 5, 0.15, 0.013, 2.46, ivory2);
+    for (let j = -5; j <= 5; j++) add(j * 0.733, 0.011, 4.05, 0.453, 0.014, 2.49, ivory2);
+    for (const d of both) {
+      add(d * 7.12, 0.035, -34, 4.2, 0.247, 218, 13220003);
+      for (let i = -131; i < 62; i++) {
+        add(d * 5, 0.095, i, 0.262, 0.18, 0.988, i % 2 ? 15279673 : ivory2);
+        if (i % 2 === 0) add(d * 6.942, 0.162, i, 0.021, 9e-3, 1.99, 11180424);
+      }
+      for (let j = -11; j < 5; j++) {
+        const z = 10 * j + (d < 0 ? 1 : 0);
+        const floors = 3 + Math.floor(random() * 4), top = floors * 2.85 + 3;
+        const color2 = [16309946, 14729636, 15520453, 16771277, 15454361][(j + 12) % 5];
+        const awning = [13655874, 298644, 2439522, 16757271][(j + 11) % 4];
+        add(d * 12, top / 2, z, 6.7, top, 9.86, color2);
+        add(d * 12, top, z, 7.22, 0.32, 9.95, ivory2);
+        add(d * 10, top + 0.68, z, 0.76, 1.61, 0.76, ivory2, post, 0, 0, PI4 / 2);
+        add(d * 9.34, top + 0.58, z - 0.17, 0.08, 1.33, 1.69, 2111077, cube, -d * 0.5);
+        add(d * 8.565, 1.44, z, 0.2, 2.65, 8.8, 2639203);
+        for (let i = 0; i < 6; i++) add(d * 8.44, 1.46, z - 4.45 + i * 1.79, 0.07, 2.73, 0.11, 6850967);
+        add(d * 8.119, 2.816, z, 1.32, 0.188, 9.02, awning, cube, d * 0.18);
+        add(d * 7.5, 2.517, z, 0.131, 0.38, 9, awning);
+        for (let f = 0; f < floors; f++) {
+          const y = 4.39 + f * 2.85;
+          for (let k = -2; k <= 2; k++) {
+            const shade = [3625834, 6328479, 3493994, 5339779][Math.floor(random() * 4)];
+            const zz3 = z + k * 1.81;
+            add(d * 8.61, y, zz3, 0.186, 1.79, 1.39, shade);
+            add(d * 8.475, y, zz3, 0.052, 1.79, 0.051, ivory2);
+            if (random() > 0.42) add(d * 8.481, y + 0.542, zz3, 0.092, 0.67, 1.425, 14277054);
+          }
+          const zz2 = z + (j % 2 ? -1.96 : 1.96);
+          add(d * 8.063, y - 0.998, zz2, 1.365, 0.186, 5.71, ivory2);
+          add(d * 7.438, y - 0.504, zz2, 0.117, 0.779, 5.66, color2);
+          add(d * 7.42, y + 0.068, zz2, 0.062, 0.071, 5.67, ink2);
+          add(d * 8.291, y - 0.357, z - (j % 2 ? -3.61 : 3.61), 0.564, 0.605, 0.895, ivory2);
+          if (f % 2 === 0) add(d * 7.666, y + 0.069, zz2 + 0.49, 0.77, 0.622, 1.68, 4686409, leaf2);
+        }
+        if ((j + 12) % 2 === 0) {
+          add(d * 5.456, 3.38, z, 0.145, 6.45, 0.145, 4479593, post);
+          add(d * 4.689, 6.527, z, 1.707, 0.134, 0.19, 4741987);
+          add(d * 3.834, 6.401, z, 0.928, 0.223, 0.41, 2306886);
+          add(d * 3.834, 6.28, z, 0.735, 0.045, 0.32, 16770738);
+        }
+        const zz = z - 2.63, h = 4.1 + random() * 1.55, px2 = d * 6.13;
+        add(px2, h / 2, zz, 0.302, h, 0.302, 9200185, post);
+        for (let m = 0; m < 10; m++) add(px2, 0.46 * m + 0.39, zz, 0.348, 0.097, 0.348, 5849907, post);
+        for (let k = 0; k < 11; k++) {
+          const a2 = k * 2.4, y = h + sin5(k * 6.8) * 0.28, col = [4753477, 3173171, 7906359][k % 3];
+          add(px2 + 0.698 * cos5(a2), y, zz - 0.698 * sin5(a2), 1.987, 0.152, 0.564, col, leaf2, 0.291, a2);
+          add(px2 + 1.706 * cos5(a2), y - 0.29, zz - 1.706 * sin5(a2), 1.62, 0.133, 0.43, col, leaf2, -0.796, a2);
+        }
+        if (Math.abs(j % 2) === 1 && (d === 1 ? j >= -3 : j <= -5 || j >= 1)) {
+          const x = d * 3.78, cz = z + 1;
+          const color3 = [5079427, 12271697, 16759331, 14602702][(j + 13) % 4];
+          add(x, 0.666, cz, 1.688, 0.779, 3.644, color3);
+          add(x, 1.289, cz - 0.1, 1.548, 0.579, 2.17, 2441308);
+          add(x, 1.59, cz - 0.1, 1.619, 0.08, 2.26, color3);
+          for (const k of both)
+            for (const m of both) {
+              add(x + k * 0.783, 0.376, cz + m * 1.135, 0.697, 0.234, 0.697, ink2, post, PI4 / 2);
+              add(x + k * 0.524, 0.807, cz + m * 1.826, 0.431, 0.196, 0.023, m > 0 ? ivory2 : red2);
+            }
+        }
+      }
+    }
+    for (const end2 of [-122, 55]) {
+      for (let j = -3; j <= 3; j++) {
+        const z = end2 + Math.sign(end2) * (5 + random() * 9), x = j * 6.12, h = 8 + random() * 20;
+        add(x, h / 2, z, 5.97, h, 6.08, j % 2 ? 10401210 : 12174004);
+        add(x, h + 0.75, z, 3.67, 1.5, 3.86, 8822173);
+        for (let y = 2; y < h - 1; y += 2.72) {
+          add(x, y, z, 6.01, 1.08, 6.13, 5600138);
+          add(x, y - 0.715, z, 6.27, 0.21, 6.34, ivory2);
+        }
+      }
+    }
+    const streaks = both.map((side) => box(boulevard, side * 1.01, 0.012, -15, 0.184, 8e-3, 13, 2565426));
+    for (const [geo, batch] of batches) {
+      const batched = new InstancedMesh(geo, surface(16777215, 0, 0.86), batch.transforms.length);
+      batch.transforms.forEach((m, i) => {
+        batched.setMatrixAt(i, m);
+        batched.setColorAt(i, batch.colors[i]);
+      });
+      batched.castShadow = true;
+      batched.receiveShadow = true;
+      boulevard.add(batched);
+    }
+    return (remaining) => {
+      boulevard.position.z = remaining;
+      for (const strip of streaks) {
+        strip.visible = remaining < 13;
+        strip.scale.z = Math.max(1e-3, 1 - remaining / 13);
+        strip.position.z = -1.63 - (remaining + 13) / 2;
+      }
+    };
+  }
+  function blockade(scene) {
+    const crowd = group(scene);
+    const lines2 = [
+      ["העם דורש", "שאלון ישלם"],
+      ["לא זזים", "בלי טיפ!"],
+      ["די ליוקר", "המוות!"]
+    ];
+    const actors = ["G21", "G23", "G22", "X02", "G36"].map((id, i) => {
+      const x = [1.692, 0, -1.692, 3.012, -3.035][i];
+      const actor = performer(crowd, id, [16614948, 11870785, 2574208, 9126272, 2332534][i]);
+      const { root, spine, neck } = actor;
+      root.position.set(x, 0, i === 1 ? 3.934 : i < 3 ? 4.16 : 4.56);
+      root.rotation.y = PI4 + x * 0.096;
+      if (i >= 3) return (t) => actor.act(t, "argue", i);
+      const arm = spine.children.find((o) => o !== neck && o instanceof Group && o.position.x > 0.2);
+      const forearm = arm.children.find((o) => o instanceof Group);
+      const board = group(root);
+      box(board, 0, 0.368, 0, 0.043, 1.219, 0.044, 10052401);
+      box(board, 0, 0.829, 0.035, 1.52, 0.752, 0.045, 13014363);
+      const sign3 = mesh(
+        board,
+        new PlaneGeometry(1.516, 0.745),
+        placard(lines2[i], ["#BE0B2D", "#096775", "#BA112A"][i]),
+        0,
+        0.829,
+        0.06
+      );
+      sign3.castShadow = false;
+      const grip = new Vector3();
+      return (t) => {
+        const pulse = sin5(t * 7.53 + i * 1.13);
+        actor.act(t, "argue", i * 0.54);
+        arm.rotation.set(-1.642 + 0.231 * pulse, 0, 0.174);
+        forearm.rotation.set(-1.237 + 0.135 * pulse, 0, -0.132);
+        root.position.y = Math.max(0, pulse * 0.083);
+        grip.set(0, -0.288, 0.011);
+        root.worldToLocal(forearm.localToWorld(grip));
+        board.position.copy(grip);
+        board.rotation.set(-0.05 + 0.052 * sin5(t * 6 + i), -0.05 * x, 0.121 + 0.077 * pulse);
+      };
+    });
+    batchPaintedParts(crowd);
+    return (t, remaining) => {
+      crowd.visible = t >= 5;
+      if (!crowd.visible) return;
+      crowd.position.z = remaining;
+      actors.forEach((f) => f(t));
+    };
+  }
+  function ambulance(scene, cam) {
+    const city2 = avenue(scene), drive = vehicle(scene), protest = blockade(scene);
+    const shot = (eye, aim, fov2, roll = 0) => {
+      cam.position.set(...eye);
+      cam.lookAt(...aim);
+      cam.rotateZ(roll);
+      cam.fov = fov2;
+      cam.updateProjectionMatrix();
+    };
+    return (t) => {
+      const brake = clamp3((t - 5) / 2), remaining = t < 5 ? 13.5 * (6 - t) : 13.5 * (1 - brake) ** 2;
+      city2(remaining);
+      drive(t, 81 - remaining, brake);
+      protest(t, remaining);
+      const rattle = 0.028 * sin5(t * 33), sway = 8e-3 * sin5(t * 11);
+      if (t < 2.72) {
+        const a2 = ease4(t / 2.72);
+        shot(
+          [1.74 + a2 * 3.43, 1.092 + rattle + a2 * 0.81, 7.582 - a2 * 2.09],
+          [0, 1.402, 1.11 - a2 * 0.94],
+          34 + sway * 7,
+          -0.042 + sway
+        );
+      } else if (t < 5) {
+        const a2 = ease4((t - 2.72) / 2.28);
+        shot(
+          [-5.14 + 0.1 * a2, 1.081 + rattle + a2 * 2.766, 3.554 - 6.31 * a2],
+          [0, 1.431, 0.26],
+          41,
+          0.046 - a2 * 0.072
+        );
+      } else if (t < 7.43) {
+        const a2 = ease4((t - 5) / 2.43);
+        shot(
+          [-2.415 - a2 * 0.74, 3.632 + (1 - a2) * 1.517 + rattle, -4.424 - a2 * 0.328],
+          [0.057, 1.169, 2.541 + (1 - a2) * 2.836],
+          43 - a2 * 3,
+          sway
+        );
+      } else if (t < 9) {
+        const a2 = ease4((t - 7.43) / 1.57);
+        shot(
+          [5.227 - 0.153 * a2, 1.34 + 0.901 * a2, -0.22 + 1.933 * a2],
+          [0, 1.451, 2.203],
+          46,
+          -0.023 + a2 * 0.051
+        );
+      } else if (t < 12.34) {
+        const a2 = ease4((t - 9) / 3.34);
+        shot(
+          [1.952 - 3.816 * a2, 1.861 + 0.143 * sin5(t * 2), 0.57 + 0.223 * sin5(a2 * PI4)],
+          [1.856 - 3.276 * a2, 2.002, 4.13],
+          37 + sway * 5,
+          sway
+        );
+      } else {
+        const a2 = ease4((t - 12.34) / 1.66);
+        shot([0.178 - 0.153 * a2, 2.144 + rattle * 0.29, 1.044 - 0.135 * a2], [0, 1.755, 4.099], 64 - 6 * a2, sway);
+      }
+    };
+  }
+
+  // src/hospital.ts
   var { sin: sin6, cos: cos6, PI: PI5 } = Math;
-  var smooth2 = (x) => clamp3(x) ** 2 * (3 - 2 * clamp3(x));
-  var hop = (x) => 4 * clamp3(x) * (1 - clamp3(x));
+  var white3 = 16186619;
+  var steel = 11387860;
+  var navy = 1389128;
+  var teal2 = 431512;
+  var red3 = 15283276;
+  var ramp2 = (t, from, to) => clamp2((t - from) / (to - from));
+  function smooth(t, from, to) {
+    const u = ramp2(t, from, to);
+    return u * u * (3 - 2 * u);
+  }
+  function arc2(t, launch2, duration) {
+    const u = clamp2((t - launch2) / duration);
+    return 4 * u * (1 - u);
+  }
+  function emergencyRoom(scene) {
+    const b2 = new SetBuilder(scene);
+    scene.background = new Color(12052461);
+    scene.fog = new FogExp2(12906480, 0.043);
+    b2.box(-6, -0.078, 0, 28, 0.136, 12, 7377565);
+    for (let j = -29; j < 11; j++)
+      for (let i = -4; i < 7; i++)
+        b2.box(0.68 * j, 0, i * 0.68, 0.676, 0.02, 0.676, (j + i) % 2 ? 12770011 : 12374742, b2.metal);
+    for (const z of [-1.42, 0.97]) {
+      b2.box(-6, 0.012, z, 26, 3e-3, 0.081, teal2);
+      b2.box(-6, 0.012, z + 0.089, 26, 3e-3, 0.023, white3);
+    }
+    b2.box(-6, 1.73, -2.56, 28, 3.47, 0.13, 13295585);
+    b2.box(-6, 0.57, -2.469, 28, 1.14, 0.05, 4426910);
+    for (const y of [0.06, 0.8, 1.14]) b2.box(-6, y, -2.391, 28, 0.083, 0.057, y === 0.8 ? white3 : navy, b2.metal);
+    for (let i = -8; i < 4; i++) {
+      const x = i * 2.24;
+      b2.box(x, 3.27, -2.27, 2.233, 0.176, 0.51, 4551562);
+      b2.box(x, 3.18, -2.18, 2.11, 0.038, 0.235, 11860479, b2.bright);
+      b2.box(x, 3.38, 0, 1.86, 0.091, 0.51, 7838629, b2.metal, 0.04);
+      b2.box(x, 3.322, 0, 1.76, 0.029, 0.445, 15859711, b2.bright);
+    }
+    for (const x of [-19, 6]) {
+      b2.box(x, 1.73, 0, 0.16, 3.48, 9, 10735055);
+      b2.box(x + (x < 0 ? 0.1 : -0.1), 1.1, 0, 0.07, 0.157, 9, teal2);
+    }
+    for (let i = -5; i < 2; i++) {
+      const x = i * 3.18 - 0.22;
+      const open = i === 0;
+      b2.box(x, 1.217, -2.34, 2.04, 2.434, 0.164, navy, b2.metal, 0.024);
+      for (const s of [-1, 1]) {
+        const px2 = x + s * 0.485;
+        b2.box(px2, 1.194, -2.235, 0.956, 2.36, 0.075, open ? teal2 : 7051179, b2.metal, 0.015);
+        b2.box(px2, 1.641, -2.185, 0.732, 0.79, 0.052, steel, b2.metal, 0.046);
+        b2.box(px2, 1.641, -2.147, 0.665, 0.732, 0.023, 1589080, b2.metal, 0.025);
+        for (let j = 0; j < 3; j++) b2.box(px2, 1.51 + j * 0.147, -2.129, 0.658, 0.015, 0.012, 5605269);
+        b2.box(px2, 0.213, -2.186, 0.857, 0.26, 0.016, steel, b2.metal);
+        b2.box(px2, 0.971, -2.166, 0.84, 0.093, 0.05, white3, b2.metal, 0.012);
+        b2.rod([px2 - s * 0.33, 0.839, -2.072], [px2 - s * 0.33, 1.269, -2.072], 0.026, steel);
+        b2.box(x + s * 1.319, 1.59, -2.428, 0.19, 3.18, 0.12, 15400959, b2.metal);
+        b2.box(x + s * 1.317, 1.79, -2.351, 0.04, 2.52, 0.06, 9629439, b2.bright);
+      }
+      b2.box(x, 2.663, -2.297, 2.191, 0.46, 0.21, navy, b2.metal, 0.031);
+      const msg = ["קבלה", "רנטגן", "אורתופדיה", "מיון", "חדר הלם", "טיפול נמרץ", "יציאה"][i + 5];
+      const sign3 = b2.lettering(msg, "#ffffff", i < 0 ? "#006784" : "#c71539", 4.8, 0.7);
+      b2.plane(x, 2.663, -2.183, 2.12, 0.411, sign3);
+      const light = i < 0 ? 260568 : 16726362;
+      b2.box(x, 2.947, -2.289, 0.312, 0.095, 0.143, light, b2.bright, 0.045);
+    }
+    for (const x of [-4.83, 2.335, 4.94]) {
+      b2.box(x, 0.507, -1.979, 0.849, 0.93, 0.55, 3436946, b2.metal, 0.045);
+      b2.box(x, 0.977, -1.959, 0.922, 0.081, 0.628, white3, b2.metal, 0.034);
+      b2.shade(x, -1.971, 1.574, 0.967, 0.015);
+      for (let k = 0; k < 4; k++) {
+        b2.box(x, 0.214 + k * 0.201, -1.683, 0.765, 0.177, 0.041, white3, b2.metal, 0.02);
+        b2.box(x, 0.257 + k * 0.201, -1.648, 0.285, 0.036, 0.044, navy, b2.metal, 0.012);
+      }
+      for (let j = 0; j < 7; j++) {
+        const px2 = x - 0.32 + 0.104 * j, z = -1.934 + 0.082 * sin6(j * 4), top = 1.158 + 0.062 * cos6(j * 2);
+        b2.rod([px2, 1.013, z], [px2, top, z], 0.038, j % 2 ? 2062231 : white3);
+        b2.rod([px2, top, z], [px2, top + 0.036, z], 0.028, j % 2 ? red3 : 4439229);
+      }
+      b2.rod([x - 0.549, 0.033, -1.65], [x - 0.549, 0.818, -1.65], 0.124, 2652337);
+      b2.oval(x - 0.549, 0.828, -1.65, 0.125, 0.168, 0.125, white3);
+      b2.rod([x - 0.549, 0.936, -1.65], [x - 0.549, 1.102, -1.65], 0.034, steel);
+      b2.rod([x - 0.599, 1.084, -1.65], [x - 0.502, 1.084, -1.65], 0.018, red3);
+    }
+    b2.rod([-1.66, 3.78, -1.73], [-1.66, 2.989, -1.73], 0.047, steel);
+    b2.rod([-1.66, 2.99, -1.73], [-1.08, 2.55, -0.94], 0.046, white3);
+    b2.group(
+      -1.077,
+      2.53,
+      -0.94,
+      -0.18,
+      () => {
+        b2.rod([0, 0, -0.072], [0, 0, 0.03], 0.407, white3, b2.metal, 0.362, 32);
+        b2.rod([0, 0, 0.03], [0, 0, 0.048], 0.333, navy, b2.metal, 0.333, 32);
+        for (let i = 0; i < 8; i++) {
+          const r = i ? 0.224 : 0;
+          b2.oval(
+            cos6(i * PI5 * 2 / 7) * r,
+            sin6(i * PI5 * 2 / 7) * r,
+            0.059,
+            0.078,
+            0.078,
+            0.034,
+            14679807,
+            b2.bright
+          );
+        }
+      },
+      0.88
+    );
+    b2.finish();
+    const rim = new PointLight(5566207, 3.2, 5, 1.6);
+    rim.position.set(-0.843, 2.81, -1.05);
+    scene.add(rim);
+  }
+  function telemetry(scene) {
+    const cart = group(scene, 1.51, 0, -0.24);
+    cart.rotation.y = -0.23;
+    const shell = surface(14805468, 0.23, 0.29);
+    for (const k of [-1, 1]) {
+      for (const z of [-0.215, 0.215]) {
+        rod(cart, [0.349 * k, 0.103, z], [0.349 * k, 1.052, z], 0.021, steel);
+        orb(cart, 0.349 * k, 0.09, z, 0.073, 0.073, 0.078, navy);
+      }
+    }
+    box(cart, 0, 0.559, 0, 0.819, 0.74, 0.54, teal2, 0.04);
+    for (let i = 0; i < 3; i++) {
+      box(cart, 0, 0.312 + i * 0.229, 0.28, 0.749, 0.206, 0.036, shell, 0.018);
+      box(cart, 0, 0.347 + i * 0.229, 0.307, 0.239, 0.023, 0.067, navy, 8e-3);
+    }
+    box(cart, 0, 0.967, 0, 0.919, 0.083, 0.614, shell, 0.03);
+    box(cart, 0, 1.461, 0, 1.144, 0.883, 0.358, shell, 0.064);
+    box(cart, 0, 1.483, 0.182, 1.069, 0.782, 0.073, navy, 0.041);
+    for (let i = 0; i < 4; i++)
+      orb(cart, -0.423 + i * 0.135, 1.143, 0.223, 0.047, 0.021, 0.013, [teal2, teal2, red3, 15845959][i]);
+    orb(cart, 0.391, 1.149, 0.22, 0.056, 0.056, 0.031, steel);
+    const canvas2 = document.createElement("canvas");
+    canvas2.width = 720;
+    canvas2.height = 448;
+    const c2 = canvas2.getContext("2d");
+    const map = new CanvasTexture(canvas2);
+    map.colorSpace = SRGBColorSpace;
+    map.generateMipmaps = false;
+    map.minFilter = LinearFilter;
+    const display = mesh(
+      cart,
+      new PlaneGeometry(0.984, 0.606),
+      new MeshBasicMaterial({ map, toneMapped: false }),
+      0,
+      1.52,
+      0.223
+    );
+    display.castShadow = display.receiveShadow = false;
+    let tick3 = -1;
+    return (t) => {
+      const frame2 = Math.floor(t * 24);
+      if (frame2 === tick3) return;
+      tick3 = frame2;
+      const alive2 = t >= 9.65 && t < 12.63;
+      const color2 = alive2 ? "#69ff86" : "#ff505f";
+      c2.fillStyle = "#041121";
+      c2.fillRect(0, 0, 720, 448);
+      c2.fillStyle = "#1c3541";
+      for (let i = 0; i < 720; i += 26) c2.fillRect(i, 0, 1, 448);
+      for (let i = 0; i < 448; i += 26) c2.fillRect(0, i, 720, 1);
+      c2.direction = "rtl";
+      c2.textAlign = "center";
+      c2.textBaseline = "middle";
+      c2.fillStyle = color2;
+      c2.font = "900 78px Rubik, Arial";
+      c2.fillText(alive2 ? "יש דופק" : t > 12.63 ? "שוב?!" : "אין דופק", 225, 78, 425);
+      c2.font = "900 138px Rubik, Arial";
+      c2.fillText(alive2 ? String(126 + Math.round(sin6(t * 6) * 8)) : "0", 567, 112, 266);
+      for (let j = 0; j < 2; j++) {
+        c2.strokeStyle = j ? "#52d9fc" : color2;
+        c2.lineWidth = 9;
+        c2.beginPath();
+        for (let x = 8; x < 701; x += 2) {
+          const u = (x + t * 342) % 178;
+          const peak = alive2 && !j ? Math.max(0, 1 - Math.abs(u - 47) / 15) * 99 - Math.max(0, 1 - Math.abs(u - 71) / 12) * 38 : 0;
+          const wave = alive2 && j ? sin6(x * 0.039 + t * 7) * 26 : 1.4 * sin6(x * 0.135 + t * 21);
+          c2.lineTo(x, 241 + j * 119 - peak - wave);
+        }
+        c2.stroke();
+      }
+      map.needsUpdate = true;
+    };
+  }
+  function gurney(parent) {
+    const bed = group(parent);
+    const chrome2 = surface(12243156, 0.4, 0.21);
+    const frame2 = surface(navy, 0.26, 0.33);
+    const mattress = surface(6411481, 0.01, 0.71);
+    const wheels = [];
+    for (const side of [-1, 1]) {
+      for (const x of [-0.797, 0.797]) {
+        const w = group(bed, x, 0.114, side * 0.295);
+        wheels.push(w);
+        mesh(w, new TorusGeometry(0.081, 0.022, 7, 21), navy);
+        rod(w, [0, 0, -0.027], [0, 0, 0.027], 0.059, chrome2);
+        box(w, 0, 0.037, side * 0.03, 0.017, 0.061, 0.01, red3);
+        rod(bed, [x, 0.116, side * 0.339], [x, 0.247, side * 0.312], 0.022, chrome2);
+      }
+      rod(bed, [-0.932, 0.24, 0.312 * side], [0.932, 0.24, 0.312 * side], 0.036, frame2);
+      for (const direction of [-1, 1]) {
+        rod(
+          bed,
+          [0.712 * direction, 0.25, 0.295 * side],
+          [-0.666 * direction, 0.746, 0.295 * side],
+          0.032,
+          chrome2
+        );
+      }
+      orb(bed, 0, 0.51, 0.31 * side, 0.049, 0.049, 0.046, red3);
+    }
+    box(bed, 0, 0.766, 0, 2.267, 0.118, 0.897, frame2, 0.051);
+    box(bed, 0, 0.854, 0, 2.198, 0.16, 0.807, mattress, 0.064);
+    box(bed, 0, 0.921, 0, 2.17, 0.074, 0.779, white3, 0.035);
+    box(bed, -0.835, 1.006, 0, 0.479, 0.119, 0.625, 10675187, 0.057);
+    for (const side of [-1, 1]) {
+      const z = side * 0.413;
+      rod(bed, [-0.643, 0.953, z], [0.74, 0.953, z], 0.027, chrome2);
+      for (let j = 0; j < 5; j++)
+        rod(bed, [-0.605 + j * 0.327, 0.79, z], [-0.605 + j * 0.327, 0.949, z], 0.015, chrome2);
+      box(bed, 0.097, 0.944, z, 0.668, 0.069, 0.061, red3, 0.025);
+      rod(bed, [-1.062, 0.764, side * 0.307], [-1.128, 1.114, side * 0.307], 0.028, chrome2);
+    }
+    rod(bed, [-1.128, 1.114, -0.342], [-1.128, 1.114, 0.342], 0.031, teal2);
+    const torso = group(bed, 0.04, 1.087, 0);
+    const face3 = head(torso, "02");
+    face3.position.set(-0.757, 0.193, 0.017);
+    face3.rotation.z = 0.98;
+    const shirt = surface(8047073, 0.01, 0.67);
+    orb(torso, -0.32, 0.053, 0, 0.427, 0.187, 0.274, shirt);
+    for (let i = 0; i < 6; i++) {
+      const x = -0.598 + i * 0.089;
+      orb(torso, x, 0.044, 0, 0.112, 0.169 + 0.023 * sin6(i * 0.742), 0.249, i === 0 ? white3 : shirt);
+    }
+    const arms = [-1, 1].map((side) => {
+      const a2 = group(torso, -0.529, 0.087, 0.249 * side);
+      rod(a2, [0, 0, 0], [0.277, 0, 0], 0.086, shirt, 0.069);
+      const elbow = group(a2, 0.273, 0, 0);
+      orb(elbow, 0, 0, 0, 0.069, 0.065, 0.065, shirt);
+      rod(elbow, [0, 0, 0], [0.241, 0, 0], 0.061, 14194025, 0.046);
+      rod(elbow, [0.192, 0, 0], [0.223, 0, 0], 0.052, white3);
+      orb(elbow, 0.274, 0, 0, 0.09, 0.048, 0.063, 14194025);
+      orb(elbow, 0.255, 0.042, side * 0.032, 0.043, 0.024, 0.023, 14194025);
+      return { a: a2, elbow, side };
+    });
+    const blanket = group(bed, 1e-3, 1.059, 0);
+    const cover = surface(2196376, 0.01, 0.75);
+    box(blanket, 0.459, 0.014, 0, 0.941, 0.252, 0.649, cover, 0.122);
+    for (let i = 0; i < 8; i++) {
+      const fold = orb(blanket, 0.042 + i * 0.111, 0.043, 0, 0.153, 0.124 + 0.027 * cos6(i * 2), 0.336, cover);
+      fold.rotation.y = 0.114 * sin6(i * 1.912);
+    }
+    box(blanket, 0.063, 0.051, 0, 0.137, 0.239, 0.699, 10937060, 0.042);
+    const slippers = [-1, 1].map((side) => {
+      const toe = group(blanket, 0.937, 0, 0.134 * side);
+      box(toe, 0, 0.087, 0, 0.131, 0.297, 0.143, white3, 0.059);
+      box(toe, 0.069, 0.095, 0, 0.031, 0.286, 0.142, red3, 0.014);
+      return toe;
+    });
+    const pivot = new Group();
+    pivot.position.set(-1.109, 0.79, -0.361);
+    bed.add(pivot);
+    rod(pivot, [0, 0, 0], [0, 1.338, 0], 0.013, chrome2);
+    rod(pivot, [-0.143, 1.338, 0], [0.143, 1.338, 0], 0.014, chrome2);
+    const drip = group(pivot, -0.115, 1.342, 0);
+    rod(drip, [0, 0, 0], [0, -0.078, 0], 8e-3, chrome2);
+    box(drip, 0, -0.214, 0, 0.159, 0.283, 0.08, 13564159, 0.036);
+    box(drip, 0, -0.26, 8e-3, 0.148, 0.167, 0.08, 3783125, 0.023);
+    box(drip, 0, -0.18, 0.051, 0.109, 0.037, 0.012, white3);
+    rod(drip, [0, -0.349, 0], [0, -0.432, 0], 0.013, teal2);
+    return (t, travel, rush, shock) => {
+      const sit = smooth(t, 9.65, 10.04) - smooth(t, 12.66, 13.04);
+      const bounce = arc2(t, 9.65, 0.58);
+      const thud = arc2(t, 13.04, 0.18) * 0.145 + arc2(t, 13.22, 0.16) * 0.044;
+      wheels.forEach((w) => w.rotation.z = -travel / 0.106);
+      bed.position.y = 0.012 * rush * cos6(t * 19) - 0.061 * arc2(t, 12.974, 0.167) + 0.018 * thud;
+      bed.rotation.z = rush * sin6(t * 12) * 0.015 - 0.036 * arc2(t, 3.57, 0.48);
+      torso.rotation.z = -1.39 * sit - 0.316 * bounce - thud - 0.097 * shock;
+      torso.position.y = 1.087 + 0.271 * bounce + 0.064 * shock + 0.048 * thud;
+      face3.rotation.x = -0.48 + 0.39 * sit;
+      face3.rotation.y = 0.081 * sin6(t * 6);
+      face3.position.y = 0.18 + 0.035 * sit * sin6(t * 12) + 0.033 * shock;
+      arms.forEach(({ a: a2, elbow, side }) => {
+        a2.rotation.z = 0.122 + sit * 1.255 + shock * 0.66 + bounce * 0.16 + 0.11 * sin6(t * 11) * sit;
+        a2.rotation.y = -side * (0.031 + sit * 0.553);
+        elbow.rotation.z = 0.115 + sit * (0.33 + 0.213 * side * cos6(8 * t)) + 0.4 * shock;
+      });
+      blanket.position.y = 1.059 + 0.235 * bounce + 0.049 * shock;
+      blanket.rotation.z = -0.25 * bounce - 0.051 * shock;
+      slippers.forEach(
+        (foot, i) => foot.rotation.z = -0.035 + 0.35 * shock + 0.13 * rush * sin6(14 * t + i) + 0.42 * bounce
+      );
+      drip.rotation.z = -0.29 * rush + 0.23 * arc2(t, 3.58, 0.83) + 0.089 * sin6(t * 9) * (rush + bounce + shock);
+      pivot.rotation.z = 0.032 * sin6(t * 9) * rush;
+    };
+  }
+  function defibrillator(scene, doctor) {
+    const arms = doctor.spine.children.filter((n) => n instanceof Group && n !== doctor.neck);
+    const cable = new InstancedMesh(new CylinderGeometry(8e-3, 8e-3, 1, 6), surface(1321529), 48);
+    cable.frustumCulled = false;
+    scene.add(cable);
+    const matrix = new Matrix4(), axis = new Vector3(0, 1, 0), q2 = new Quaternion();
+    const last = new Vector3(), next = new Vector3(), step = new Vector3(), basis = new Vector3();
+    const pads = arms.map((joint, i) => {
+      const elbow = joint.children.find((n) => n instanceof Group);
+      const pad2 = group(elbow, 0, -0.299, 0);
+      const color2 = i ? 15087692 : 16757033;
+      box(pad2, 0, -0.087, 0, 0.164, 0.064, 0.214, color2, 0.019);
+      box(pad2, 0, -0.124, 0, 0.155, 0.024, 0.201, 9346472, 0.01);
+      for (const end2 of [-1, 1]) box(pad2, 0, -0.011, 0.081 * end2, 0.04, 0.097, 0.041, navy);
+      rod(pad2, [0, 0.024, -0.083], [0, 0.024, 0.083], 0.023, color2);
+      return { joint, elbow, pad: pad2 };
+    });
+    const flash = new PointLight(7334655, 0, 1.971);
+    flash.position.set(-0.312, 1.51, 0.295);
+    scene.add(flash);
+    const sparks = new InstancedMesh(
+      new BoxGeometry(0.017, 0.091, 0.015),
+      new MeshBasicMaterial({ color: 9236479 }),
+      32
+    );
+    sparks.frustumCulled = false;
+    scene.add(sparks);
+    return (t, shock) => {
+      const grab = smooth(t, 5.02, 5.67) - smooth(t, 8.044, 8.6);
+      flash.intensity = 1.79 * shock;
+      sparks.visible = shock > 0;
+      if (shock) {
+        const dt = t < 7 ? t - 6.13 : t - 7.54;
+        for (let i = 0; i < 32; i++) {
+          const a2 = i * 2.4, r = (0.12 + dt * 1.26) * (1 + 0.35 * cos6(i * 7));
+          matrix.makeRotationZ(a2 - PI5 / 2).setPosition(-0.262 + r * cos6(a2), 1.345 + r * sin6(a2) - 1.8 * dt * dt, 0.153 + dt * (i % 7) * 0.087);
+          sparks.setMatrixAt(i, matrix);
+        }
+        sparks.instanceMatrix.needsUpdate = true;
+      }
+      cable.visible = grab > 1e-3;
+      pads.forEach(({ joint, elbow, pad: pad2 }, i) => {
+        pad2.visible = cable.visible;
+        if (!cable.visible) return;
+        joint.rotation.set(-1.187 - (1 - grab) * 0.66 - 0.18 * shock, 0, i ? -0.267 : 0.267);
+        elbow.rotation.set(-0.807 - (1 - grab) * 0.52 - 0.075 * shock, 0, 0);
+        pad2.rotation.set(1.994 + (1 - grab) * 1.18 + 0.255 * shock, 0, i ? 0.267 : -0.267);
+        const pos = pad2.getWorldPosition(basis);
+        last.copy(pos);
+        for (let j = 1; j <= 24; j++) {
+          const s = j / 24;
+          next.set(
+            pos.x + (1.418 - pos.x) * s,
+            pos.y + (1.021 - pos.y) * s - 0.33 * sin6(PI5 * s) + 0.011 * sin6(j + t * 7),
+            pos.z + (-0.23 - pos.z) * s - 0.28 * sin6(PI5 * s) + i * 0.052
+          );
+          step.subVectors(next, last);
+          const len = step.length();
+          q2.setFromUnitVectors(axis, step.normalize());
+          matrix.makeRotationFromQuaternion(q2).scale(step.set(1, len + 3e-3, 1)).setPosition(last.lerp(next, 0.5));
+          cable.setMatrixAt(i * 24 + j - 1, matrix);
+          last.copy(next);
+        }
+      });
+      cable.instanceMatrix.needsUpdate = true;
+    };
+  }
+  function hospital(scene, cam) {
+    emergencyRoom(scene);
+    const ecg = telemetry(scene);
+    const rolling = group(scene);
+    const patient = gurney(rolling);
+    const doctor = performer(scene, "G22", 1152139, "doctor");
+    const porter = performer(rolling, "X01", 2589866, "doctor");
+    const sister = performer(scene, "G18", 2118027, "doctor");
+    const nurse = performer(rolling, "X02", 13119346, "doctor");
+    for (const medic of [doctor, porter, sister, nurse]) {
+      orb(medic.neck, 0, 0.292, 0, 0.24, 0.082, 0.238, 4497048);
+    }
+    const ziv2 = performer(scene, "Z01", 3483989, "suit");
+    const shockKit = defibrillator(scene, doctor);
+    const grips = porter.spine.children.filter((n) => n instanceof Group && n !== porter.neck);
+    const pendant = group(doctor.spine, 0, 0.401, 0.17);
+    for (const s of [-1, 1]) rod(pendant, [0.13 * s, 0.063, 0], [0, -0.14, 0], 0.011, navy);
+    rod(pendant, [0, -0.13, 0], [0, -0.13, 0.023], 0.041, steel);
+    const kick = new PointLight(16728419, 1, 3, 1.4);
+    kick.position.set(0.853, 2.3, -1.7);
+    scene.add(kick);
+    function view2(from, to, fov2, roll = 0) {
+      cam.position.set(...from);
+      cam.lookAt(...to);
+      cam.rotateZ(roll);
+      cam.fov = fov2;
+      cam.updateProjectionMatrix();
+    }
+    return (seconds2) => {
+      const t = clamp2(seconds2 / 16) * 16;
+      const brake = ramp2(t, 3.22, 3.93);
+      const x = -11.44 + 3.2 * Math.min(t, 3.22) + 2.272 * (brake - 0.5 * brake ** 2) + 0.047 * arc2(t, 3.89, 0.35);
+      const rush = 1 - smooth(t, 3.22, 3.93);
+      const shock = arc2(t, 6.13, 0.271) + arc2(t, 7.54, 0.281);
+      const revived = t >= 9.65 && t < 12.63;
+      const panic = arc2(t, 9.69, 0.58) + arc2(t, 12.86, 0.62);
+      const retreat = smooth(t, 7.88, 8.96) - smooth(t, 13.27, 14.27);
+      const clear = smooth(t, 3.72, 4.92);
+      rolling.position.x = x;
+      patient(t, x, rush, shock);
+      ecg(t);
+      kick.intensity = 0.46 + 0.79 * (0.5 + 0.5 * sin6(t * 8)) + 1.14 * panic;
+      porter.root.position.set(-1.581 - 1.036 * clear, 0, -0.42 * clear);
+      porter.root.rotation.y = 1.57 - 0.75 * clear;
+      porter.act(t * (rush ? 2.36 : 1), rush ? "walk" : revived ? "dance" : "shock", 1.14);
+      if (rush > 0.01 || t < 4.16) {
+        porter.spine.rotation.x = 0.19;
+        grips.forEach((a2) => {
+          const elbow = a2.children.find((n) => n instanceof Group);
+          a2.rotation.set(-0.78, 0, 0);
+          elbow.rotation.x = -0.54;
+        });
+      }
+      nurse.root.position.set(0.716 + 0.123 * sin6(t * 3) * rush + 0.094 * retreat, 0, -0.671 - 0.43 * clear);
+      nurse.root.rotation.y = -0.38 + 1.63 * rush;
+      nurse.act(t * (rush ? 2.04 : 1), rush ? "walk" : revived ? "dance" : t > 4 ? "shock" : "stand", 2.8);
+      doctor.root.position.set(-0.263 - 0.231 * retreat, 0.158 * panic, -0.531 - 0.637 * retreat);
+      doctor.root.rotation.y = 0.088 * sin6(4 * t) * (t < 5 ? 1 : 0);
+      doctor.act(t, revived ? "shock" : t < 3.9 ? "wave" : t < 5 ? "argue" : t < 8.33 ? "stand" : "cry", 0.46);
+      if (t >= 8.55) doctor.neck.rotation.x = -0.157 + 0.074 * sin6(8 * t);
+      if (t >= 4 && t < 8.55) {
+        doctor.spine.rotation.y = t < 5.08 ? 0.5 * (1 - smooth(t, 4.53, 5.06)) : 0;
+        doctor.neck.rotation.x = 0.119 + 0.08 * sin6(12 * t);
+        doctor.spine.position.y = 0.926 + 0.029 * sin6(t * 7);
+      }
+      sister.root.position.set(2.359 + 0.17 * sin6(t * 3), 0.056 * panic, -0.5);
+      sister.root.rotation.y = -0.72;
+      sister.act(t, t < 4 ? "stand" : t < 6 ? "argue" : revived ? "wave" : "shock", 0.872);
+      const enter = smooth(t, 7.752, 8.943);
+      ziv2.root.visible = enter > 0;
+      ziv2.root.position.set(-3.364 + 2.012 * enter, 0.127 * panic, 0.09);
+      ziv2.root.rotation.y = 0.65;
+      ziv2.act(
+        t,
+        t < 8.79 ? "walk" : t < 9.66 ? "argue" : t < 11.98 ? "dance" : t < 12.81 ? "argue" : "shock",
+        0.02
+      );
+      shockKit(t, shock);
+      if (t < 1.82) {
+        view2(
+          [x + 2.18 - 0.29 * t, 1.338 + 0.043 * sin6(13 * t), 2.621 + 0.49 * t],
+          [x - 0.227, 1.047, 0],
+          38,
+          -0.06 + 0.024 * sin6(9 * t)
+        );
+      } else if (t < 4.08) {
+        const u = smooth(t, 1.82, 4.08);
+        view2(
+          [x - 1.36 + 1.67 * u, 1.518 + 0.58 * u, 2.49 + 1.613 * u],
+          [x - 0.516 + 0.39 * u, 1.203 - 0.144 * u, 0],
+          37,
+          0.032 * (1 - u)
+        );
+      } else if (t < 5.43) {
+        const u = smooth(t, 4.08, 5.43);
+        view2(
+          [1.505 - 0.044 * u, 1.61, 0.954 + 0.384 * (1 - u)],
+          [1.74 - 0.21 * u, 1.407, -0.155],
+          43,
+          0.033 * sin6(u * PI5)
+        );
+      } else if (t < 8.61) {
+        const p = (t - 5.43) / 3.18;
+        view2(
+          [-0.19 - 1.29 * p, 1.979 + 0.119 * sin6(t * 2), 2.58 + 0.252 * cos6(3 * p)],
+          [-0.23, 1.249, 0],
+          33 + 4 * shock,
+          0.046 * shock * sin6(32 * t)
+        );
+      } else if (t < 9.65) {
+        view2([-1.625, 1.54, 2.461 - 0.417 * (t - 8.61)], [-1.037, 1.332, 0.042], 35);
+      } else if (t < 12.62) {
+        const p = smooth(t, 9.65, 9.935), hold2 = ramp2(t, 10.11, 12.62);
+        view2(
+          [0.286 - 0.816 * hold2, 1.74 + 0.21 * p, 2.225 + 1.752 * p - 0.624 * hold2],
+          [-0.511 + 0.199 * p, 1.182 + 0.241 * p + 0.189 * arc2(t, 9.65, 0.58), 0],
+          36,
+          0.053 * panic
+        );
+      } else {
+        const fall = smooth(t, 12.64, 13.22), pull = smooth(t, 13.42, 15.98);
+        view2(
+          [0.739 + 0.583 * pull, 1.916 + 0.347 * pull, 3.181 + 1.453 * pull],
+          [-0.235 - 0.109 * fall + 0.47 * pull, 1.417 - 0.324 * fall, 0],
+          38,
+          -0.036 * panic
+        );
+      }
+    };
+  }
+
+  // src/props.ts
+  var { sin: sin7, cos: cos7, PI: PI6 } = Math;
+  var smooth2 = (x) => clamp2(x) ** 2 * (3 - 2 * clamp2(x));
+  var hop = (x) => 4 * clamp2(x) * (1 - clamp2(x));
   function flyingBurekas(scene, people) {
-    const pastry = group(scene);
+    const pastry3 = group(scene);
     for (let k = 0; k < 7; k++) {
       const radius = 0.237 - 3e-3 * k;
-      const layer = cyl(pastry, 0, 0.017 * k, 0, radius, 0.019, k % 2 ? 11686929 : 16760389, radius - 0.013, 3);
-      layer.rotation.y = PI5 / 2;
+      const layer = cyl(pastry3, 0, 0.017 * k, 0, radius, 0.019, k % 2 ? 11686929 : 16760389, radius - 0.013, 3);
+      layer.rotation.y = PI6 / 2;
     }
     for (let j = 0; j < 26; j++) {
       const a2 = j * 2.4, f = 0.096 * Math.sqrt(j / 26);
-      orb(pastry, cos6(a2) * f, 0.117, sin6(a2) * f, 0.013, 6e-3, 9e-3, 16772788).rotation.y = a2;
+      orb(pastry3, cos7(a2) * f, 0.117, sin7(a2) * f, 0.013, 6e-3, 9e-3, 16772788).rotation.y = a2;
     }
     const crumbs = new InstancedMesh(new DodecahedronGeometry(0.016), new MeshStandardMaterial(), 76);
     scene.add(crumbs);
@@ -45104,7 +44572,7 @@ void main() {
     for (let k = 0; k < 76; k++)
       crumbs.setColorAt(k, new Color([16763984, 15963935, 16772016, 14243358][k % 4]));
     return (r) => {
-      pastry.visible = r > 0;
+      pastry3.visible = r > 0;
       crumbs.visible = r > 0.55 && r < 2.28;
       if (!r) return 0;
       const pickup = smooth2(r / 0.51), fling = smooth2((r - 0.72) / 0.67);
@@ -45112,30 +44580,30 @@ void main() {
       const bounce = hop((r - 1.39) / 0.28);
       const host = people[0], ziv2 = people[1];
       const zoom = smooth2(r / 0.37) * (1 - smooth2((r - 2.74) / 0.71));
-      host.spine.rotation.x = 0.3 * burst * (1 + 0.74 * sin6(r * 23));
-      host.neck.rotation.z = 0.25 * sin6(r * 25) * burst;
-      host.root.rotation.z = burst * 0.108 * sin6(r * 29);
+      host.spine.rotation.x = 0.3 * burst * (1 + 0.74 * sin7(r * 23));
+      host.neck.rotation.z = 0.25 * sin7(r * 25) * burst;
+      host.root.rotation.z = burst * 0.108 * sin7(r * 29);
       ziv2.spine.rotation.z = -0.17 * hop((r - 0.43) / 0.8) + 0.22 * hop((r - 1.36) / 0.44);
-      ziv2.neck.rotation.z = 0.13 * sin6(r * 24) * bounce;
-      pastry.position.set(
+      ziv2.neck.rotation.z = 0.13 * sin7(r * 24) * bounce;
+      pastry3.position.set(
         -1.466 - 0.376 * pickup + 0.923 * fling,
         1.045 + 0.43 * pickup + 0.29 * hop(pickup) + 0.446 * fling + 0.404 * hop(fling) + 0.092 * bounce,
         0.72 - 1.26 * pickup - 0.366 * fling
       );
-      pastry.rotation.set(
-        -pickup * 0.83 * (1 - fling) + PI5 * 2 * fling,
-        0.52 + PI5 * 2 * fling,
+      pastry3.rotation.set(
+        -pickup * 0.83 * (1 - fling) + PI6 * 2 * fling,
+        0.52 + PI6 * 2 * fling,
         0.61 * burst + 0.29 * bounce
       );
       if (fling === 1) {
-        pastry.position.y = ziv2.spine.position.y + 0.988 + 0.09 * bounce;
-        pastry.position.x += 0.038 * sin6(r * 3);
+        pastry3.position.y = ziv2.spine.position.y + 0.988 + 0.09 * bounce;
+        pastry3.position.x += 0.038 * sin7(r * 3);
       }
       if (crumbs.visible) {
         for (let j = 0; j < 76; j++) {
           const dt = Math.max(0, r - 0.56 - j % 14 * 0.021), angle = j * 2.413;
-          const x = -1.846 + dt * (0.79 + cos6(angle) * 1.45), y = 1.49 + (1.05 + 1.86 * (j % 7) / 7) * dt - 3.94 * dt * dt;
-          const z = -0.537 + dt * (1.99 + 1.44 * sin6(angle));
+          const x = -1.846 + dt * (0.79 + cos7(angle) * 1.45), y = 1.49 + (1.05 + 1.86 * (j % 7) / 7) * dt - 3.94 * dt * dt;
+          const z = -0.537 + dt * (1.99 + 1.44 * sin7(angle));
           const k = dt === 0 || y < 0.81 ? 1e-3 : 0.74 + j % 5 * 0.22;
           crumbs.setMatrixAt(
             j,
@@ -45150,22 +44618,22 @@ void main() {
   function roomGag(scene, n, people) {
     const prop = group(scene);
     if (n === 2) {
-      box2(prop, 0, 0, 0, 0.26, 0.46, 0.042, 1315872, 0.027);
-      box2(prop, 0, -0.012, 0.022, 0.239, 0.403, 8e-3, 7403410);
-      box2(prop, 0, 0.056, 0.027, 0.222, 0.073, 6e-3, lettering("הועבר", "#166339", "#fff9e9", 350, 110));
-      for (let j = 0; j < 3; j++) box2(prop, 0, -0.037 - j * 0.039, 0.028, 0.161, 0.012, 5e-3, 1467193);
+      box(prop, 0, 0, 0, 0.26, 0.46, 0.042, 1315872, 0.027);
+      box(prop, 0, -0.012, 0.022, 0.239, 0.403, 8e-3, 7403410);
+      box(prop, 0, 0.056, 0.027, 0.222, 0.073, 6e-3, lettering("הועבר", "#166339", "#fff9e9", 350, 110));
+      for (let j = 0; j < 3; j++) box(prop, 0, -0.037 - j * 0.039, 0.028, 0.161, 0.012, 5e-3, 1467193);
       const messages = Array.from(
         { length: 7 },
-        () => box2(scene, 0, 0, 0, 0.408, 0.141, 0.034, lettering("נשלח ✓✓", "#3c9341", "#ffffff", 360, 127))
+        () => box(scene, 0, 0, 0, 0.408, 0.141, 0.034, lettering("נשלח ✓✓", "#3c9341", "#ffffff", 360, 127))
       );
       return (t, r) => {
         const x = Math.sin(t * 2.7);
-        prop.position.set(-1.743 + x * 0.16, 1.03 + 0.065 * cos6(t * 6), 0.447);
+        prop.position.set(-1.743 + x * 0.16, 1.03 + 0.065 * cos7(t * 6), 0.447);
         prop.rotation.z = 0.36 * x;
         messages.forEach((m, j) => {
           const u = (t * 0.88 + j * 0.379) % 1;
           m.position.set(j % 2 ? 1.72 : -1.81, 0.36 + 1.64 * u, 0.17);
-          m.rotation.z = sin6(j + t * 3) * 0.25;
+          m.rotation.z = sin7(j + t * 3) * 0.25;
           m.scale.setScalar((r ? 1.25 : 0.86) * hop(u));
           m.visible = u < 0.73 || u > 0.944;
         });
@@ -45180,27 +44648,27 @@ void main() {
       rod(prop, [-0.024, 0.065, 0], [0.024, 0.065, 0], 0.013, 2431777);
       orb(prop, 0, -7e-3, 0.055, 0.074, 0.108, 0.108, 15830628);
       return (t, r) => {
-        const side = sin6(2 * t) > 0 ? 1 : -1;
+        const side = sin7(2 * t) > 0 ? 1 : -1;
         const w = hop(t * 0.63 % 1);
         prop.position.set(side * 1.664, 0.95 + 0.47 * w, 0.276);
-        prop.rotation.z = sin6(t * 9) * 0.28;
+        prop.rotation.z = sin7(t * 9) * 0.28;
         prop.scale.setScalar(1.12 + 0.3 * hop(r / 0.48));
-        people[side === 1 ? 1 : 0].neck.rotation.z = 0.27 * sin6(t * 6);
+        people[side === 1 ? 1 : 0].neck.rotation.z = 0.27 * sin7(t * 6);
       };
     }
     if (n === 5) {
       cyl(prop, 0, 0, 0, 0.263, 0.085, 9121057);
       cyl(prop, 0, 0.109, 0, 0.059, 0.15, 6763033);
       orb(prop, 0, 0.224, 0, 0.107, 0.13, 0.112, 10242086);
-      box2(prop, 0, 0, 0.246, 0.488, 0.145, 0.028, lettering("די כבר!", "#b7112c", "#ffffff", 420, 120));
+      box(prop, 0, 0, 0.246, 0.488, 0.145, 0.028, lettering("די כבר!", "#b7112c", "#ffffff", 420, 120));
       const papers = Array.from(
         { length: 18 },
-        (_, j) => box2(scene, 0, 0, 0, 0.17, 0.226, 5e-3, j % 3 ? 16775919 : 16767578)
+        (_, j) => box(scene, 0, 0, 0, 0.17, 0.226, 5e-3, j % 3 ? 16775919 : 16767578)
       );
       return (t, r, stop) => {
         prop.visible = !!stop;
-        prop.position.set(0, 1.795 + 0.048 * Math.abs(sin6(t * 13)), 0.273);
-        prop.rotation.z = sin6(t * 14) * 0.086;
+        prop.position.set(0, 1.795 + 0.048 * Math.abs(sin7(t * 13)), 0.273);
+        prop.rotation.z = sin7(t * 14) * 0.086;
         papers.forEach((o, j) => {
           const f = (t * (0.82 + j % 4 * 0.08) + j * 0.367) % 1;
           o.visible = !!stop || r > 0;
@@ -45215,39 +44683,39 @@ void main() {
     }
     orb(prop, 0, 0, 0, 0.107, 0.244, 0.032, 15488379);
     orb(prop, 0, 0, 0.021, 0.094, 0.23, 0.023, 16701615);
-    for (const sign2 of [-1, 1]) rod(prop, [0.079 * sign2, 5e-3, 0.049], [0, 0.11, 0.067], 0.018, 9118590);
+    for (const sign3 of [-1, 1]) rod(prop, [0.079 * sign3, 5e-3, 0.049], [0, 0.11, 0.067], 0.018, 9118590);
     return (t) => {
       const f = t * 0.598 % 1;
-      prop.position.set(2.16 * cos6(f * PI5), 1.038 + hop(f) * 0.94, 0.27);
+      prop.position.set(2.16 * cos7(f * PI6), 1.038 + hop(f) * 0.94, 0.27);
       prop.rotation.z = t * 11;
       people.forEach((q2, j) => {
         q2.spine.rotation.x = 0.83 * hop(((j === 0 ? 1 - f : f) - 0.035) / 0.226);
-        q2.neck.rotation.z = 0.29 * sin6(t * 5);
+        q2.neck.rotation.z = 0.29 * sin7(t * 5);
       });
     };
   }
   function expressCart(scene) {
     const cart = group(scene);
     for (const side of [-1, 1]) {
-      box2(cart, 0, 0.273, side * 0.182, 0.75, 0.042, 0.036, 11385787);
-      box2(cart, 0, 0.666, side * 0.182, 0.812, 0.038, 0.044, 12856855);
-      for (let j = -4; j <= 4; j++) box2(cart, j * 0.091, 0.481, side * 0.182, 0.014, 0.396, 0.014, 11978433);
+      box(cart, 0, 0.273, side * 0.182, 0.75, 0.042, 0.036, 11385787);
+      box(cart, 0, 0.666, side * 0.182, 0.812, 0.038, 0.044, 12856855);
+      for (let j = -4; j <= 4; j++) box(cart, j * 0.091, 0.481, side * 0.182, 0.014, 0.396, 0.014, 11978433);
       for (const s of [-1, 1]) {
-        cyl(cart, s * 0.29, 0.103, 0.165 * side, 0.101, 0.047, 2433332).rotation.x = PI5 / 2;
+        cyl(cart, s * 0.29, 0.103, 0.165 * side, 0.101, 0.047, 2433332).rotation.x = PI6 / 2;
         rod(cart, [s * 0.29, 0.12, 0.165 * side], [s * 0.29, 0.3, 0.165 * side], 0.024, 10399660);
       }
     }
-    box2(cart, 0, 0.297, 0, 0.79, 0.046, 0.394, 10399660);
+    box(cart, 0, 0.297, 0, 0.79, 0.046, 0.394, 10399660);
     for (let k = 0; k < 5; k++) {
       const x = (k % 3 - 1) * 0.194, y = 0.473 + Math.floor(k / 3) * 0.222;
       cyl(cart, x, y, 0, 0.107, 0.275, 16772824);
       cyl(cart, x, y + 0.14, 0, 0.044, 8e-3, 11048570);
     }
-    box2(cart, 0, 0.48, 0.19, 0.596, 0.197, 0.027, lettering("אחד לנפטר", "#bc2439", "#fff9d0", 480, 150));
+    box(cart, 0, 0.48, 0.19, 0.596, 0.197, 0.027, lettering("אחד לנפטר", "#bc2439", "#fff9d0", 480, 150));
     return (t, j) => {
       const f = (t * 0.617 + j * 0.39) % 1;
-      cart.position.set((j % 2 ? -1 : 1) * (f * 4.28 - 2.14), 0.127 + 0.06 * Math.abs(sin6(f * 33)), 0.43);
-      cart.rotation.z = sin6(f * 38) * 0.061;
+      cart.position.set((j % 2 ? -1 : 1) * (f * 4.28 - 2.14), 0.127 + 0.06 * Math.abs(sin7(f * 33)), 0.43);
+      cart.rotation.z = sin7(f * 38) * 0.061;
     };
   }
 
@@ -46507,14 +45975,14 @@ void main() {
   var H = 680;
   var TAU2 = Math.PI * 2;
   var ink3 = "#141324";
-  var paper2 = "#FFF8E9";
-  var pink2 = "#FF82C8";
-  var lime2 = "#B6FF78";
-  var coral = "#FF7562";
+  var paper = "#FFF8E9";
+  var pink = "#FF82C8";
+  var lime = "#B6FF78";
+  var coral2 = "#FF7562";
   var violet = "#CFACFF";
-  var mint2 = "#6CFF61";
+  var mint = "#6CFF61";
   var clamp4 = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
-  function box3(c2, x, y, w, h, r, color2) {
+  function box2(c2, x, y, w, h, r, color2) {
     c2.fillStyle = color2;
     if (!r) {
       c2.fillRect(x, y, w, h);
@@ -46530,7 +45998,7 @@ void main() {
     c2.ellipse(x, y, r, ry, 0, 0, TAU2);
     c2.fill();
   }
-  function line2(c2, color2, width, points2, fill = false) {
+  function line(c2, color2, width, points2, fill = false) {
     c2.beginPath();
     for (const [x, y] of points2) c2.lineTo(x, y);
     if (fill) {
@@ -46542,7 +46010,7 @@ void main() {
       c2.stroke();
     }
   }
-  function arc2(c2, x, y, r, size, color2, from = 0, to = TAU2) {
+  function arc3(c2, x, y, r, size, color2, from = 0, to = TAU2) {
     c2.beginPath();
     c2.arc(x, y, r, from, to);
     c2.lineWidth = size;
@@ -46562,7 +46030,7 @@ void main() {
     stops.forEach((color2, i) => g.addColorStop(i / (stops.length - 1), color2));
     return g;
   }
-  function glow(c2, x, y, r, center, edge2) {
+  function glow2(c2, x, y, r, center, edge2) {
     const g = c2.createRadialGradient(x, y, 0, x, y, r);
     g.addColorStop(0, center);
     g.addColorStop(1, edge2);
@@ -46581,7 +46049,7 @@ void main() {
     c2.drawImage(img, x - w / 2, y - h / 2, w, h);
     if (shadow) c2.restore();
   }
-  var gold4 = (c2, x, y, w, h) => gradient(c2, x, y, w, h, "#9B4C1C", "#FFEAB7", "#B16D2A", "#FFF1A6", "#95511D");
+  var gold3 = (c2, x, y, w, h) => gradient(c2, x, y, w, h, "#9B4C1C", "#FFEAB7", "#B16D2A", "#FFF1A6", "#95511D");
   function seeded(seed) {
     return () => {
       seed = Math.imul(1664525, seed) + 1013904223 >>> 0;
@@ -46589,7 +46057,7 @@ void main() {
     };
   }
   function glint(c2, x, y, r, color2) {
-    line2(
+    line(
       c2,
       color2,
       1,
@@ -46609,18 +46077,18 @@ void main() {
   function aisle(c2, i, practice) {
     const rnd = seeded(403 + i);
     const w = 642, h = practice ? 516 : 272;
-    box3(c2, -5, -5, w + 10, h + 13, 26, "#090D20");
-    box3(c2, -3, -4, w + 6, h + 8, 22, gradient(c2, 0, 0, 0, h, "#87A7C7", "#374875", "#101C33"));
+    box2(c2, -5, -5, w + 10, h + 13, 26, "#090D20");
+    box2(c2, -3, -4, w + 6, h + 8, 22, gradient(c2, 0, 0, 0, h, "#87A7C7", "#374875", "#101C33"));
     c2.save();
     c2.beginPath();
     c2.roundRect(0, 0, w, h, 19);
     c2.clip();
-    box3(c2, 0, 0, w, h, 0, gradient(c2, 0, 0, 0, h, "#466483", "#C1EFEC", "#3C6583"));
+    box2(c2, 0, 0, w, h, 0, gradient(c2, 0, 0, 0, h, "#466483", "#C1EFEC", "#3C6583"));
     for (const side of [1, -1]) {
       c2.save();
       c2.translate(side === 1 ? 0 : w, 0);
       c2.scale(side, 1);
-      line2(
+      line(
         c2,
         "#386082",
         1,
@@ -46638,42 +46106,42 @@ void main() {
           const x = 247 * (1 - 0.77 ** n), k = 1 - x / 247;
           const yy = y * k + endY * (1 - k), bw = k * 53, bh = h * (0.1 + 0.055 * rnd()) * (0.55 + 0.45 * k);
           const fill = ["#7B9BCC", "#C88075", "#8CD0D3", "#D7BB6F", "#A2B97F"][(i + n + j) % 5];
-          box3(c2, x, yy - bh, bw, bh, 4, gradient(c2, x, 0, bw, 0, fill, "#CCDDD6", fill));
-          box3(c2, x - 1, yy - bh - 3, bw + 2, 5, 1, "#A5C6D5");
-          box3(c2, x + 3, yy - bh * 0.6, bw * 0.6, bh * 0.28, 1, "#4A669A9F");
+          box2(c2, x, yy - bh, bw, bh, 4, gradient(c2, x, 0, bw, 0, fill, "#CCDDD6", fill));
+          box2(c2, x - 1, yy - bh - 3, bw + 2, 5, 1, "#A5C6D5");
+          box2(c2, x + 3, yy - bh * 0.6, bw * 0.6, bh * 0.28, 1, "#4A669A9F");
         }
-        line2(c2, "#253955", 9, [
+        line(c2, "#253955", 9, [
           [0, y],
           [247, endY]
         ]);
-        line2(c2, "#B5C4CC", 3, [
+        line(c2, "#B5C4CC", 3, [
           [0, y - 4],
           [247, endY - 4]
         ]);
-        box3(c2, 35, y, 31, 9, 1, "#ECD19D");
+        box2(c2, 35, y, 31, 9, 1, "#ECD19D");
       }
-      for (const x of [4, 136, 235]) box3(c2, x, h * x / 1120, 7, h * (1 - x / 550), 2, "#324C66");
-      line2(c2, "#CFF8F7", 6, [
+      for (const x of [4, 136, 235]) box2(c2, x, h * x / 1120, 7, h * (1 - x / 550), 2, "#324C66");
+      line(c2, "#CFF8F7", 6, [
         [57, 0],
         [277, h * 0.23]
       ]);
-      line2(c2, "#7094A2", 2, [
+      line(c2, "#7094A2", 2, [
         [0, h],
         [248, h * 0.76]
       ]);
       c2.restore();
     }
-    box3(c2, 0, 0, w, h, 0, glow(c2, w / 2, h * 0.46, 395, "#E1F7FF32", "#0A1B39BE"));
-    box3(c2, w / 2 - 87, 5, 174, 9, 4, "#D9FFFFBF");
-    for (let y = 5; y < h; y += 5) box3(c2, 0, y, w, 1, 0, "#10193220");
+    box2(c2, 0, 0, w, h, 0, glow2(c2, w / 2, h * 0.46, 395, "#E1F7FF32", "#0A1B39BE"));
+    box2(c2, w / 2 - 87, 5, 174, 9, 4, "#D9FFFFBF");
+    for (let y = 5; y < h; y += 5) box2(c2, 0, y, w, 1, 0, "#10193220");
     c2.restore();
   }
   function feedOrigin(i, practice) {
     return [22 + i % 2 * 664, 89 + Math.floor(i / 2) * 294 + (practice ? 20 : 0)];
   }
   function cctv(c2, practice) {
-    box3(c2, 0, 0, W, H, 0, gradient(c2, 0, 0, 0, H, "#3B4A72", "#25365A", "#101C3D"));
-    box3(c2, 15, 12, W - 30, 58, 17, "#0C1929");
+    box2(c2, 0, 0, W, H, 0, gradient(c2, 0, 0, 0, H, "#3B4A72", "#25365A", "#101C3D"));
+    box2(c2, 15, 12, W - 30, 58, 17, "#0C1929");
     for (let i = 0; i < (practice ? 2 : 4); i++) {
       c2.save();
       c2.translate(...feedOrigin(i, practice));
@@ -46682,11 +46150,11 @@ void main() {
     }
   }
   function mirrorBall(c2, x, y, r) {
-    line2(c2, "#FFDAE5", 3, [
+    line(c2, "#FFDAE5", 3, [
       [x, 0],
       [x, y - r + 3]
     ]);
-    disc(c2, x, y, r * 1.55, glow(c2, x, y, r * 1.55, "#FFE4CA77", "#FF9ECC00"));
+    disc(c2, x, y, r * 1.55, glow2(c2, x, y, r * 1.55, "#FFE4CA77", "#FF9ECC00"));
     disc(c2, x, y, r, "#9D68A3");
     const rnd = seeded(r);
     c2.save();
@@ -46695,7 +46163,7 @@ void main() {
       for (let i = -6; i < 6; i++) {
         const ax = x + r * Math.sin(i * Math.PI / 12), ay = y + r * Math.sin(j * Math.PI / 12);
         const bx = x + r * Math.sin((i + 1) * Math.PI / 12), by = y + r * Math.sin((j + 1) * Math.PI / 12);
-        box3(
+        box2(
           c2,
           ax,
           ay,
@@ -46705,19 +46173,19 @@ void main() {
           ["#D291C1", "#FFE4F6", "#D4ECFF", "#E1B6EE", "#FFFFFF", "#EDDCFA"][Math.floor(6 * rnd())]
         );
       }
-    disc(c2, x, y, r, glow(c2, x - r * 0.38, y - r * 0.38, r * 1.6, "#FFFDF000", "#3F2267BC"));
+    disc(c2, x, y, r, glow2(c2, x - r * 0.38, y - r * 0.38, r * 1.6, "#FFFDF000", "#3F2267BC"));
     c2.restore();
     glint(c2, x - r * 0.46, y - r * 0.82, 24, "#FFF");
   }
-  function wedding2(c2, low) {
+  function wedding(c2, low) {
     const rnd = seeded(349);
-    box3(c2, 0, 0, W, H, 0, gradient(c2, 0, 0, 0, H, "#2B102F", "#DB6897", "#9E447F", "#26133F"));
+    box2(c2, 0, 0, W, H, 0, gradient(c2, 0, 0, 0, H, "#2B102F", "#DB6897", "#9E447F", "#26133F"));
     const step = low ? 34 : 18;
     for (let x = 0; x < W; x += step) {
       const opacity = Math.sin(x / 20) * 0.14 + 0.22;
       c2.globalAlpha = opacity;
       for (let y = 0; y < 515; y += step * 1.5) {
-        box3(
+        box2(
           c2,
           x,
           y,
@@ -46729,43 +46197,43 @@ void main() {
       }
     }
     c2.globalAlpha = 1;
-    box3(c2, 0, 0, W, H, 0, gradient(c2, 0, 0, 0, H, "#130D36D8", "#6A124C11", "#260C32AF"));
-    box3(c2, 0, 502, W, 178, 0, gradient(c2, 0, 502, 0, 178, "#FF99AE", "#AC5A78", "#52254D"));
+    box2(c2, 0, 0, W, H, 0, gradient(c2, 0, 0, 0, H, "#130D36D8", "#6A124C11", "#260C32AF"));
+    box2(c2, 0, 502, W, 178, 0, gradient(c2, 0, 502, 0, 178, "#FF99AE", "#AC5A78", "#52254D"));
     for (let i = -18; i < 19; i++)
-      line2(c2, "#642E52A8", 3, [
+      line(c2, "#642E52A8", 3, [
         [W / 2 + i * 50, 502],
         [W / 2 + i * 151, H]
       ]);
     for (const y of [503, 521, 548, 590, 650])
-      line2(c2, "#FFEFB888", 3, [
+      line(c2, "#FFEFB888", 3, [
         [0, y],
         [W, y]
       ]);
-    for (const sign2 of [-1, 1]) {
-      const x = W / 2 + 520 * sign2;
-      line2(
+    for (const sign3 of [-1, 1]) {
+      const x = W / 2 + 520 * sign3;
+      line(
         c2,
         gradient(c2, 0, 60, 0, 485, "#FFF5D780", "#FFE9A518"),
         1,
         [
           [x - 26, 60],
           [x + 26, 60],
-          [W / 2 + 216 * sign2 + 237, 545],
-          [W / 2 + 216 * sign2 - 237, 545]
+          [W / 2 + 216 * sign3 + 237, 545],
+          [W / 2 + 216 * sign3 - 237, 545]
         ],
         true
       );
-      disc(c2, W / 2 + 216 * sign2, 545, 237, "#FFF1BD4A", 35);
-      mirrorBall(c2, W / 2 + 474 * sign2, 136, 69);
-      mirrorBall(c2, W / 2 + 587 * sign2, 230, 44);
+      disc(c2, W / 2 + 216 * sign3, 545, 237, "#FFF1BD4A", 35);
+      mirrorBall(c2, W / 2 + 474 * sign3, 136, 69);
+      mirrorBall(c2, W / 2 + 587 * sign3, 230, 44);
     }
     for (let i = 0; i < (low ? 20 : 105); i++)
       glint(c2, rnd() * W, 68 + rnd() * 420, 3 + rnd() * 10, "#FFF5D7B7");
   }
   function candle(c2, x, y, r) {
-    disc(c2, x, y, r * 3.7, glow(c2, x, y, r * 3.7, "#FFAC38A5", "#FFC95B00"));
+    disc(c2, x, y, r * 3.7, glow2(c2, x, y, r * 3.7, "#FFAC38A5", "#FFC95B00"));
     disc(c2, x + 7, y + 11, r + 4, "#19112377");
-    disc(c2, x, y, r + 4, gold4(c2, x - r, y - r, r * 2, r * 2));
+    disc(c2, x, y, r + 4, gold3(c2, x - r, y - r, r * 2, r * 2));
     disc(c2, x, y, r, "#F4DEBC");
     disc(c2, x + 2, y + 2, r * 0.76, "#FFE896");
     disc(c2, x - 4, y - 5, r * 0.61, "#F9C249");
@@ -46774,10 +46242,10 @@ void main() {
   }
   function wood(c2, low) {
     const rnd = seeded(1969);
-    box3(c2, 0, 0, W, H, 0, gradient(c2, 0, 0, 0, H, "#49202B", "#9A573C", "#552332"));
+    box2(c2, 0, 0, W, H, 0, gradient(c2, 0, 0, 0, H, "#49202B", "#9A573C", "#552332"));
     for (let y = 0; y < H; y += 97) {
-      box3(c2, 0, y, W, 4, 1, "#2D0E26");
-      box3(c2, 0, y + 4, W, 2, 1, "#FFA56666");
+      box2(c2, 0, y, W, 4, 1, "#2D0E26");
+      box2(c2, 0, y + 4, W, 2, 1, "#FFA56666");
       for (let i = 0; i < (low ? 20 : 65); i++) {
         const py2 = y + 5 + rnd() * 86, x = rnd() * W;
         c2.beginPath();
@@ -46788,37 +46256,37 @@ void main() {
         c2.stroke();
       }
     }
-    box3(c2, 0, 0, W, H, 0, glow(c2, W / 2, H / 2, 791, "#AD5D3A00", "#170F23B9"));
-    box3(c2, 331, 9, 688, 671, 38, "#220B1EAE");
-    box3(c2, 334, 1, 682, 678, 38, gold4(c2, 330, 0, 677, 568));
-    box3(c2, 339, 6, 672, 668, 33, "#4A2641");
-    box3(c2, 345, 11, 660, 658, 29, glow(c2, W / 2, H / 2, 431, "#80518B", "#391B45"));
+    box2(c2, 0, 0, W, H, 0, glow2(c2, W / 2, H / 2, 791, "#AD5D3A00", "#170F23B9"));
+    box2(c2, 331, 9, 688, 671, 38, "#220B1EAE");
+    box2(c2, 334, 1, 682, 678, 38, gold3(c2, 330, 0, 677, 568));
+    box2(c2, 339, 6, 672, 668, 33, "#4A2641");
+    box2(c2, 345, 11, 660, 658, 29, glow2(c2, W / 2, H / 2, 431, "#80518B", "#391B45"));
     for (let i = 0; i < (low ? 500 : 5400); i++) {
       disc(c2, 356 + rnd() * 638, 27 + rnd() * 626, rnd() * 0.95, "#F3BAFF36");
     }
     for (let i = 0; i < 6; i++) {
       const x = 95 + rnd() * 145, y = 539 + rnd() * 75;
       disc(c2, x + 4, y + 6, 26, "#170F23AB");
-      disc(c2, x, y, 25, gold4(c2, x - 18, y - 24, 37, 51));
-      arc2(c2, x, y, 19, 2, "#693B32AC");
+      disc(c2, x, y, 25, gold3(c2, x - 18, y - 24, 37, 51));
+      arc3(c2, x, y, 19, 2, "#693B32AC");
       label(c2, "₪", x, y, 19, "#733E36");
     }
     c2.save();
     c2.translate(1081, 112);
     c2.rotate(-0.3);
-    const brass = gold4(c2, 32, -10, 21, 46);
-    arc2(c2, 0, 0, 27, 13, brass);
-    box3(c2, 23, -7, 161, 14, 4, brass);
-    box3(c2, 168, 0, 14, 26, 2, brass);
-    box3(c2, 144, 0, 13, 21, 2, brass);
-    box3(c2, 127, 0, 7, 17, 2, brass);
+    const brass2 = gold3(c2, 32, -10, 21, 46);
+    arc3(c2, 0, 0, 27, 13, brass2);
+    box2(c2, 23, -7, 161, 14, 4, brass2);
+    box2(c2, 168, 0, 14, 26, 2, brass2);
+    box2(c2, 144, 0, 13, 21, 2, brass2);
+    box2(c2, 127, 0, 7, 17, 2, brass2);
     c2.restore();
     for (let i = 0; i < 4; i++) {
       c2.save();
       c2.translate(i % 2 ? 1246 : 1194, 513 + i % 2 * 20 + Math.floor(i / 2) * 56);
       c2.rotate(i * 0.46);
-      box3(c2, -20, -20, 45, 45, 6, "#321A2F99");
-      box3(c2, -22, -22, 42, 42, 4, gradient(c2, -15, -19, 25, 34, "#FFF8E8", "#C6A68F"));
+      box2(c2, -20, -20, 45, 45, 6, "#321A2F99");
+      box2(c2, -22, -22, 42, 42, 4, gradient(c2, -15, -19, 25, 34, "#FFF8E8", "#C6A68F"));
       for (let n = 0; n < 30; n++) disc(c2, rnd() * 34 - 17, rnd() * 34 - 17, 1, "#86605C3D");
       c2.restore();
     }
@@ -46829,25 +46297,25 @@ void main() {
   function cake(c2, x, y) {
     const rnd = seeded(420);
     disc(c2, x + 2, y + 11, 99, "#12222073");
-    disc(c2, x, y, 99, gold4(c2, x - 99, y - 66, 178, 171));
+    disc(c2, x, y, 99, gold3(c2, x - 99, y - 66, 178, 171));
     disc(c2, x, y, 92, "#8F442F");
     disc(c2, x, y - 4, 89, "#EF896A");
     disc(c2, x, y - 8, 86, "#FFE1C2");
     for (let i = 0; i < 22; i++) {
       const tx = x + Math.cos(i * TAU2 / 22) * 76, ty = y + Math.sin(i * TAU2 / 22) * 76 - 8;
       disc(c2, tx, ty + 4, 12, "#AC564866");
-      disc(c2, tx, ty, 12, glow(c2, tx - 5, ty - 5, 18, "#FFFAED", "#FFAA94"));
-      if (i % 2 === 0) disc(c2, tx, ty - 1, 7, glow(c2, tx - 2, ty - 4, 9, "#FF9A80", "#D81242"));
+      disc(c2, tx, ty, 12, glow2(c2, tx - 5, ty - 5, 18, "#FFFAED", "#FFAA94"));
+      if (i % 2 === 0) disc(c2, tx, ty - 1, 7, glow2(c2, tx - 2, ty - 4, 9, "#FF9A80", "#D81242"));
     }
     disc(c2, x, y, 62, "#B53F5388");
     disc(c2, x, y - 7, 60, "#ED5482");
-    disc(c2, x, y - 12, 56, glow(c2, x - 27, y - 35, 90, "#FFD1BF", "#FF7B97"));
+    disc(c2, x, y - 12, 56, glow2(c2, x - 27, y - 35, 90, "#FFD1BF", "#FF7B97"));
     for (let i = 0; i < 48; i++) {
       const a2 = rnd() * TAU2, r = 35 + 15 * rnd();
       c2.save();
       c2.translate(x + Math.sin(a2) * r, y - 11 - Math.cos(a2) * r);
       c2.rotate(rnd() * TAU2);
-      box3(c2, -2, -5, 4, 10, 2, [paper2, "#A23058", "#A6FCBB", "#FFE67E"][i % 4]);
+      box2(c2, -2, -5, 4, 10, 2, [paper, "#A23058", "#A6FCBB", "#FFE67E"][i % 4]);
       c2.restore();
     }
     for (const [dx, dy] of [
@@ -46858,9 +46326,9 @@ void main() {
       c2.save();
       c2.translate(x + dx, y + dy);
       c2.rotate(0.1 * dx / 20);
-      box3(c2, -6, -35, 12, 39, 4, gradient(c2, -6, 0, 12, 0, "#79E6CF", "#F7FCD0", "#55A188"));
+      box2(c2, -6, -35, 12, 39, 4, gradient(c2, -6, 0, 12, 0, "#79E6CF", "#F7FCD0", "#55A188"));
       for (let j = -31; j < 0; j += 10)
-        line2(c2, "#436FA8", 3, [
+        line(c2, "#436FA8", 3, [
           [-6, j],
           [6, j + 4]
         ]);
@@ -46871,7 +46339,7 @@ void main() {
   }
   function marble(c2, low) {
     const rnd = seeded(81);
-    box3(c2, 0, 0, W, H, 0, glow(c2, W / 2, H / 2, 740, "#42876B", "#073332"));
+    box2(c2, 0, 0, W, H, 0, glow2(c2, W / 2, H / 2, 740, "#42876B", "#073332"));
     for (let i = 0; i < (low ? 24 : 111); i++) {
       const x2 = rnd() * W + 330;
       c2.beginPath();
@@ -46883,30 +46351,30 @@ void main() {
       c2.stroke();
     }
     const x = W / 2, y = H / 2;
-    for (const edge2 of [19, H - 19]) box3(c2, 0, edge2, W, 3, 0, gold4(c2, 0, 0, W, 0));
+    for (const edge2 of [19, H - 19]) box2(c2, 0, edge2, W, 3, 0, gold3(c2, 0, 0, W, 0));
     for (let i = 0; i < 214; i++) {
       const xx = rnd() * W, yy = rnd() * H;
       if (Math.hypot(xx - x, yy - y) < 323) continue;
       c2.save();
       c2.translate(xx, yy);
       c2.rotate(TAU2 * rnd());
-      box3(c2, 0, 0, 4 + rnd() * 4, 12 + rnd() * 9, 4, ["#FDA66E", "#FAD577", "#94FBD9", "#FFBFB0"][i % 4]);
+      box2(c2, 0, 0, 4 + rnd() * 4, 12 + rnd() * 9, 4, ["#FDA66E", "#FAD577", "#94FBD9", "#FFBFB0"][i % 4]);
       c2.restore();
     }
     disc(c2, x + 10, y + 18, 320, "#061E27CC");
-    disc(c2, x, y, 321, gold4(c2, 414, 80, 430, 430));
+    disc(c2, x, y, 321, gold3(c2, 414, 80, 430, 430));
     disc(c2, x, y, 310, gradient(c2, x - 270, 95, 385, 524, "#166F56", "#5CDC78", "#006542", "#013E49"));
     for (let i = 0; i < 120; i++) {
       const a2 = i * TAU2 / 120;
-      line2(c2, "#FFFBBD3B", 3, [
+      line(c2, "#FFFBBD3B", 3, [
         [x + Math.sin(a2) * 268, y + Math.cos(a2) * 268],
         [x + Math.sin(a2) * 307, y + Math.cos(a2) * 307]
       ]);
     }
-    disc(c2, x, y, 265, glow(c2, 594, 225, 370, "#71EB95", "#005E4D"));
-    arc2(c2, x, y, 264, 3, "#D8F580");
+    disc(c2, x, y, 265, glow2(c2, 594, 225, 370, "#71EB95", "#005E4D"));
+    arc3(c2, x, y, 264, 3, "#D8F580");
     disc(c2, x, y, 185, gradient(c2, x - 154, y - 150, 280, 272, "#004738", "#0D876E"));
-    arc2(c2, x, y, 188, 4, "#ABEBA799");
+    arc3(c2, x, y, 188, 4, "#ABEBA799");
     cake(c2, x, y);
   }
   var cached;
@@ -46922,7 +46390,7 @@ void main() {
           cctv(layer, practice);
           break;
         case 8:
-          wedding2(layer, low);
+          wedding(layer, low);
           break;
         case 9:
           wood(layer, low);
@@ -46949,19 +46417,19 @@ void main() {
     c2.lineJoin = "round";
   };
   function shape(c2, svg, color2, edge2, size = 2) {
-    const path = new Path2D(svg);
+    const path2 = new Path2D(svg);
     c2.fillStyle = color2;
-    c2.fill(path);
+    c2.fill(path2);
     if (edge2) {
       c2.strokeStyle = edge2;
       c2.lineWidth = size;
-      c2.stroke(path);
+      c2.stroke(path2);
     }
   }
   function screw(c2, x, y) {
     disc(c2, x, y, 6, ink3);
     disc(c2, x, y, 4.5, chrome(c2, y - 5, 10));
-    line2(c2, ink3, 1.8, [
+    line(c2, ink3, 1.8, [
       [x - 2, y + 2],
       [x + 2, y - 2]
     ]);
@@ -46983,7 +46451,7 @@ void main() {
       ),
       r * 1.13
     );
-    arc2(c2, x, y, r * 0.66, 2, "#FFF7D58C", 3.5, 4.55);
+    arc3(c2, x, y, r * 0.66, 2, "#FFF7D58C", 3.5, 4.55);
   }
   var palm = "M-37 169 L-37 111 Q-40 92 -55 65 C-65 42 -48 6 -41 -8 Q-36 -14 -22 -10 L28 1 Q50 25 44 68 L26 112 32 169Z";
   var thumb = "M-54 60 C-66 37 -58 25 -52 14 L-32 -22 Q-22 -40 -10 -33 C1 -27 3 -18 -4 -3 L-19 25 C-10 42 -13 59 -17 64";
@@ -46991,15 +46459,15 @@ void main() {
     set(c2, x, y, a2, size);
     c2.scale(side, 1);
     shape(c2, palm, skin2(c2, -58, 101), "#59213B", 3);
-    box3(c2, -49, 108, 91, 344, 11, gradient(c2, -49, 0, 91, 0, "#252044", "#594473", "#181933"));
-    box3(c2, -48, 93, 89, 24, 9, chrome(c2, 92, 32));
+    box2(c2, -49, 108, 91, 344, 11, gradient(c2, -49, 0, 91, 0, "#252044", "#594473", "#181933"));
+    box2(c2, -48, 93, 89, 24, 9, chrome(c2, 92, 32));
     screw(c2, 25, 104);
     for (let i = 0; i < 4; i++) {
       const fy = i * 20 - 21 + press * (3 - i), fx = 12 - i * i * 0.7;
       set(c2, fx, fy, 0.13 - i * 0.055);
-      box3(c2, -28, 0, 65, 25, 11, "#6E3042");
-      box3(c2, -26, 1, 62, 22, 11, gradient(c2, 0, 0, 0, 22, "#FDCC96", "#FFAD76", "#BF5751"));
-      line2(c2, "#A94D46A0", 1.6, [
+      box2(c2, -28, 0, 65, 25, 11, "#6E3042");
+      box2(c2, -26, 1, 62, 22, 11, gradient(c2, 0, 0, 0, 22, "#FDCC96", "#FFAD76", "#BF5751"));
+      line(c2, "#A94D46A0", 1.6, [
         [11, 6],
         [10, 14]
       ]);
@@ -47010,7 +46478,7 @@ void main() {
     set(c2, -18, -18, 0.46);
     nail(c2, 0, 0, 10);
     c2.restore();
-    line2(c2, "#9B4341A6", 2, [
+    line(c2, "#9B4341A6", 2, [
       [-39, 4],
       [-29, 9]
     ]);
@@ -47019,14 +46487,14 @@ void main() {
   }
   var scannerShell = "M-56 -69 Q-81 -68 -86 -38 L-79 4 Q-76 21 -55 24 L-39 43 Q-30 57 -16 58 L16 58 Q30 57 39 43 L55 24 Q76 21 79 4 L86 -38 Q81 -68 56 -69Z";
   function scanner(c2, t, aim, active3, elapsed, win, reduced) {
-    const clock2 = reduced ? 0 : t, done = win !== void 0, snap = done && !reduced ? Math.sin(Math.PI * clamp4(elapsed / 0.24)) : 0, ax = aim?.[0] ?? 675 + Math.sin(clock2 * 2.9) * 347, ay = aim?.[1] ?? (active3 ? 477 : 169 + (1 + Math.sin(clock2 * 3.8)) * 177), lean = clamp4((ax - 675) * 76e-5, -0.41, 0.41), x = 675 + lean * 65, y = 559 + 5 * Math.sin(clock2 * 5) + snap * 20, beam = win === true ? lime2 : win === false ? coral : aim ? "#74FFEF" : "#FF6358", width = aim ? 58 : 90;
+    const clock2 = reduced ? 0 : t, done = win !== void 0, snap = done && !reduced ? Math.sin(Math.PI * clamp4(elapsed / 0.24)) : 0, ax = aim?.[0] ?? 675 + Math.sin(clock2 * 2.9) * 347, ay = aim?.[1] ?? (active3 ? 477 : 169 + (1 + Math.sin(clock2 * 3.8)) * 177), lean = clamp4((ax - 675) * 76e-5, -0.41, 0.41), x = 675 + lean * 65, y = 559 + 5 * Math.sin(clock2 * 5) + snap * 20, beam = win === true ? lime : win === false ? coral2 : aim ? "#74FFEF" : "#FF6358", width = aim ? 58 : 90;
     if (aim || !active3 && !done && !reduced) {
       const sx = x + Math.sin(lean) * 63, sy = y - Math.cos(lean) * 63;
       set(c2, 0, 0);
       c2.globalAlpha = aim ? 1 : 0.58;
       const fan = gradient(c2, sx, sy, ax - sx, ay - sy, beam + "93", beam + "22", beam + "08");
       if (Math.abs(sy - ay) > 1)
-        line2(
+        line(
           c2,
           fan,
           1,
@@ -47038,18 +46506,18 @@ void main() {
           ],
           true
         );
-      line2(c2, beam + "55", 10, [
+      line(c2, beam + "55", 10, [
         [ax - width, ay],
         [ax + width, ay]
       ]);
-      line2(c2, beam, 2, [
+      line(c2, beam, 2, [
         [ax - width, ay],
         [ax + width, ay]
       ]);
       if (aim)
         for (const i of [-1, 1])
           for (const j of [-1, 1])
-            line2(c2, beam, 3, [
+            line(c2, beam, 3, [
               [ax + i * 43, ay + j * 39],
               [ax + i * 61, ay + j * 39],
               [ax + i * 61, ay + j * 22]
@@ -47063,15 +46531,15 @@ void main() {
       c2.beginPath();
       c2.rect(-90, -rise, 180, rise + 4);
       c2.clip();
-      box3(c2, -69, -rise + 6, 147, 166, 2, "#180A286E");
-      box3(c2, -73, -rise, 146, 161, 2, paper2);
+      box2(c2, -69, -rise + 6, 147, 166, 2, "#180A286E");
+      box2(c2, -73, -rise, 146, 161, 2, paper);
       for (let i = 0; i < 13; i++) disc(c2, i * 11.8 - 70, -rise, 3, ink3);
       label(c2, win ? "נתפס!" : "ברח!", 0, 29 - rise, 34, win ? "#00755D" : "#A3193C", 129);
       label(c2, win ? "אין החזרות" : "חסר במלאי", 0, 60 - rise, 22, ink3, 128);
-      for (let j = -58; j < 58; j += 5) box3(c2, j, 82 - rise, 1 + Math.abs(j * 7) % 4, 25, 0, ink3);
+      for (let j = -58; j < 58; j += 5) box2(c2, j, 82 - rise, 1 + Math.abs(j * 7) % 4, 25, 0, ink3);
       c2.restore();
     }
-    box3(c2, -29, 33, 58, 110, 12, black2(c2, 38, 82));
+    box2(c2, -29, 33, 58, 110, 12, black2(c2, 38, 82));
     grasp(c2, 12, 80, -0.29, 1, snap, 0.91);
     shape(
       c2,
@@ -47080,12 +46548,12 @@ void main() {
       ink3,
       5
     );
-    box3(c2, -69, -61, 138, 78, 18, black2(c2, -61, 78));
-    box3(c2, -59, -51, 118, 10, 4, beam);
-    box3(c2, -49, -34, 98, 34, 7, "#10172C");
+    box2(c2, -69, -61, 138, 78, 18, black2(c2, -61, 78));
+    box2(c2, -59, -51, 118, 10, 4, beam);
+    box2(c2, -49, -34, 98, 34, 7, "#10172C");
     label(c2, done ? win ? "✓" : "×" : active3 ? "סריקה" : "קופה 7", 0, -17, 23, beam, 91);
     for (const i of [-1, 1]) screw(c2, 61 * i, 2);
-    for (let j = -2; j <= 2; j++) box3(c2, 10 * j - 2, 25, 5, 13, 2, ink3);
+    for (let j = -2; j <= 2; j++) box2(c2, 10 * j - 2, 25, 5, 13, 2, ink3);
     c2.restore();
   }
   function dial(c2, x, y, r, rotation) {
@@ -47095,7 +46563,7 @@ void main() {
     disc(c2, 0, 0, r - 3, black2(c2, -r, r * 2));
     for (let i = 0; i < 44; i++) {
       c2.rotate(TAU2 / 44);
-      line2(c2, i % 11 ? "#BCCBE0" : pink2, i % 11 ? 1.8 : 3, [
+      line(c2, i % 11 ? "#BCCBE0" : pink, i % 11 ? 1.8 : 3, [
         [0, r - 5],
         [0, r - (i % 11 ? 10 : 16)]
       ]);
@@ -47109,12 +46577,12 @@ void main() {
     set(c2, 0, 0);
     for (let i = 0; i <= 52; i++) {
       const xx = 25 + 25 * i;
-      box3(c2, xx, 92, 2, i % 4 ? 7 : 14, 0, "#0F0E18AA");
-      box3(c2, xx - 1, 91, 2, i % 4 ? 7 : 14, 0, paper2);
+      box2(c2, xx, 92, 2, i % 4 ? 7 : 14, 0, "#0F0E18AA");
+      box2(c2, xx - 1, 91, 2, i % 4 ? 7 : 14, 0, paper);
     }
-    line2(
+    line(
       c2,
-      locked ? lime2 : pink2,
+      locked ? lime : pink,
       1,
       [
         [x - 11, 91],
@@ -47123,12 +46591,12 @@ void main() {
       ],
       true
     );
-    box3(c2, 0, 601, W, 82, 0, black2(c2, 601, 84));
-    box3(c2, 0, 601, W, 6, 0, chrome(c2, 601, 6));
+    box2(c2, 0, 601, W, 82, 0, black2(c2, 601, 84));
+    box2(c2, 0, 601, W, 6, 0, chrome(c2, 601, 6));
     for (const side of [-1, 1]) {
       const cx = 675 + side * 344;
-      box3(c2, cx - 188, 611, 376, 62, 12, "#495069");
-      box3(c2, cx - 186, 612, 372, 59, 11, "#0C0D20");
+      box2(c2, cx - 188, 611, 376, 62, 12, "#495069");
+      box2(c2, cx - 186, 612, 372, 59, 11, "#0C0D20");
       screw(c2, cx + side * 170, 642);
       const dx = 675 + side * 571;
       dial(c2, dx, 645, 58, movement * 7);
@@ -47137,12 +46605,12 @@ void main() {
     set(c2, 675, 690 + 9 * snap);
     dial(c2, 0, 0, 111, movement * 4);
     disc(c2, 0, 0, 88, "#0B0E1B");
-    arc2(c2, 0, 0, 83, 3, locked ? lime2 : pink2);
-    disc(c2, 0, 0, 74, glow(c2, -3, -57, 92, "#503B80", "#0D162C"));
+    arc3(c2, 0, 0, 83, 3, locked ? lime : pink);
+    disc(c2, 0, 0, 74, glow2(c2, -3, -57, 92, "#503B80", "#0D162C"));
     for (let i = 0; i < 8; i++) {
       c2.rotate(TAU2 / 8);
       const f = 29 + 12 * (held ? 1 : 0) + snap * 25;
-      line2(c2, "#8176B46B", 2, [
+      line(c2, "#8176B46B", 2, [
         [0, 72],
         [f, 32 - snap * 25]
       ]);
@@ -47152,10 +46620,10 @@ void main() {
     c2.restore();
     if (t >= exposure) {
       const reveal2 = reduced ? 1 : clamp4((t - exposure) * 6);
-      const border = 18 * reveal2;
-      box3(c2, 0, 90, W, border, 0, paper2);
-      box3(c2, 0, 601 - border * 3, W, border * 3, 0, paper2);
-      for (const xpos of [0, W - border]) box3(c2, xpos, 90, border, 511, 0, paper2);
+      const border2 = 18 * reveal2;
+      box2(c2, 0, 90, W, border2, 0, paper);
+      box2(c2, 0, 601 - border2 * 3, W, border2 * 3, 0, paper);
+      for (const xpos of [0, W - border2]) box2(c2, xpos, 90, border2, 511, 0, paper);
       if (reveal2 === 1) {
         label(c2, "אלון וזיו  ♥  מגנטים ללא הגבלה", 675, 574, 33, ink3, 620);
         set(c2, 1070, 570, -0.08, reduced ? 1 : 1 + 0.53 * (1 - clamp4((t - exposure - 0.17) / 0.105)));
@@ -47173,9 +46641,9 @@ void main() {
   var tendril = "M-47 195 C-70 152 -34 112 -46 84 Q-51 47 -20 27 C-32 49 3 54 -10 83 Q-30 107 -20 121 Q-21 154 -47 195Z";
   function spiritTrail(c2, t, points2, next, x, y) {
     if (next >= points2.length) return;
-    const track = [...points2.slice(0, next), [x, y]];
-    line2(c2, "#67FFD754", 19, track);
-    line2(c2, "#A8FFDF", 5, track);
+    const track2 = [...points2.slice(0, next), [x, y]];
+    line(c2, "#67FFD754", 19, track2);
+    line(c2, "#A8FFDF", 5, track2);
     const [a2, b2] = points2[next];
     for (let i = 0; i < 4; i++) {
       const f = (t * 0.72 + i / 4) % 1;
@@ -47185,23 +46653,23 @@ void main() {
     }
   }
   function spectralHand(c2, t, x, y, fromRight, pressed2, danger, elapsed, win, reduced) {
-    const clock2 = reduced ? 0 : t, done = win !== void 0, lift = done ? reduced ? 1 : clamp4(elapsed / 0.34) : 0, hue = danger || win === false ? coral : "#83FFDE";
+    const clock2 = reduced ? 0 : t, done = win !== void 0, lift = done ? reduced ? 1 : clamp4(elapsed / 0.34) : 0, hue = danger || win === false ? coral2 : "#83FFDE";
     set(c2, x, y);
     if (!reduced) {
       for (let k = 0; k < 13; k++) {
         const angle2 = clock2 * 1.68 + k * 2.4, d = 47 + k % 5 * 2 + lift * 105;
         const px2 = Math.cos(angle2) * d, py2 = Math.sin(angle2) * d;
         disc(c2, px2, py2, 6, hue + "60");
-        disc(c2, px2, py2, 2.5, paper2);
+        disc(c2, px2, py2, 2.5, paper);
       }
     }
     if (done) {
-      arc2(c2, 0, 0, 44 + lift * 99, 5 * (1 - lift) + 0.1, hue + "92");
+      arc3(c2, 0, 0, 44 + lift * 99, 5 * (1 - lift) + 0.1, hue + "92");
       c2.save();
       c2.rotate(-0.17);
       c2.translate(0, -63 - lift * 17);
       const stamp = win ? "#00635E" : "#9F1C2B";
-      box3(c2, -83, -23, 166, 46, 7, paper2);
+      box2(c2, -83, -23, 166, 46, 7, paper);
       c2.strokeStyle = stamp;
       c2.lineWidth = 3;
       c2.strokeRect(-80, -19, 160, 38);
@@ -47223,18 +46691,18 @@ void main() {
       gradient(c2, 0, 194, 0, 213, hue + "D0", "#3C4D9685", "#253B8400")
     );
     shape(c2, finger, gradient(c2, -46, 45, 130, 91, "#BFFFF1", hue, "#4371A0", "#292D67"), hue, 3);
-    line2(c2, "#116F76A3", 2, [
+    line(c2, "#116F76A3", 2, [
       [-12, 60],
       [5, 62]
     ]);
-    line2(c2, "#116F76A3", 2, [
+    line(c2, "#116F76A3", 2, [
       [-11, 65],
       [3, 66]
     ]);
     nail(c2, 0, 39, 9, true);
     for (let j = 0; j < 3; j++) {
       set(c2, 34 + j * 17, 99 + j * j * 4, 0.13 + 0.08 * j);
-      box3(
+      box2(
         c2,
         -12,
         -8,
@@ -47243,31 +46711,31 @@ void main() {
         12,
         gradient(c2, -12, 0, 25, 0, "#285073", "#C6FFF0", "#52DFD8", "#2E5191")
       );
-      line2(c2, "#427996C9", 2, [
+      line(c2, "#427996C9", 2, [
         [-7, 19],
         [7, 19]
       ]);
       if (j === 1) {
-        box3(c2, -13, 24, 27, 11, 4, gold4(c2, -13, 25, 28, 6));
+        box2(c2, -13, 24, 27, 11, 4, gold3(c2, -13, 25, 28, 6));
         disc(c2, 0, 28, 6, "#EB026E");
       }
       c2.restore();
     }
-    box3(c2, -26, 175, 105, 29, 12, gold4(c2, -22, 166, 94, 44));
+    box2(c2, -26, 175, 105, 29, 12, gold3(c2, -22, 166, 94, 44));
     for (let k = 0; k < 7; k++) disc(c2, -17 + k * 14.4, 188, 5, "#5C2042");
-    disc(c2, 24, 188, 22, gold4(c2, 2, 172, 37, 30));
+    disc(c2, 24, 188, 22, gold3(c2, 2, 172, 37, 30));
     disc(c2, 24, 188, 16, "#215CAB");
-    disc(c2, 24, 188, 11, paper2);
+    disc(c2, 24, 188, 11, paper);
     disc(c2, 24, 188, 7, ink3);
-    disc(c2, 22, 184, 2.6, paper2);
+    disc(c2, 22, 184, 2.6, paper);
     c2.restore();
   }
   function partyHorn(c2, x, side, amount) {
     set(c2, x, 699, side * 0.33);
     const reach = 83 + 98 * amount;
-    box3(c2, -18, -reach, 36, reach, 10, gradient(c2, -18, 0, 36, 0, "#8A1641", "#FFA5C6", "#FD634A", "#A91960"));
+    box2(c2, -18, -reach, 36, reach, 10, gradient(c2, -18, 0, 36, 0, "#8A1641", "#FFA5C6", "#FD634A", "#A91960"));
     for (let j = 22; j < reach - 14; j += 23) {
-      line2(c2, "#FFE58C", 7, [
+      line(c2, "#FFE58C", 7, [
         [-15, -j - 11],
         [15, -j + 3]
       ]);
@@ -47275,7 +46743,7 @@ void main() {
     set(c2, side * 12, -reach, -side * amount * 4.6);
     disc(c2, 0, 0, 27, "#AE2051");
     disc(c2, 0, 0, 23, "#FFAC71");
-    arc2(c2, 0, 0, 16, 6, "#D42357", 0, 5.6);
+    arc3(c2, 0, 0, 16, 6, "#D42357", 0, 5.6);
     disc(c2, 0, 0, 8, "#EE527B");
     c2.restore();
     c2.restore();
@@ -47286,11 +46754,11 @@ void main() {
     const rim = chrome(c2, -268, 536);
     for (let j = 0; j < 4; j++) {
       const a2 = j * TAU2 / 4;
-      arc2(c2, 0, 4, 293, 47, "#130B2199", a2 + 0.33, a2 + 1.24);
-      arc2(c2, 0, 0, 293, 44, rim, a2 + 0.33, a2 + 1.24);
-      arc2(c2, 0, 0, 293, 36, "#321F2C", a2 + 0.33, a2 + 1.24);
-      arc2(c2, 0, 0, 293, 32, gold4(c2, 0, -216, 80, 432), a2 + 0.33, a2 + 1.24);
-      arc2(c2, 0, 0, 293, 27, "#6B1836", a2 + 0.33, a2 + 1.24);
+      arc3(c2, 0, 4, 293, 47, "#130B2199", a2 + 0.33, a2 + 1.24);
+      arc3(c2, 0, 0, 293, 44, rim, a2 + 0.33, a2 + 1.24);
+      arc3(c2, 0, 0, 293, 36, "#321F2C", a2 + 0.33, a2 + 1.24);
+      arc3(c2, 0, 0, 293, 32, gold3(c2, 0, -216, 80, 432), a2 + 0.33, a2 + 1.24);
+      arc3(c2, 0, 0, 293, 27, "#6B1836", a2 + 0.33, a2 + 1.24);
     }
     for (let i = 0; i < 60; i++) {
       const angle = i * TAU2 / 60 + theta;
@@ -47299,15 +46767,15 @@ void main() {
       const x = Math.cos(angle) * 293, y = Math.sin(angle) * 293;
       const lit = aligned || (i + Math.floor(clock2 * (7 + 7 * flight))) % 4 < 2;
       disc(c2, x, y, 10, "#2B1230");
-      disc(c2, x, y, 8, lit ? aligned ? mint2 : "#FFBC34" : "#AD5644");
-      if (lit) disc(c2, x - 1, y - 2, 4, paper2);
+      disc(c2, x, y, 8, lit ? aligned ? mint : "#FFBC34" : "#AD5644");
+      if (lit) disc(c2, x - 1, y - 2, 4, paper);
     }
     for (const side of [-1, 1]) {
       const angle = side * 0.86 - (reduced ? 0 : pull * 0.185);
       set(c2, Math.sin(angle) * 293, Math.cos(angle) * 293, -angle);
-      box3(c2, -68, -28, 136, 53, 21, black2(c2, -28, 52));
-      for (let i = -4; i <= 4; i++) box3(c2, i * 14, -24, 5, 43, 3, "#76738B");
-      for (const end2 of [-1, 1]) box3(c2, end2 * 62 - 7, -23, 14, 45, 7, chrome(c2, -23, 45));
+      box2(c2, -68, -28, 136, 53, 21, black2(c2, -28, 52));
+      for (let i = -4; i <= 4; i++) box2(c2, i * 14, -24, 5, 43, 3, "#76738B");
+      for (const end2 of [-1, 1]) box2(c2, end2 * 62 - 7, -23, 14, 45, 7, chrome(c2, -23, 45));
       grasp(c2, 0, -5, angle - 0.51 * side, side, Math.abs(pull), 1.21);
       c2.restore();
     }
@@ -47320,18 +46788,18 @@ void main() {
     const u = clamp4(t / 0.68);
     set(c2, 675, 340);
     const count = low ? 28 : 69;
-    const palette = win ? ["#FFDA53", "#FFA72D", "#53FFCB", "#FB83F1", paper2] : ["#F0608B", "#FFAAC8", paper2];
+    const palette = win ? ["#FFDA53", "#FFA72D", "#53FFCB", "#FB83F1", paper] : ["#F0608B", "#FFAAC8", paper];
     for (let i = 0; i < count; i++) {
       const a2 = i * 2.39996, d = (1 - (1 - u) ** 2) * (218 + i % 11 * 40);
       set(c2, Math.cos(a2) * d, Math.sin(a2) * d * 0.87 + 211 * u * u - 60 * u, a2 + u * (i % 13 + 3));
       const color2 = palette[i % palette.length];
       if (win) {
-        box3(c2, -11, -5, 22, 11, 1, color2);
-        box3(c2, -10, -4, 11, 5, 2, "#FFFFC3AD");
+        box2(c2, -11, -5, 22, 11, 1, color2);
+        box2(c2, -10, -4, 11, 5, 2, "#FFFFC3AD");
       } else {
         const r = 3 + i % 7 * 1.6;
         disc(c2, 0, 0, r, color2, r * 1.35);
-        disc(c2, -r * 0.31, -r * 0.4, r * 0.46, paper2);
+        disc(c2, -r * 0.31, -r * 0.4, r * 0.46, paper);
       }
       c2.restore();
     }
@@ -47350,9 +46818,9 @@ void main() {
     const f = clamp4((px2 * x + py2 * y) / (x * x + y * y || 1));
     return Math.hypot(px2 - f * x, py2 - f * y);
   }
-  function distanceToPath(p, path) {
+  function distanceToPath(p, path2) {
     let best = Infinity;
-    for (let i = 1; i < path.length; i++) best = Math.min(best, deviation(p, path[i - 1], path[i]));
+    for (let i = 1; i < path2.length; i++) best = Math.min(best, deviation(p, path2[i - 1], path2[i]));
     return best;
   }
   function judgeSeance(reached, mean, width, t, letter) {
@@ -47492,12 +46960,12 @@ void main() {
       c2.save();
       c2.translate(1181, 309);
       c2.rotate(0.024);
-      box3(c2, -130, -120, 275, 264, 7, "#180C2299");
-      box3(c2, -137, -130, 275, 264, 5, paper2);
-      box3(c2, -58, -149, 116, 34, 1, "#FFF0B7A9");
+      box2(c2, -130, -120, 275, 264, 7, "#180C2299");
+      box2(c2, -137, -130, 275, 264, 5, paper);
+      box2(c2, -58, -149, 116, 34, 1, "#FFF0B7A9");
       label(c2, "פרוטוקול הוועד", 0, -86, 32, ink3, 242);
       c2.setLineDash([8, 7]);
-      line2(c2, "#AE9182", 3, [
+      line(c2, "#AE9182", 3, [
         [-122, -57],
         [122, -57]
       ]);
@@ -47507,11 +46975,11 @@ void main() {
         for (let i = 0; i < 3; i++) {
           const r = i === this.index ? this.result : this.env.history[8]?.[i];
           const x = 72 - 72 * i, y = 30;
-          if (i > this.index || !r) box3(c2, x - 17, y + 14, 34, 4, 2, "#987F78");
+          if (i > this.index || !r) box2(c2, x - 17, y + 14, 34, 4, 2, "#987F78");
           else {
             label(c2, spirits[i].letter, x, y, 52, r.success ? ink3 : "#A05448");
             if (!r.success)
-              line2(c2, "#BB2A36", 5, [
+              line(c2, "#BB2A36", 5, [
                 [x - 20, y + 19],
                 [x + 20, y - 17]
               ]);
@@ -47537,12 +47005,12 @@ void main() {
         c2.clip("evenodd");
         c2.globalAlpha = 0.62;
       }
-      line2(c2, "#1F133B", width * 2 + 13, points2);
-      line2(c2, this.outside ? coral : violet, width * 2, points2);
-      line2(c2, "#F4DDFF", width * 2 - 14, points2);
+      line(c2, "#1F133B", width * 2 + 13, points2);
+      line(c2, this.outside ? coral2 : violet, width * 2, points2);
+      line(c2, "#F4DDFF", width * 2 - 14, points2);
       if (hd) c2.restore();
       c2.setLineDash([5, 19]);
-      line2(c2, "#8260A8", 5, points2);
+      line(c2, "#8260A8", 5, points2);
       c2.setLineDash([]);
       spiritTrail(c2, this.env.reduced ? 0 : t, points2, this.next, x, y);
       const start = points2[0];
@@ -47550,21 +47018,21 @@ void main() {
         const [px2, py2] = points2[i], r = width * 0.8;
         if (i === this.next) {
           disc(c2, px2, py2, r, "#FFFFFF8A");
-          arc2(c2, px2, py2, r, 6, "#502985");
+          arc3(c2, px2, py2, r, 6, "#502985");
         }
         if (i === points2.length - 1) {
           disc(c2, px2, py2, r * 0.83, ink3);
-          label(c2, this.cue.letter, px2, py2 - 2, 66, paper2, r * 1.21);
+          label(c2, this.cue.letter, px2, py2 - 2, 66, paper, r * 1.21);
         } else if (i < this.next) {
           disc(c2, px2, py2, 16, "#3C7266");
-          label(c2, "✓", px2, py2, 22, paper2);
+          label(c2, "✓", px2, py2, 22, paper);
         } else {
           disc(c2, px2, py2, i === this.next ? 19 : 11, i === this.next ? "#551A86" : "#8E66AA");
-          if (i === this.next) label(c2, String(i), px2, py2, 23, paper2);
+          if (i === this.next) label(c2, String(i), px2, py2, 23, paper);
         }
       }
       if (!this.result && !this.target && !this.held.size && length(this.path[0], this.pos) < 0.01) {
-        arc2(c2, ...start, 54, 5, "#A34069");
+        arc3(c2, ...start, 54, 5, "#A34069");
       }
       const flip = this.result && this.cue.unit === 3 && !this.env.reduced ? clamp4((t - this.resolvedAt) / 0.54) : 0;
       c2.save();
@@ -47573,24 +47041,24 @@ void main() {
         c2.scale(1, Math.max(0.06, Math.abs(Math.cos(flip * Math.PI))));
         if (this.result?.success) c2.globalAlpha = 0.24;
         disc(c2, 4, 7, 43, "#3C284776");
-        disc(c2, 0, 0, 43, gold4(c2, -33, -39, 61, 71));
+        disc(c2, 0, 0, 43, gold3(c2, -33, -39, 61, 71));
         disc(c2, 0, 0, 38, "#FCF4DC");
         disc(
           c2,
           0,
           0,
           35,
-          glow(c2, -14, -14, 50, flip > 0.5 ? "#FEF9CA" : "#ECA542", flip > 0.5 ? "#C9C8DD" : "#732C1C")
+          glow2(c2, -14, -14, 50, flip > 0.5 ? "#FEF9CA" : "#ECA542", flip > 0.5 ? "#C9C8DD" : "#732C1C")
         );
-        arc2(c2, 0, 0, 28, 3, "#FFE991BE");
+        arc3(c2, 0, 0, 28, 3, "#FFE991BE");
         for (let i = 0; i < 12; i++) {
           const a2 = i * TAU2 / 12;
           disc(c2, Math.sin(a2) * 32, Math.cos(a2) * 32, 2.6, "#FFF0A7");
         }
-        arc2(c2, 0, 0, 23, 5, "#FFFFFF8F", 3.2, 4.2);
-      } else arc2(c2, 0, 0, 43, 4, this.outside ? coral : paper2);
+        arc3(c2, 0, 0, 23, 5, "#FFFFFF8F", 3.2, 4.2);
+      } else arc3(c2, 0, 0, 43, 4, this.outside ? coral2 : paper);
       disc(c2, 0, 0, 12, ink3);
-      disc(c2, 0, 0, 7, this.outside ? coral : "#EAFF70");
+      disc(c2, 0, 0, 7, this.outside ? coral2 : "#EAFF70");
       c2.restore();
       spectralHand(
         c2,
@@ -47605,11 +47073,11 @@ void main() {
         this.env.reduced
       );
       const state2 = this.result ? this.result.success ? "האות התקבלה" : "שיבוש בקליטה" : t < 1 ? "מוכנים?" : this.outside ? "חזרו למסלול" : !this.target && !this.held.size ? "לחצו על הכוס" : this.next === points2.length - 1 ? "עכשיו לאות" : "עברו בעיגול";
-      box3(c2, 22, 151, 278, 68, 13, ink3);
+      box2(c2, 22, 151, 278, 68, 13, ink3);
       label(c2, state2, 161, 185, 35, violet, 245);
       if (!hd) pose(c2, this.env.pic(this.ids[0]), 161, 366, 272, !this.env.low);
-      box3(c2, 66, 464, 191, 47, 8, ink3);
-      label(c2, "ועד הבית", 162, 487, 34, paper2, 171);
+      box2(c2, 66, 464, 191, 47, 8, ink3);
+      label(c2, "ועד הבית", 162, 487, 34, paper, 171);
       c2.restore();
     }
   };
@@ -47711,9 +47179,9 @@ void main() {
       c2.rotate(theta);
       c2.lineCap = "round";
       if (!hd) {
-        arc2(c2, 0, 5, 140, 46, "#063825", -0.87, Math.PI + 0.87);
-        arc2(c2, 0, 0, 140, 41, gold4(c2, -127, -91, 188, 251), -0.87, Math.PI + 0.87);
-        arc2(
+        arc3(c2, 0, 5, 140, 46, "#063825", -0.87, Math.PI + 0.87);
+        arc3(c2, 0, 0, 140, 41, gold3(c2, -127, -91, 188, 251), -0.87, Math.PI + 0.87);
+        arc3(
           c2,
           0,
           0,
@@ -47725,11 +47193,11 @@ void main() {
         );
         for (let i = -1; i <= 1; i += 2) {
           disc(c2, 89 * i, -107, 11, ink3);
-          disc(c2, 89 * i, -107, 7, mint2);
+          disc(c2, 89 * i, -107, 7, mint);
         }
       }
       c2.setLineDash([4, 13]);
-      arc2(c2, 0, 0, 140, 7, correct ? mint2 : paper2, -2.03, -1.11);
+      arc3(c2, 0, 0, 140, 7, correct ? mint : paper, -2.03, -1.11);
       c2.setLineDash([]);
       c2.restore();
       for (let n = 0; n < 4; n++) {
@@ -47737,11 +47205,11 @@ void main() {
         c2.save();
         c2.translate(x2, y2);
         c2.rotate(n * TAU2 / 4);
-        box3(c2, -74, -27, 148, 57, 22, ink3);
-        box3(c2, -71, -27, 142, 50, 20, n === this.target ? mint2 : "#1D5A4E");
-        line2(
+        box2(c2, -74, -27, 148, 57, 22, ink3);
+        box2(c2, -71, -27, 142, 50, 20, n === this.target ? mint : "#1D5A4E");
+        line(
           c2,
-          n === this.target ? ink3 : paper2,
+          n === this.target ? ink3 : paper,
           4,
           [
             [-22, -12],
@@ -47759,7 +47227,7 @@ void main() {
         c2.translate(x2, y2);
         if (!this.env.reduced) c2.scale(1, clamp4((0.94 - flight) / 0.16));
         c2.setLineDash([8, 5]);
-        arc2(c2, 0, 0, 32, 4, "#C5CECB");
+        arc3(c2, 0, 0, 32, 4, "#C5CECB");
         c2.setLineDash([]);
         label(c2, "?", 0, 0, 39, "#B8C6CB");
         c2.restore();
@@ -47770,12 +47238,12 @@ void main() {
       if (this.result && !correct) c2.rotate(-recoil * 0.69);
       disc(c2, 3, 5, 48, "#102D2EA9");
       disc(c2, 0, 0, 47, ink3);
-      disc(c2, 0, 0, 43, mint2);
+      disc(c2, 0, 0, 43, mint);
       label(c2, "★", 0, 0, 58, ink3, 80);
       c2.rotate(this.target * TAU2 / 4);
-      line2(
+      line(
         c2,
-        mint2,
+        mint,
         1,
         [
           [-18, 40],
@@ -47789,9 +47257,9 @@ void main() {
         c2.save();
         c2.translate(177, 336);
         c2.rotate(-0.051);
-        box3(c2, -126, -201, 270, 417, 9, "#0523299C");
-        box3(c2, -135, -210, 270, 417, 8, paper2);
-        box3(c2, -122, -197, 244, 312, 4, "#8DDAB3");
+        box2(c2, -126, -201, 270, 417, 9, "#0523299C");
+        box2(c2, -135, -210, 270, 417, 8, paper);
+        box2(c2, -122, -197, 244, 312, 4, "#8DDAB3");
         pose(c2, this.env.pic(d.portrait), 0, -41, 309, !this.env.low);
         label(
           c2,
@@ -47807,18 +47275,18 @@ void main() {
       const copyCount = (this.env.history[9] || []).filter((r) => !r.success).length;
       for (let i = 0; i < copyCount; i++) {
         const rx = 56 + 27 * i;
-        disc(c2, rx, 610, 23, gold4(c2, rx - 17, 592, 28, 28), 16);
+        disc(c2, rx, 610, 23, gold3(c2, rx - 17, 592, 28, 28), 16);
         disc(c2, rx, 610, 16, "#144137", 10);
       }
-      box3(c2, 1032, 166, 284, 344, 27, "#09212AF4");
+      box2(c2, 1032, 166, 284, 344, 27, "#09212AF4");
       const state2 = this.result ? correct ? "נאסף!" : "פספוס" : t < LAUNCH ? "מיד מתחילים" : correct ? "במקום!" : "סובבו את הפתח";
-      label(c2, state2, 1174, 211, 35, correct ? mint2 : paper2, 257);
+      label(c2, state2, 1174, 211, 35, correct ? mint : paper, 257);
       c2.save();
       c2.translate(1174, 315);
       c2.rotate(this.target * TAU2 / 4);
-      line2(
+      line(
         c2,
-        mint2,
+        mint,
         1,
         [
           [0, -61],
@@ -47832,9 +47300,9 @@ void main() {
         true
       );
       c2.restore();
-      label(c2, headings[this.target], 1174, 424, 49, paper2, 245);
-      box3(c2, 1061, 465, 226, 12, 6, "#4C6864");
-      if (flight < 1) box3(c2, 1061, 465, 226 * (1 - flight), 12, 6, mint2);
+      label(c2, headings[this.target], 1174, 424, 49, paper, 245);
+      box2(c2, 1061, 465, 226, 12, 6, "#4C6864");
+      if (flight < 1) box2(c2, 1061, 465, 226 * (1 - flight), 12, 6, mint);
       if (this.result) cakeBurst(c2, t - this.duration, this.result.success, this.env.reduced, this.env.low);
       c2.restore();
     }
@@ -47863,11 +47331,11 @@ void main() {
     ["X03", "G36", "X01", "G26"]
   ];
   function guestPortrait(c2, img, x, y, h, trim) {
-    const w = h * 0.81, scale = Math.max(w / img.naturalWidth, h / img.naturalHeight), sw = w / scale, sh = h / scale;
+    const w = h * 0.81, scale2 = Math.max(w / img.naturalWidth, h / img.naturalHeight), sw = w / scale2, sh = h / scale2;
     c2.save();
     c2.translate(x - w / 2, y - h / 2);
-    box3(c2, 1, 5, w + 6, h + 6, 23, "#100A285C");
-    box3(c2, -4, -4, w + 8, h + 8, 23, trim);
+    box2(c2, 1, 5, w + 6, h + 6, 23, "#100A285C");
+    box2(c2, -4, -4, w + 8, h + 8, 23, trim);
     c2.beginPath();
     c2.roundRect(0, 0, w, h, 19);
     c2.clip();
@@ -47960,23 +47428,23 @@ void main() {
       c2.save();
       const hd = !this.practice && this.env.shoot?.(c2, t, this.result?.success, Number(changed));
       if (!hd) plate(c2, 7, this.env.low, this.practice);
-      disc(c2, 49, 41, 9, phase === "echo" ? paper2 : coral);
+      disc(c2, 49, 41, 9, phase === "echo" ? paper : coral2);
       label(
         c2,
         "03:33:" + String(Math.floor(Math.min(this.result ? this.resolvedAt : t, 8))).padStart(2, "0"),
         161,
         41,
         34,
-        paper2,
+        paper,
         184,
         700,
         false
       );
-      label(c2, d.aisle, 1131, 41, 34, paper2, 375);
-      label(c2, cue, 675, 41, 42, lime2, 565);
+      label(c2, d.aisle, 1131, 41, 34, paper, 375);
+      label(c2, cue, 675, 41, 42, lime, 565);
       if (bonus2) {
-        box3(c2, 465, 70, 420, 6, 3, "#495571");
-        box3(c2, 465, 70, 420 * cameraBonus(t), 6, 3, lime2);
+        box2(c2, 465, 70, 420, 6, 3, "#495571");
+        box2(c2, 465, 70, 420 * cameraBonus(t), 6, 3, lime);
       }
       for (let i = 0; i < count; i++) {
         const [x, y] = feedOrigin(i, this.practice), isAnswer = i + 1 === d.quadrant;
@@ -47984,16 +47452,16 @@ void main() {
         c2.save();
         c2.translate(x, y);
         if (phase === "cut") {
-          box3(c2, 0, 0, 642, h, 19, "#30455F");
+          box2(c2, 0, 0, 642, h, 19, "#30455F");
           const noise = this.env.reduced ? 0 : Math.floor(t * 20);
           for (let j = 0; j < 35; j++) {
             const x2 = (j * 83 + noise * 151 + i * 61) % 396;
             const y2 = 8 + (h - 16) * j / 35;
-            box3(c2, x2, y2, 233, 5, 0, j % 5 ? "#B8DDF629" : "#9DF6FA75");
-            box3(c2, x2 + 23, y2 + 2, 210, 3, 0, "#F5549F33");
+            box2(c2, x2, y2, 233, 5, 0, j % 5 ? "#B8DDF629" : "#9DF6FA75");
+            box2(c2, x2 + 23, y2 + 2, 210, 3, 0, "#F5549F33");
           }
         } else if (hd) {
-          for (let j = 0; j < h; j += 4) box3(c2, 0, j, 642, 1, 0, "#120b2144");
+          for (let j = 0; j < h; j += 4) box2(c2, 0, j, 642, 1, 0, "#120b2144");
         } else {
           const walk = this.env.reduced ? 0 : Math.sin((this.result ? this.resolvedAt : t) * 1.9 + i * 2.7);
           const photo = this.env.pic(id);
@@ -48004,21 +47472,21 @@ void main() {
         if (highlight) {
           c2.beginPath();
           c2.roundRect(2, 2, 638, h - 4, 20);
-          c2.strokeStyle = isAnswer ? lime2 : coral;
+          c2.strokeStyle = isAnswer ? lime : coral2;
           c2.lineWidth = 7;
           c2.stroke();
         }
-        box3(c2, 15, 15, 71, 67, 13, highlight && !isAnswer ? coral : lime2);
+        box2(c2, 15, 15, 71, 67, 13, highlight && !isAnswer ? coral2 : lime);
         label(c2, String(i + 1), 50, 49, 54, ink3);
-        if (highlight) label(c2, isAnswer ? "✓" : "×", 589, 48, 59, isAnswer ? lime2 : coral);
+        if (highlight) label(c2, isAnswer ? "✓" : "×", 589, 48, 59, isAnswer ? lime : coral2);
         else {
           const edge2 = 625;
-          line2(c2, "#CBF6FFCB", 4, [
+          line(c2, "#CBF6FFCB", 4, [
             [edge2 - 32, 18],
             [edge2, 18],
             [edge2, 50]
           ]);
-          line2(c2, "#CBF6FFCB", 4, [
+          line(c2, "#CBF6FFCB", 4, [
             [edge2 - 32, h - 18],
             [edge2, h - 18],
             [edge2, h - 50]
@@ -48064,8 +47532,8 @@ void main() {
   function compose(c2, env2, ids, x, center) {
     plate(c2, 8, env2.low);
     const loc = center > 0.5 ? 0.2 : 0.8;
-    guestPortrait(c2, env2.pic(ids[1]), loc * W, 393, 267, paper2);
-    guestPortrait(c2, env2.pic(ids[2]), (center + (center > 0.5 ? -0.117 : 0.117)) * W, 398, 248, paper2);
+    guestPortrait(c2, env2.pic(ids[1]), loc * W, 393, 267, paper);
+    guestPortrait(c2, env2.pic(ids[2]), (center + (center > 0.5 ? -0.117 : 0.117)) * W, 398, 248, paper);
     pose(c2, env2.pic(ids[0]), x * W, 352, 447, !env2.low);
   }
   function drawMagnet(c2, result, pic2, x, y, w, h) {
@@ -48073,18 +47541,18 @@ void main() {
     const loc = Number(result.extra?.x), size = Number.isFinite(loc) ? clamp4(loc, 0.04, 0.96) : 0.5;
     c2.save();
     c2.translate(x, y);
-    box3(c2, 5, 9, w, h, 4, "#11122673");
-    box3(c2, 0, 0, w, h, 4, paper2);
+    box2(c2, 5, 9, w, h, 4, "#11122673");
+    box2(c2, 0, 0, w, h, 4, paper);
     const margin = Math.min(w, h) * 0.043, innerW = w - 2 * margin, innerH = h * 0.82;
     c2.save();
     c2.beginPath();
     c2.rect(margin, margin, innerW, innerH);
     c2.clip();
-    box3(c2, margin, margin, innerW, innerH, 0, ink3);
+    box2(c2, margin, margin, innerW, innerH, 0, ink3);
     const width = shot.halfwidth * W * 2;
-    const scale = Math.min(innerW / width, innerH / 470);
+    const scale2 = Math.min(innerW / width, innerH / 470);
     c2.translate(w / 2, margin + innerH / 2);
-    c2.scale(scale, scale);
+    c2.scale(scale2, scale2);
     c2.translate(-center * W, -356);
     c2.beginPath();
     c2.rect((center - shot.halfwidth) * W, 121, width, 470);
@@ -48187,7 +47655,7 @@ void main() {
     render(c2, t) {
       const shot = this.shot, center = viewCenter(shot, t);
       const x = this.x * W, left = (center - shot.halfwidth) * W, right = (center + shot.halfwidth) * W, actual = this.x >= left / W - 1e-10 && this.x <= right / W + 1e-10;
-      const ok = this.moved && actual === shot.inside, color2 = ok ? lime2 : paper2;
+      const ok = this.moved && actual === shot.inside, color2 = ok ? lime : paper;
       c2.save();
       if (!this.env.shoot?.(c2, t, this.result?.success, this.x))
         compose(c2, this.env, this.ids, this.x, viewCenter(shot, EXPOSURE));
@@ -48195,7 +47663,7 @@ void main() {
         [0, left],
         [right, W]
       ])
-        box3(c2, a2, 121, b2 - a2, 470, 0, "#0C072559");
+        box2(c2, a2, 121, b2 - a2, 470, 0, "#0C072559");
       c2.save();
       c2.beginPath();
       if (shot.inside) c2.rect(left, 121, right - left, 470);
@@ -48205,7 +47673,7 @@ void main() {
       }
       c2.clip();
       for (let i = -40; i < W; i += 23)
-        line2(c2, "#FFFFF9B3", 8, [
+        line(c2, "#FFFFF9B3", 8, [
           [i, 593],
           [i + 25, 568]
         ]);
@@ -48215,44 +47683,44 @@ void main() {
       c2.strokeRect(left, 121, right - left, 470);
       for (const edge2 of [left, right]) {
         for (const y of [121, 591]) {
-          line2(c2, color2, 13, [
+          line(c2, color2, 13, [
             [edge2 + (edge2 === left ? 58 : -58), y],
             [edge2, y],
             [edge2, y + (y === 121 ? 52 : -52)]
           ]);
         }
       }
-      line2(c2, ink3, 5, [
+      line(c2, ink3, 5, [
         [x, 125],
         [x, 173]
       ]);
       disc(c2, x, 178, 21, ink3);
-      disc(c2, x, 178, 14, ok ? lime2 : pink2);
-      label(c2, "↔", x, 533, 71, paper2, 102, 900, false);
-      box3(c2, 0, 0, W, 88, 0, ink3);
-      box3(c2, W - 222, 11, 206, 65, 14, pink2);
+      disc(c2, x, 178, 14, ok ? lime : pink);
+      label(c2, "↔", x, 533, 71, paper, 102, 900, false);
+      box2(c2, 0, 0, W, 88, 0, ink3);
+      box2(c2, W - 222, 11, 206, 65, 14, pink);
       label(c2, shot.inside ? "בפנים" : "בחוץ", W - 119, 43, 47);
-      label(c2, shot.call, 596, 44, 39, paper2, 1012, 700);
+      label(c2, shot.call, 596, 44, 39, paper, 1012, 700);
       disc(c2, 50, 44, 29, "#41304C");
-      arc2(c2, 50, 44, 28, 7, pink2, -TAU2 / 4, -TAU2 / 4 + TAU2 * clamp4((EXPOSURE - t) / 4.6));
-      label(c2, String(Math.ceil(clamp4(EXPOSURE - t, 0, 4.6))), 50, 44, 33, paper2);
-      box3(c2, 0, 605, W, 75, 0, ink3);
+      arc3(c2, 50, 44, 28, 7, pink, -TAU2 / 4, -TAU2 / 4 + TAU2 * clamp4((EXPOSURE - t) / 4.6));
+      label(c2, String(Math.ceil(clamp4(EXPOSURE - t, 0, 4.6))), 50, 44, 33, paper);
+      box2(c2, 0, 605, W, 75, 0, ink3);
       viewfinder(c2, t, x, this.dragging || !!this.held.size, EXPOSURE, ok, this.env.reduced);
       const state2 = t < READ ? "קראו • מיד זזים" : this.result ? "צולם!" : !this.moved ? "הזיזו את הנקודה" : ok ? "✓ מעולה, להישאר" : "עוד קצת...";
-      label(c2, state2, 1017, 643, 40, ok ? lime2 : pink2, 316);
-      label(c2, actual ? "הנקודה בפנים" : "הנקודה בחוץ", 331, 643, 37, paper2, 316);
+      label(c2, state2, 1017, 643, 40, ok ? lime : pink, 316);
+      label(c2, actual ? "הנקודה בפנים" : "הנקודה בחוץ", 331, 643, 37, paper, 316);
       if (this.result && t - EXPOSURE < 0.16)
-        box3(c2, 0, 0, W, H, 0, this.env.reduced ? "#1513265D" : "#FFF8E99C");
+        box2(c2, 0, 0, W, H, 0, this.env.reduced ? "#1513265D" : "#FFF8E99C");
       c2.restore();
     }
   };
 
   // src/scenes.ts
   var pi = Math.PI;
-  var sin7 = Math.sin;
-  var cos7 = Math.cos;
+  var sin8 = Math.sin;
+  var cos8 = Math.cos;
   var navy2 = 2041403;
-  var gold5 = 15838516;
+  var gold4 = 15838516;
   var view = (cam, from, to, fov2 = 34) => {
     cam.position.set(...from);
     cam.lookAt(...to);
@@ -48260,7 +47728,7 @@ void main() {
     cam.updateProjectionMatrix();
   };
   var ease5 = (x) => {
-    x = clamp3(x);
+    x = clamp2(x);
     return x * x * (3 - 2 * x);
   };
   var shirts = [3286078, 4343892, 2438239, 4331569];
@@ -48269,10 +47737,10 @@ void main() {
     const breeze = cemetery(scene);
     const crew = group(scene), bier = group(crew);
     const cloth = surface(16446176, 0, 0.86);
-    box2(bier, 0, 0, 0, 2.14, 0.085, 0.69, 5714466, 0.027);
-    box2(bier, 0, 0.068, 0, 2.1, 0.094, 0.67, 15722199, 0.037);
-    for (const sign2 of [-1, 1]) rod(bier, [-1.18, 0, sign2 * 0.343], [1.18, 0, sign2 * 0.343], 0.03, metal);
-    box2(bier, -0.73, 0.16, 0, 0.53, 0.154, 0.64, cloth, 0.073);
+    box(bier, 0, 0, 0, 2.14, 0.085, 0.69, 5714466, 0.027);
+    box(bier, 0, 0.068, 0, 2.1, 0.094, 0.67, 15722199, 0.037);
+    for (const sign3 of [-1, 1]) rod(bier, [-1.18, 0, sign3 * 0.343], [1.18, 0, sign3 * 0.343], 0.03, metal);
+    box(bier, -0.73, 0.16, 0, 0.53, 0.154, 0.64, cloth, 0.073);
     const sleeper = group(bier, -0.037, 0.155, 0);
     const face3 = head(sleeper, "02");
     face3.position.set(-0.689, 0.204, 0.018);
@@ -48287,14 +47755,14 @@ void main() {
         0.196,
         0.014,
         0.176,
-        0.147 + 0.045 * sin7(j * 0.85 + 0.4),
+        0.147 + 0.045 * sin8(j * 0.85 + 0.4),
         0.304 - 8e-3 * j,
         cloth
       );
-      crease.rotation.y = 0.09 * sin7(j);
+      crease.rotation.y = 0.09 * sin8(j);
     }
     for (let f = 0; f < 8; f++) {
-      const x = 0.11 + 0.045 * f, z = 0.106 * sin7(f * 8);
+      const x = 0.11 + 0.045 * f, z = 0.106 * sin8(f * 8);
       rod(bier, [0.63, 0.355, 0], [x, 0.423, z], 7e-3, 5801013);
       orb(bier, x, 0.421, z, 0.05, 0.049, 0.05, f % 2 ? 16073046 : 16707787);
     }
@@ -48311,11 +47779,11 @@ void main() {
       return figure;
     });
     const phone2 = group(scene);
-    box2(phone2, 0, 0, 0, 0.198, 0.396, 0.038, 789784, 0.017);
-    box2(phone2, 0, 0, 0.021, 0.171, 0.35, 7e-3, 5365197);
-    box2(phone2, 0, 0.053, 0.028, 0.104, 0.088, 3e-3, 1511972);
+    box(phone2, 0, 0, 0, 0.198, 0.396, 0.038, 789784, 0.017);
+    box(phone2, 0, 0, 0.021, 0.171, 0.35, 7e-3, 5365197);
+    box(phone2, 0, 0.053, 0.028, 0.104, 0.088, 3e-3, 1511972);
     mesh(phone2, new TorusGeometry(0.034, 9e-3, 6, 16), 1511972, 0, 0.106, 0.028);
-    box2(phone2, 0, -0.073, 0.028, 0.166, 0.046, 6e-3, lettering("FACE ID", "#183741", "#eeffef"));
+    box(phone2, 0, -0.073, 0.028, 0.166, 0.046, 6e-3, lettering("FACE ID", "#183741", "#eeffef"));
     const earth = group(scene);
     const soil = new MeshStandardMaterial({ color: 6570795, roughness: 1, flatShading: true });
     for (let j = 0; j < 45; j++) {
@@ -48324,28 +47792,28 @@ void main() {
         new IcosahedronGeometry(1, 1),
         soil,
         (j % 9 - 4) * 0.249,
-        0.095 * sin7(j * 19),
+        0.095 * sin8(j * 19),
         0.4 - Math.floor(j / 9) * 0.208
-      ).scale.set(0.23, 0.122 + 0.062 * cos7(j * 8), 0.182);
+      ).scale.set(0.23, 0.122 + 0.062 * cos8(j * 8), 0.182);
       mesh(
         earth,
         new IcosahedronGeometry(0.024, 0),
         10908225,
         (j % 9 - 4) * 0.236,
-        0.196 + 0.033 * sin7(j),
+        0.196 + 0.033 * sin8(j),
         0.33 - Math.floor(j / 9) * 0.184
       );
     }
     const shovel = group(scene, 1.6, 0.03, -0.31);
     shovel.rotation.z = -0.21;
     rod(shovel, [0, 0, 0], [0, 1.32, 0], 0.025, 9328687);
-    box2(shovel, 0, 0.134, 0.01, 0.259, 0.362, 0.052, metal, 0.025);
+    box(shovel, 0, 0.134, 0.01, 0.259, 0.362, 0.052, metal, 0.025);
     mesh(shovel, new TorusGeometry(0.09, 0.018, 9, 20), 12935971, 0, 1.38, 0);
     const clods = Array.from(
       { length: 25 },
-      (_, j) => orb(scene, 0, 0, 0, 0.028 + 0.012 * sin7(j), 0.035, 0.034, soil)
+      (_, j) => orb(scene, 0, 0, 0, 0.028 + 0.012 * sin8(j), 0.035, 0.034, soil)
     );
-    box2(bier, 0, 0.033, 0.367, 0.86, 0.164, 0.017, lettering("לא להעיר • שבת", "#361525", "#ffda9d"));
+    box(bier, 0, 0.033, 0.367, 0.86, 0.164, 0.017, lettering("לא להעיר • שבת", "#361525", "#ffda9d"));
     return (t, r, ok) => {
       breeze(t);
       const walking = i === 0 && r === 0;
@@ -48354,46 +47822,46 @@ void main() {
       const dip = i === 1 ? ease5((r - 0.18) / 0.95) : i === 2 ? 1 : 0;
       const leap = i === 2 ? ease5((r - 0.24) / 0.54) : 0;
       const revive = i === 0 ? ease5(r / 0.58) : leap;
-      const tilt = ok === false ? sin7(r * 12) * 0.13 * (1 - ease5(r / 1.4)) : 0;
-      bier.position.y = 0.955 + 0.02 * sin7(t * 12.4) - dip * 2.19 + leap * 2.52;
+      const tilt = ok === false ? sin8(r * 12) * 0.13 * (1 - ease5(r / 1.4)) : 0;
+      bier.position.y = 0.955 + 0.02 * sin8(t * 12.4) - dip * 2.19 + leap * 2.52;
       bier.rotation.z = tilt;
       sleeper.rotation.z = -revive * (ok === false ? 0.5 : 1.06);
-      face3.rotation.y = 0.15 + 0.17 * sin7(t * 3.8);
+      face3.rotation.y = 0.15 + 0.17 * sin8(t * 3.8);
       face3.rotation.x = -0.45 + revive * 0.49;
       earth.position.y = i === 0 ? -1.42 : i === 1 ? -1.38 + 1.42 * ease5((r - 0.75) / 0.72) : 0.04 - 1.4 * leap;
       for (const [j, a2] of bears.entries()) {
         const side = j % 2 ? 1 : -1;
         a2.root.position.x = side * (1.269 + 0.045 * (j % 2) + 0.61 * Math.max(dip, revive));
         a2.root.position.z = (j < 2 ? 1 : -1) * (0.55 + 0.18 * revive);
-        a2.root.rotation.y = (j < 2 ? pi : 0) + (j < 2 ? side : -side) * (0.6 + 0.23 * sin7(t + j));
+        a2.root.rotation.y = (j < 2 ? pi : 0) + (j < 2 ? side : -side) * (0.6 + 0.23 * sin8(t + j));
         a2.act(t, walking ? "carry" : dip > 0.56 || revive > 0.44 ? "shock" : "cry", j * pi);
       }
       visitors.forEach((v, j) => {
         v.root.position.x = stride + (-0.96 + j * 0.96);
-        v.root.rotation.y = -0.42 * sin7(j - 1);
+        v.root.rotation.y = -0.42 * sin8(j - 1);
         v.act(t, j === i ? "argue" : r > 0.5 ? "dance" : "cry", j * 2);
       });
       phone2.visible = i === 2;
       if (i === 2) {
-        const scan = sin7(t * 4);
+        const scan = sin8(t * 4);
         phone2.position.set(0.28 + scan * 0.156, 1.334 + scan * 0.072 + 0.16 * leap, -0.433 + 0.84 * leap);
         phone2.rotation.z = 0.24 * scan;
         visitors[2].root.position.x = 0.697 + 0.29 * leap;
         visitors[2].root.rotation.y = -0.79;
       }
-      shovel.rotation.z = -0.28 + (i === 1 ? sin7(r * 11) * 0.3 : 0);
+      shovel.rotation.z = -0.28 + (i === 1 ? sin8(r * 11) * 0.3 : 0);
       clods.forEach((m, j) => {
-        const f = clamp3((r - 0.55 - j * 0.019) / 0.76);
+        const f = clamp2((r - 0.55 - j * 0.019) / 0.76);
         m.visible = i === 1 && f > 0 && f < 1;
-        m.position.set(1.7 - f * (2.3 + sin7(j)), 1.03 + 2.5 * f - 3.8 * f * f, cos7(j * 73) * 0.39);
+        m.position.set(1.7 - f * (2.3 + sin8(j)), 1.03 + 2.5 * f - 3.8 * f * f, cos8(j * 73) * 0.39);
       });
       const zoom = ease5(r / 0.8);
       const lift = i === 1 ? dip * 1.58 : 0;
       view(
         cam,
         [
-          stride - 1.22 + sin7(t * 0.57) * 0.56 + zoom * 0.94,
-          2.26 + 0.2 * cos7(t * 0.39) + lift,
+          stride - 1.22 + sin8(t * 0.57) * 0.56 + zoom * 0.94,
+          2.26 + 0.2 * cos8(t * 0.39) + lift,
           4.85 - 0.52 * zoom
         ],
         [
@@ -48418,10 +47886,10 @@ void main() {
       return a2;
     });
     for (const x of [-1.91, 1.91])
-      for (const z of [0.05, 0.91]) box2(scene, x, 0.36, z, 0.108, 0.72, 0.108, 7554085);
-    box2(scene, 0, 0.37, 1.05, 4.25, 0.73, 0.03, 16180930);
-    box2(scene, 0, 0.82, 0.428, 4.25, 0.18, 1.23, 8665898, 0.05);
-    box2(scene, 0, 0.687, 0.452, 4.27, 0.334, 1.25, 16773328, 0.04);
+      for (const z of [0.05, 0.91]) box(scene, x, 0.36, z, 0.108, 0.72, 0.108, 7554085);
+    box(scene, 0, 0.37, 1.05, 4.25, 0.73, 0.03, 16180930);
+    box(scene, 0, 0.82, 0.428, 4.25, 0.18, 1.23, 8665898, 0.05);
+    box(scene, 0, 0.687, 0.452, 4.27, 0.334, 1.25, 16773328, 0.04);
     const dishes = Array.from({ length: 4 }, (_, k) => {
       const x = (k - 1.5) * 0.977;
       const g = group(scene, x, 0.922, 0.72);
@@ -48431,7 +47899,7 @@ void main() {
       if (k === 0) {
         cyl(g, 0, 0.13, 0, 0.32, 0.117, 14650914, 0.26, 3).rotation.y = pi / 2;
         for (let j = 0; j < 19; j++)
-          orb(g, sin7(j * 6.8) * 0.11, 0.193, cos7(j * 32) * 0.109, 0.018, 8e-3, 0.01, 16769451);
+          orb(g, sin8(j * 6.8) * 0.11, 0.193, cos8(j * 32) * 0.109, 0.018, 8e-3, 0.01, 16769451);
       } else if (k === 1) {
         cyl(g, 0, 0.27, 0, 0.144, 0.38, 6660061, 0.152);
         cyl(g, 0, 0.455, 0, 0.155, 0.059, 12578303);
@@ -48444,7 +47912,7 @@ void main() {
         for (let j = 0; j < 4; j++) {
           cyl(g, 0, 0.111 + j * 0.069, 0, 0.207, 0.069, 11562034);
           for (let l = 0; l < 11; l++)
-            orb(g, 0.137 * sin7(l * 7), 0.354, 0.117 * cos7(l * 12), 0.025, 0.018, 0.027, 3940377);
+            orb(g, 0.137 * sin8(l * 7), 0.354, 0.117 * cos8(l * 12), 0.025, 0.018, 0.027, 3940377);
         }
       return g;
     });
@@ -48454,7 +47922,7 @@ void main() {
       people.forEach((q2, j) => q2.act(t, r ? ok ? "dance" : "shock" : j === i ? "wave" : "stand", j * 0.9));
       dishes.forEach((d, j) => {
         if (i === 0 && r > 0) return;
-        d.position.y = 0.922 + (a2 === j ? 0.31 + 0.07 * cos7(t * 13) : 0) + (!ok && r ? 1.12 * Math.max(0, sin7(r * 4 + j * 0.14)) : 0);
+        d.position.y = 0.922 + (a2 === j ? 0.31 + 0.07 * cos8(t * 13) : 0) + (!ok && r ? 1.12 * Math.max(0, sin8(r * 4 + j * 0.14)) : 0);
         d.rotation.x = !ok && r ? r * 4 : 0;
       });
       if (i === 0 && r > 0) {
@@ -48476,7 +47944,7 @@ void main() {
     };
   }
   function interior({ n, i, scene, cam }) {
-    const animate = { 2: home, 4: clinic2, 5: studio, 6: exam }[n](scene);
+    const animate = { 2: home, 4: clinic, 5: studio, 6: exam }[n](scene);
     const people = (n === 5 ? ["Z01", ["G21", "G23", "G22"][i], "07"] : n === 2 ? ["Z03", "G26"] : n === 4 ? ["G22", "G18"] : ["G34", "37"]).map((id, k) => {
       const person = performer(
         scene,
@@ -48512,20 +47980,20 @@ void main() {
       const z = ease5(r * 0.9);
       view(
         cam,
-        [0.12 * sin7(t * 0.99), 1.54 + 0.054 * sin7(t * 1.4), n === 5 ? 3.98 - 0.46 * z - 0.56 * heckle : 4.13],
+        [0.12 * sin8(t * 0.99), 1.54 + 0.054 * sin8(t * 1.4), n === 5 ? 3.98 - 0.46 * z - 0.56 * heckle : 4.13],
         [0, 1.12 + 0.15 * heckle, 0],
         34
       );
     };
   }
-  function wedding3({ scene, cam, i }) {
+  function wedding2({ scene, cam, i }) {
     scene.background = new Color(2819639);
     const floor = surface(4797530, 0.26, 0.25);
-    box2(scene, 0, -0.09, 0, 18, 0.15, 18, floor);
+    box(scene, 0, -0.09, 0, 18, 0.15, 18, floor);
     const colors = [16203141, 4447205, 12347135, 16757816];
     for (let k = 0; k < 28; k++) {
       const x = (k % 7 - 3) * 1.23, z = 1 - Math.floor(k / 7) * 1.23;
-      box2(
+      box(
         scene,
         x,
         0,
@@ -48553,7 +48021,7 @@ void main() {
           new MeshBasicMaterial({ color: 16763247 })
         );
     }
-    box2(scene, 0, 2.02, -3.05, 2.82, 0.514, 0.093, lettering("אולמי עד שהמוות", "#39002d", "#ffec80"));
+    box(scene, 0, 2.02, -3.05, 2.82, 0.514, 0.093, lettering("אולמי עד שהמוות", "#39002d", "#ffec80"));
     const bulbs = new InstancedMesh(
       new SphereGeometry(0.032, 6, 5),
       new MeshBasicMaterial({ color: 16771501 }),
@@ -48563,20 +48031,20 @@ void main() {
       const x = (k % 45 - 22) * 0.199;
       bulbs.setMatrixAt(
         k,
-        new Matrix4().makeTranslation(x, 2.78 - 0.33 * Math.floor(k / 45) + 0.34 * cos7(x * 1.5), -2.61)
+        new Matrix4().makeTranslation(x, 2.78 - 0.33 * Math.floor(k / 45) + 0.34 * cos8(x * 1.5), -2.61)
       );
     }
     scene.add(bulbs);
-    for (const sign2 of [-1, 1]) {
-      const x = sign2 * 2.76;
-      cyl(scene, x, 0.494, -1.18, 0.147, 0.989, gold5, 0.098);
-      cyl(scene, x, 1, -1.18, 0.127, 0.19, gold5, 0.26);
+    for (const sign3 of [-1, 1]) {
+      const x = sign3 * 2.76;
+      cyl(scene, x, 0.494, -1.18, 0.147, 0.989, gold4, 0.098);
+      cyl(scene, x, 1, -1.18, 0.127, 0.19, gold4, 0.26);
       for (let k = 0; k < 16; k++)
         orb(
           scene,
-          x + 0.226 * sin7(k * 7),
-          1.237 + 0.148 * sin7(k * 2),
-          -1.15 + 0.165 * cos7(k),
+          x + 0.226 * sin8(k * 7),
+          1.237 + 0.148 * sin8(k * 2),
+          -1.15 + 0.165 * cos8(k),
           0.126,
           0.115,
           0.119,
@@ -48600,11 +48068,11 @@ void main() {
       return a2;
     });
     const player = performer(scene, ["12", "65", "02", "02"][i], i ? 3490162 : 16774373, "suit");
-    const bouquet = group(scene);
+    const bouquet2 = group(scene);
     for (let k = 0; k < 10; k++) {
-      const x = sin7(k * 3.9) * 0.136, z = cos7(k * 3.9) * 0.12;
-      rod(bouquet, [0, -0.275, 0], [x, 0, z], 0.011, 2135125);
-      orb(bouquet, x, 0.04 * sin7(k * 3), z, 0.087, 0.094, 0.085, k % 3 ? 16720479 : 16770509);
+      const x = sin8(k * 3.9) * 0.136, z = cos8(k * 3.9) * 0.12;
+      rod(bouquet2, [0, -0.275, 0], [x, 0, z], 0.011, 2135125);
+      orb(bouquet2, x, 0.04 * sin8(k * 3), z, 0.087, 0.094, 0.085, k % 3 ? 16720479 : 16770509);
     }
     const particles = new InstancedMesh(
       new BoxGeometry(0.031, 0.068, 0.011),
@@ -48619,28 +48087,28 @@ void main() {
       if (i === 3)
         view(
           cam,
-          [0.21 * sin7(t * 0.97), 1.54 + 0.154 * sin7(t * 0.641), 2.91 + 0.22 * sin7(t * 1.6)],
+          [0.21 * sin8(t * 0.97), 1.54 + 0.154 * sin8(t * 0.641), 2.91 + 0.22 * sin8(t * 1.6)],
           [0, 1.321, 0],
           39
         );
       player.root.position.x = (a2 - 0.5) * 2 * z * Math.tan(fov2 * pi / 360) * cam.aspect;
       player.act(t, ok === false ? "cry" : "dance", 2);
       dancers.forEach((d, j) => d.act(t, "dance", j * 3.67));
-      const f = clamp3((t - 1.11) / 1.62);
-      bouquet.visible = t > 1.11 && i !== 3;
-      bouquet.position.set(
+      const f = clamp2((t - 1.11) / 1.62);
+      bouquet2.visible = t > 1.11 && i !== 3;
+      bouquet2.position.set(
         -2.04 + 3.061 * f,
-        1.3 + f * 0.674 + 3.94 * f * (1 - f) + 0.071 * Math.abs(sin7(t * 7)),
+        1.3 + f * 0.674 + 3.94 * f * (1 - f) + 0.071 * Math.abs(sin8(t * 7)),
         -0.944
       );
-      bouquet.rotation.z = f * 4 * pi + 0.2 * sin7(t * 6);
+      bouquet2.rotation.z = f * 4 * pi + 0.2 * sin8(t * 6);
       if (f === 1 && i !== 3) dancers[3].act(t, "shock", 2);
-      dancers[2].spine.rotation.z = 0.34 * sin7(t * 6);
-      dancers[0].root.rotation.y = 0.91 * sin7(t * 4);
+      dancers[2].spine.rotation.z = 0.34 * sin8(t * 6);
+      dancers[0].root.rotation.y = 0.91 * sin8(t * 4);
       mirror.rotation.y = t * 2;
-      beam.position.x = sin7(t * 3) * 2.31;
+      beam.position.x = sin8(t * 3) * 2.31;
       for (let j = 0; j < 120; j++) {
-        const x = j * 3.81 % 7 - 3.5 + 0.17 * cos7(t * 3 + j);
+        const x = j * 3.81 % 7 - 3.5 + 0.17 * cos8(t * 3 + j);
         particles.setMatrixAt(
           j,
           new Matrix4().makeRotationY(j + t * 5).setPosition(
@@ -48655,7 +48123,7 @@ void main() {
   }
   function supermarket({ scene, cam, i }) {
     scene.background = new Color(1384496);
-    box2(scene, 0, -0.06, 0, 8, 0.11, 9, 7891284);
+    box(scene, 0, -0.06, 0, 8, 0.11, 9, 7891284);
     const containers = new InstancedMesh(
       new BoxGeometry(0.197, 0.236, 0.168),
       new MeshStandardMaterial(),
@@ -48663,7 +48131,7 @@ void main() {
     );
     const hues = [15706449, 8236692, 9511226, 15850668, 13058404, 4233929];
     for (let l = 0; l < 4; l++) {
-      box2(scene, 0, 0.27 + l * 0.409, -1.29, 8, 0.05, 0.665, 3949653);
+      box(scene, 0, 0.27 + l * 0.409, -1.29, 8, 0.05, 0.665, 3949653);
       for (let k = 0; k < 32; k++) {
         const j = l * 32 + k;
         containers.setMatrixAt(j, new Matrix4().makeTranslation((k - 15.5) * 0.225, 0.43 + l * 0.409, -1.146));
@@ -48671,11 +48139,11 @@ void main() {
       }
     }
     scene.add(containers);
-    box2(scene, 0, 2.19, -1.5, 4.88, 0.5, 0.12, lettering("קפואים 24/7 • אין החזרות", "#a31c2b", "#fcffe0"));
+    box(scene, 0, 2.19, -1.5, 4.88, 0.5, 0.12, lettering("קפואים 24/7 • אין החזרות", "#a31c2b", "#fcffe0"));
     const cue = beats_default[6].items[[0, 4, 9][i]];
     const actors = [...shiftCrew[i], cue.after].map((id) => performer(scene, id, navy2, "suit"));
     const cart = expressCart(scene);
-    const marker = box2(
+    const marker = box(
       scene,
       1.03,
       1.24,
@@ -48700,15 +48168,15 @@ void main() {
   function ritual({ scene, cam, n, i }) {
     const occult = n === 9;
     const walnut = surface(occult ? 7092005 : 749140, 0.02, 0.64);
-    for (let j = -8; j <= 8; j++) box2(scene, j * 0.375, -0.052, 0, 0.372, 0.101, 5, walnut, 7e-3);
+    for (let j = -8; j <= 8; j++) box(scene, j * 0.375, -0.052, 0, 0.372, 0.101, 5, walnut, 7e-3);
     const look = group(scene, 0, 0, 0);
     const tilt = occult ? 0.36 : 0.163, dist = 4;
     const point = (x, y, h) => {
-      const ratio = (dist * cos7(tilt) - h) / (cos7(tilt) - (340 - y) * sin7(tilt) / 1200);
+      const ratio = (dist * cos8(tilt) - h) / (cos8(tilt) - (340 - y) * sin8(tilt) / 1200);
       return [
         (x - 675) * ratio / 1200,
         h,
-        dist * sin7(tilt) - ratio * (sin7(tilt) + (340 - y) * cos7(tilt) / 1200)
+        dist * sin8(tilt) - ratio * (sin8(tilt) + (340 - y) * cos8(tilt) / 1200)
       ];
     };
     const lights2 = [
@@ -48719,24 +48187,24 @@ void main() {
     ];
     const flames = lights2.flatMap(
       ([x, z], k) => [0, 1, 2].map((j) => {
-        const g = group(scene, x + 0.141 * j, 0, z + 0.145 * sin7(j * 2)), h = 0.144 + 0.08 * (k + j) % 0.22;
+        const g = group(scene, x + 0.141 * j, 0, z + 0.145 * sin8(j * 2)), h = 0.144 + 0.08 * (k + j) % 0.22;
         cyl(g, 0, 0.023, 0, 0.089, 0.048, metal);
         cyl(g, 0, h / 2, 0, 0.064, h, occult ? 16766873 : 16739995);
         cyl(g, 0, h, 0, 8e-3, 0.049, 3416341);
         return orb(g, 0, h + 0.069, 0, 0.028, 0.073, 0.028, new MeshBasicMaterial({ color: 16772468 }));
       })
     );
-    for (const sign2 of [-1, 1]) {
+    for (const sign3 of [-1, 1]) {
       const flame = new PointLight(occult ? 16742433 : 16356446, 1.94, 2.43);
-      flame.position.set(sign2 * 1.5, 0.442, sign2 * 0.7);
+      flame.position.set(sign3 * 1.5, 0.442, sign3 * 0.7);
       scene.add(flame);
     }
     const tray = surface(occult ? 5121869 : 1150046, 0.12, 0.36);
     cyl(scene, 0, 0.026, 0, 1.071, 0.052, tray, 1.071, 80);
     for (const radius of [0.819, 0.961, 1.065])
-      mesh(scene, new TorusGeometry(radius, 0.011, 8, 90), gold5, 0, 0.061, 0).rotation.x = pi / 2;
+      mesh(scene, new TorusGeometry(radius, 0.011, 8, 90), gold4, 0, 0.061, 0).rotation.x = pi / 2;
     for (let j = 0; j < 48; j++)
-      orb(scene, cos7(j * pi / 24) * 1.015, 0.064, sin7(j * pi / 24) * 1.015, 0.012, 0.013, 0.012, gold5);
+      orb(scene, cos8(j * pi / 24) * 1.015, 0.064, sin8(j * pi / 24) * 1.015, 0.012, 0.013, 0.012, gold4);
     const face3 = head(look, occult ? ["37", "09", "04"][i] : ["02", "07", "02"][i]);
     face3.rotation.x = -pi / 2 + 0.36;
     const witness = group(scene);
@@ -48745,10 +48213,10 @@ void main() {
     const crown = group(scene);
     if (occult) {
       mesh(crown, new TorusGeometry(0.1, 0.018, 10, 26), 14540251, 0, 0, 0).rotation.x = -pi / 2;
-      box2(crown, 0.124, 0.012, 0, 0.2, 0.027, 0.051, gold5, 8e-3);
-      box2(crown, 0.212, 0.012, 0.034, 0.033, 0.026, 0.074, gold5);
-      box2(crown, 0.152, 0.012, 0.033, 0.032, 0.026, 0.065, gold5);
-      box2(
+      box(crown, 0.124, 0.012, 0, 0.2, 0.027, 0.051, gold4, 8e-3);
+      box(crown, 0.212, 0.012, 0.034, 0.033, 0.026, 0.074, gold4);
+      box(crown, 0.152, 0.012, 0.033, 0.032, 0.026, 0.065, gold4);
+      box(
         crown,
         -0.089,
         0.013,
@@ -48761,10 +48229,10 @@ void main() {
     } else {
       for (let j = 0; j < 8; j++) {
         const q2 = j * pi / 4;
-        cyl(crown, 0.216 * cos7(q2), 0.094, 0.216 * sin7(q2), 0.093, 0.21, gold5, 2e-3, 5);
-        orb(crown, 0.216 * cos7(q2), 0.206, 0.216 * sin7(q2), 0.028, 0.028, 0.028, 16721520);
+        cyl(crown, 0.216 * cos8(q2), 0.094, 0.216 * sin8(q2), 0.093, 0.21, gold4, 2e-3, 5);
+        orb(crown, 0.216 * cos8(q2), 0.206, 0.216 * sin8(q2), 0.028, 0.028, 0.028, 16721520);
       }
-      cyl(crown, 0, 0, 0, 0.259, 0.089, gold5);
+      cyl(crown, 0, 0, 0, 0.259, 0.089, gold4);
     }
     const vessel = group(scene);
     if (occult) {
@@ -48780,24 +48248,24 @@ void main() {
       );
       cyl(vessel, 0, 0.222, 0, 0.11, 0.024, 12604436);
       for (const y of [0.024, 0.175, 0.241])
-        mesh(vessel, new TorusGeometry(0.102 + 0.073 * y, 7e-3, 8, 32), gold5, 0, y, 0).rotation.x = pi / 2;
+        mesh(vessel, new TorusGeometry(0.102 + 0.073 * y, 7e-3, 8, 32), gold4, 0, y, 0).rotation.x = pi / 2;
     } else {
       for (let j = 0; j < 3; j++) {
         cyl(scene, 0, 0.112 + j * 0.09, 0, 0.321 - j * 0.054, 0.111, j % 2 ? 16753548 : 16768699);
         cyl(scene, 0, 0.161 + j * 0.09, 0, 0.322 - j * 0.054, 0.024, 16772846);
       }
       for (let j = 0; j < 7; j++) {
-        const x = sin7(j * 2.5) * 0.141, z = cos7(j * 2.5) * 0.141;
+        const x = sin8(j * 2.5) * 0.141, z = cos8(j * 2.5) * 0.141;
         cyl(scene, x, 0.405, z, 0.011, 0.151, 16727175);
         orb(scene, x, 0.506, z, 0.018, 0.041, 0.018, new MeshBasicMaterial({ color: 16766574 }));
       }
       for (let j = 0; j < 31; j++) {
         const angle = 0.74 + j * 0.16;
-        box2(
+        box(
           vessel,
-          0.439 * sin7(angle),
+          0.439 * sin8(angle),
           0.126,
-          -0.439 * cos7(angle),
+          -0.439 * cos8(angle),
           0.077,
           0.143,
           0.062,
@@ -48807,32 +48275,32 @@ void main() {
       }
     }
     return (t, r, ok, a2, b2) => {
-      view(cam, [0, dist * cos7(tilt), dist * sin7(tilt)], [0, 0, 0], 2 * Math.atan(340 / 1200) * 180 / pi);
+      view(cam, [0, dist * cos8(tilt), dist * sin8(tilt)], [0, 0, 0], 2 * Math.atan(340 / 1200) * 180 / pi);
       if (occult) {
         vessel.position.set(...point(a2, b2, 0.264));
         vessel.position.y = 0.059;
         vessel.rotation.z = ok === false ? ease5(r / 0.36) * 1.41 : 0;
       } else vessel.rotation.y = -a2;
       flames.forEach((f, j) => {
-        f.scale.y = 0.069 + 0.017 * sin7(t * 13 + j);
-        f.rotation.z = 0.18 * sin7(t * 9 + j * 3);
+        f.scale.y = 0.069 + 0.017 * sin8(t * 13 + j);
+        f.rotation.z = 0.18 * sin8(t * 9 + j * 3);
       });
-      look.position.set(-1.443, 0.297 + 0.031 * sin7(t * 3), 0.16);
-      look.rotation.y = 0.06 * cos7(t * 3);
-      look.rotation.z = 0.184 * sin7(t * 3);
+      look.position.set(-1.443, 0.297 + 0.031 * sin8(t * 3), 0.16);
+      look.rotation.y = 0.06 * cos8(t * 3);
+      look.rotation.z = 0.184 * sin8(t * 3);
       look.scale.setScalar(1.29);
-      witness.position.set(1.429, 0.34, (occult ? -0.75 : -0.676) + 0.058 * sin7(t * 2.7));
-      witness.rotation.z = 0.17 * sin7(t * 4);
+      witness.position.set(1.429, 0.34, (occult ? -0.75 : -0.676) + 0.058 * sin8(t * 2.7));
+      witness.rotation.z = 0.17 * sin8(t * 4);
       crown.position.set(
-        -1.443 + 0.24 * sin7(t * 4),
+        -1.443 + 0.24 * sin8(t * 4),
         0.43,
-        occult ? 0.507 + 0.11 * cos7(4 * t) : -0.224 + 0.042 * sin7(5 * t)
+        occult ? 0.507 + 0.11 * cos8(4 * t) : -0.224 + 0.042 * sin8(5 * t)
       );
-      crown.rotation.set(occult ? 0 : 1.16, occult ? t * 2.36 : 0, sin7(6 * t) * 0.27);
+      crown.rotation.set(occult ? 0 : 1.16, occult ? t * 2.36 : 0, sin8(6 * t) * 0.27);
       if (r > 0) {
-        witness.position.z += 0.194 * sin7(13 * r);
-        look.rotation.z += 0.246 * sin7(11 * r);
-        crown.position.z -= 0.212 * Math.abs(sin7(6 * r));
+        witness.position.z += 0.194 * sin8(13 * r);
+        look.rotation.z += 0.246 * sin8(11 * r);
+        crown.position.z -= 0.212 * Math.abs(sin8(6 * r));
       }
     };
   }
@@ -48845,7 +48313,7 @@ void main() {
       case 7:
         return supermarket(d);
       case 8:
-        return wedding3(d);
+        return wedding2(d);
       case 9:
       case 10:
         return ritual(d);
@@ -48865,9 +48333,9 @@ void main() {
   var born = -1;
   var visages = [];
   var alive = 0;
-  var mic2 = () => void 0;
+  var mic = () => void 0;
   function connectMic(onAir) {
-    mic2 = onAir;
+    mic = onAir;
   }
   var roster = [
     ["X02", "G26", "G22", "G23", "G21", "G34", "Z01", "02"],
@@ -48934,7 +48402,9 @@ void main() {
           failed = true;
         });
       }
-      await loadCast(n === 0 ? [...roster[0], "G18", "G36", "X01", "X03"] : i < 0 ? players(n) : roster[n - 1]);
+      await loadCast(
+        n === 0 ? [...roster[0], "G18", "G36", "X01", "X03"] : i === -20 ? ["Z02", players(n)[1]] : i < 0 ? players(n) : roster[n - 1]
+      );
       if (token !== alive) return;
       const gl = renderer;
       world = new Scene();
@@ -48952,7 +48422,7 @@ void main() {
       const rim = new DirectionalLight(day ? 16768425 : 16767664, 1.1);
       rim.position.set(4, 3, -4);
       world.add(sun, rim, new HemisphereLight(16774376, 12502511, night ? 0.86 : 1.85));
-      action = n === 0 ? i === 3 ? setStage({ n: 1, i: 0, scene: world, cam: camera }) : [restaurant, ambulance, hospital][i](world, camera) : (i < 0 ? film : setStage)({ n, i, scene: world, cam: camera });
+      action = n === 0 ? i === 3 ? setStage({ n: 1, i: 0, scene: world, cam: camera }) : [restaurant, ambulance, hospital][i](world, camera) : (i === -20 ? dispatch : i < 0 ? film : setStage)({ n, i, scene: world, cam: camera });
       world.traverse((o) => {
         if (o.userData.portrait) visages.push({ node: o, roll: o.rotation.z });
       });
@@ -48966,8 +48436,8 @@ void main() {
   }
   var q = new Quaternion();
   function cameraFacing(t) {
-    const live = mic2();
-    const speaking = live?.id.startsWith("zcut") ? "Z01" : live?.id.slice(0, 3);
+    const live = mic();
+    const speaking = live?.id.startsWith("zreply") ? "Z02" : live?.id.startsWith("zcut") ? "Z01" : live?.id.slice(0, 3);
     for (const { node, roll } of visages) {
       const jaw = node.userData.jaw;
       const power = node.userData.castID === speaking && live ? live.level : 0;
@@ -49017,470 +48487,876 @@ void main() {
     }
   };
 
-  // data/show.json
-  var show_default = {
-    title: "ALON BIRTHDAY",
-    locale: "he-IL",
-    mode: "pass-the-keyboard",
-    stageHardLimitActiveSec: 600,
-    unitsPerStage: 3,
-    maxPoints: 1e3,
-    stages: [
-      {
-        id: "captcha",
-        number: 1,
-        title: "מי הרג את אלון?",
-        strap: "החשבון הגיע. אלון זייף מוות. זיו לא קנה את זה.",
-        rule: "קראו את השאלה ולחצו על הפרצוף המתאים.",
-        control: "קליק על תמונה או מקשים 1–3",
-        intro: "יש כאן שישים ושישה אנשים. כולם הביאו אותו צ׳ק.",
-        outro: "אומת בהצלחה. ברכות, גם אתם אלון.",
-        bridge: "אמא קיבלה קוד אימות. אמא נכנסה לגלריה.",
-        window_s: 7,
-        accent: "#DDFF36",
-        look: "לוח אימות ירוק, תשעה תאי צילום, יד פלסטיק ענקית",
-        alon_ids: [
-          "01",
-          "02",
-          "04",
-          "06",
-          "07",
-          "08",
-          "09",
-          "11",
-          "12",
-          "14",
-          "15",
-          "17",
-          "19",
-          "20",
-          "21",
-          "22",
-          "23",
-          "24",
-          "26",
-          "27",
-          "31",
-          "34",
-          "35",
-          "36",
-          "37",
-          "39",
-          "42",
-          "43",
-          "45",
-          "47",
-          "51",
-          "55",
-          "56",
-          "59",
-          "65"
-        ],
-        guest_ids: [
-          "G01",
-          "G02",
-          "G03",
-          "G04",
-          "G05"
-        ]
-      },
-      {
-        id: "phone",
-        number: 2,
-        title: "אמא פתחה את הגלריה",
-        strap: "זיו פרץ לטלפון. אמא עומדת לידו עם המשקפיים.",
-        rule: "פרטי לכספת משמאל, משפחתי לאלבום מימין.",
-        control: "גרירה ימינה או שמאלה • חצים",
-        intro: "אלון הלך לעולמו. אמא מחפשת תמונה שלו שיצא בה נורמלי. זאת שעת חירום שנייה.",
-        outro: "נבחרה תמונה למצבה. זאת עם הפילטר של הכלב.",
-        bridge: "מישהו סימן ״מגיע״ לשבעה. פלוס ארבע.",
-        window_s: 6,
-        accent: "#FF9CCC",
-        look: "טלפון זכוכית עצום, אגודל מתקרב, טפט ורדים שחור",
-        alon_ids: [
-          "01",
-          "03",
-          "05",
-          "06",
-          "11",
-          "19",
-          "20",
-          "23",
-          "26",
-          "33",
-          "39",
-          "42",
-          "46",
-          "48",
-          "50",
-          "64",
-          "66"
-        ],
-        guest_ids: [
-          "G06",
-          "G07",
-          "G08",
-          "G09",
-          "G10"
-        ]
-      },
-      {
-        id: "shiva",
-        number: 3,
-        title: "שבעה אכול כפי יכולתך",
-        strap: "השמועה על הבורקס התפשטה מהר מהבשורה.",
-        rule: "הגישו לפי הסדר שראיתם. מותר לפספס מנה אחת.",
-        control: "מקשים 1–4 או לחיצה על המזון",
-        intro: "השולחן מוכן. משפחה משמאל, מי שבא בגלל הקייטרינג כבר יושב.",
-        outro: "אנחנו משתתפים בצערכם. במיוחד של מי שנשאר לו רק בורקס תרד.",
-        bridge: "זיהוי שגוי במודעה. אלון בסך הכול עשה גבות.",
-        window_s: 9,
-        accent: "#FFC149",
-        look: "אפטר פרטי במתנ״ס, נרות פלסטיק, מפות ניילון, תרמוס זהב",
-        alon_ids: [
-          "09",
-          "10",
-          "15",
-          "21",
-          "24",
-          "25",
-          "30",
-          "34",
-          "35",
-          "37",
-          "39",
-          "43",
-          "47",
-          "52",
-          "53",
-          "57",
-          "60"
-        ],
-        guest_ids: [
-          "G11",
-          "G12",
-          "G13",
-          "G14",
-          "G15"
-        ]
-      },
-      {
-        id: "clinic",
-        number: 4,
-        title: "אף אחד לא חוזר מטורקיה",
-        strap: "אלון טס להחליף פנים לפני שהמלצר יזהה אותו.",
-        rule: "עצרו את מרכז הפנים בדיוק בין שני סימני התפירה.",
-        control: "רווח או לחיצה אחת",
-        intro: "המחיר כולל טיסה, מלון ואוזן אחת לבחירתכם.",
-        outro: "זיהוי פנים נכשל. זוהתה אמא של בעל המכשיר.",
-        bridge: "ועדת החקירה התכנסה. הפנים התפצלו לשתי סיעות.",
-        window_s: 6,
-        accent: "#64EFE5",
-        look: "כיסא טיפולים, פרסומת תיירות אופטימית מדי, פסי יישור בציפוי כרום",
-        alon_ids: [
-          "03",
-          "06",
-          "16",
-          "19",
-          "20",
-          "27",
-          "29",
-          "30",
-          "32",
-          "36",
-          "43",
-          "46",
-          "48",
-          "50",
-          "56",
-          "61",
-          "63",
-          "66"
-        ],
-        guest_ids: [
-          "G16",
-          "G17",
-          "G18",
-          "G19",
-          "G20"
-        ]
-      },
-      {
-        id: "parliament",
-        number: 5,
-        title: "דקת דומייה בצעקות",
-        strap: "הכנסת מתכנסת לדון במי שמשלם על החרא הזה.",
-        rule: "החזיקו כדי לדבר כשהמיקרופון פתוח. שחררו לפני ההשתקה.",
-        control: "רווח בהחזקה או לחיצה ממושכת",
-        intro: "לראשונה בתולדות המשכן ננסה להגיע לנקודה בסוף משפט.",
-        outro: "המשפט עבר בקריאה ראשונה. את ההמשך נקרא אחרי החגים.",
-        bridge: "הפרוטוקול הודלף למשרד החינוך. מחר בגרות.",
-        window_s: 8,
-        accent: "#F5D548",
-        look: "עץ אגוז כבד, וילון קטיפה, מיקרופון ענק, מחוון כושר דיבור",
-        alon_ids: [
-          "07",
-          "08",
-          "16",
-          "22",
-          "23",
-          "27",
-          "37",
-          "38",
-          "45",
-          "49",
-          "54",
-          "55",
-          "60",
-          "64"
-        ],
-        guest_ids: [
-          "G21",
-          "G22",
-          "G23",
-          "G24",
-          "G25"
-        ]
-      },
-      {
-        id: "exam",
-        number: 6,
-        title: "הבגרות בפולנית",
-        strap: "אמא גילתה שאלון חי. היא מקלידה כבר שעתיים.",
-        rule: "קראו את ההודעה ובחרו למה אמא התכוונה.",
-        control: "מקשים 1–3 או לחיצה",
-        intro: "חומר עזר מותר. כולל החברה שאומרת לך מה לענות ואז נרדמת.",
-        outro: "המחברת נשלחה לבדיקה אצל מי שאמרה שלא אכפת לה.",
-        bridge: "המבחנים נשמרו בסניף. המאבטח נרדם עם הטוש ביד.",
-        window_s: 12,
-        accent: "#A9BCFF",
-        look: "מחברת משבצות, נייר קופי, טושים זרחניים וחותמת מקפצת",
-        alon_ids: [
-          "04",
-          "08",
-          "09",
-          "10",
-          "23",
-          "26",
-          "28",
-          "33",
-          "36",
-          "37",
-          "46",
-          "48",
-          "50",
-          "60",
-          "64"
-        ],
-        guest_ids: [
-          "G26",
-          "G27",
-          "G28",
-          "G29",
-          "G30"
-        ]
-      },
-      {
-        id: "cctv",
-        number: 7,
-        title: "המנוח במבצע",
-        strap: "זיו קיבל התראה. המנוח השתמש במועדון בסופר.",
-        rule: "חכו שאלון יופיע ולחצו על המצלמה שלו.",
-        control: "מקשים 1–4 או לחיצה",
-        intro: "משמרת ראשונה. אסור לאכול בקופה. אסור לספור את העובדים בקול.",
-        outro: "דיווחתם על עצמכם. אחראי המשמרת בדרך. מסניף אחר.",
-        bridge: "המצלמות זיהו פלאש. כל הסניף הוזמן לחתונה.",
-        window_s: 8,
-        accent: "#B6FF78",
-        look: "קיר ארבעה מסכי אבטחה, פלסטיק כחול, פלורסנט קר, בלי חושך שמסתיר",
-        alon_ids: [
-          "01",
-          "04",
-          "05",
-          "06",
-          "08",
-          "09",
-          "10",
-          "16",
-          "18",
-          "22",
-          "28",
-          "29",
-          "31",
-          "35",
-          "41",
-          "44",
-          "47",
-          "51",
-          "52",
-          "58",
-          "59",
-          "61",
-          "62",
-          "63",
-          "64",
-          "65"
-        ],
-        guest_ids: [
-          "G31",
-          "G32",
-          "G33",
-          "G34",
-          "G35"
-        ]
-      },
-      {
-        id: "magnet",
-        number: 8,
-        title: "מגנט אחרון לפני הגירושים",
-        strap: "אלון חייב להצטלם עם זיו בלי להיתפס בחיים.",
-        rule: "קראו את הוראת הצלם. הזיזו את אלון פנימה או החוצה לפני הפלאש.",
-        control: "חצים ימינה ושמאלה או גרירת אלון",
-        intro: "יש ארבע מאות מוזמנים. צלם אחד. תמונה אחת פנויה על המקרר.",
-        outro: "המגנטים פותחו. הזוג ביקש לקבל רק את המעטפות.",
-        bridge: "בתמונה מאחור זוהה יו״ר ועד הבית. הלובי מבקש לדבר.",
-        window_s: 6,
-        accent: "#FF82C8",
-        look: "קיר שימר, רצפת אורות מתחלפת, עדשה מלבנית עם חיתוך חי",
-        alon_ids: [
-          "02",
-          "03",
-          "11",
-          "12",
-          "13",
-          "14",
-          "17",
-          "18",
-          "19",
-          "20",
-          "26",
-          "31",
-          "32",
-          "33",
-          "34",
-          "38",
-          "41",
-          "42",
-          "46",
-          "49",
-          "53",
-          "54",
-          "56",
-          "59",
-          "61",
-          "64"
-        ],
-        guest_ids: [
-          "G36",
-          "G37",
-          "G38",
-          "G39",
-          "G40"
-        ]
-      },
-      {
-        id: "seance",
-        number: 9,
-        title: "סיאנס ועד הבית",
-        strap: "ועד הבית מזמן את אלון. הוראת הקבע חזרה.",
-        rule: "העבירו את הכוס במסלול אל האות המוארת בלי לגעת בשוליים.",
-        control: "עכבר או חצים",
-        intro: "אם יש איתנו כאן ישות בחדר, שתזיז רגע את המאזדה.",
-        outro: "יש חיים אחרי המוות. יש גם ריבית על המעלית.",
-        bridge: "הכוס הצביעה על החדר הזה. תסתכלו מה ירוק כאן.",
-        window_s: 8,
-        accent: "#CFACFF",
-        look: "שולחן ועד ישן במבט על, כוס תה מרוקאית, קבלות, נרות ופליז",
-        alon_ids: [
-          "05",
-          "14",
-          "18",
-          "21",
-          "24",
-          "27",
-          "30",
-          "36",
-          "37",
-          "38",
-          "44",
-          "45",
-          "51",
-          "52",
-          "53",
-          "57",
-          "62",
-          "63"
-        ],
-        guest_ids: [
-          "G41",
-          "G42",
-          "G43",
-          "G44",
-          "G45"
-        ]
-      },
-      {
-        id: "tray",
-        number: 10,
-        title: "פלישת האלונים",
-        strap: "כולם טוענים שהם אלון. אף אחד לא השאיר טיפ.",
-        rule: "כוונו את הפתח במגן אל החץ המואר.",
-        control: "חצים ימינה ושמאלה או בחירת צד בעכבר",
-        intro: "לפי הנתונים שלנו, אחד העותקים הצליח לצאת מהמסך.",
-        outro: "עותק מספר שישים ושבע נמצא בחדר. שיהיה במזל טוב, אלון.",
-        bridge: "המדפסת מבקשת עוגה. הגיע הזמן להכריז על הזוכה.",
-        window_s: 6,
-        accent: "#6CFF61",
-        look: "מגש אמרלד עם ארבעה פתחים, עוגת קומות, ספרינקלים כמו גשם באולפן",
-        alon_ids: [
-          "01",
-          "02",
-          "03",
-          "04",
-          "05",
-          "06",
-          "07",
-          "08",
-          "12",
-          "13",
-          "22",
-          "23",
-          "25",
-          "28",
-          "31",
-          "32",
-          "39",
-          "40",
-          "41",
-          "42",
-          "43",
-          "45",
-          "48",
-          "49",
-          "54",
-          "55",
-          "56",
-          "57",
-          "58",
-          "59",
-          "60",
-          "61",
-          "62",
-          "63",
-          "64",
-          "65",
-          "66"
-        ],
-        guest_ids: [
-          "G46",
-          "G47",
-          "G48",
-          "G49",
-          "G50"
-        ]
+  // src/evidence.ts
+  var { sin: sin9, cos: cos9, PI: PI7 } = Math;
+  var metal2 = ["#707681", "#ecf6ff", "#a6afc0", "#65657e", "#c6d1d4"];
+  var progress = (t, a2, b2) => Math.min(1, Math.max(0, (t - a2) / (b2 - a2)));
+  function ease6(t, a2, b2) {
+    const k = progress(t, a2, b2);
+    return k * k * (3 - 2 * k);
+  }
+  function land(t, a2, b2) {
+    const k = progress(t, a2, b2) - 1;
+    return 1 + 2.42 * k * k * k + 1.42 * k * k;
+  }
+  function at(c2, x, y, angle, scale2, draw2) {
+    if (scale2 <= 1e-3) return;
+    c2.save();
+    c2.translate(x, y);
+    c2.rotate(angle);
+    c2.scale(scale2, scale2);
+    draw2();
+    c2.restore();
+  }
+  function shape2(c2, fill, ...points2) {
+    line(c2, fill, 1, points2, true);
+  }
+  function path(c2, data, fill) {
+    c2.fillStyle = fill;
+    c2.fill(new Path2D(data));
+  }
+  function shine(c2, x, y, r, color2 = paper) {
+    if (r < 0.5) return;
+    shape2(
+      c2,
+      color2,
+      [x, y - r],
+      [x + 0.16 * r, y - 0.14 * r],
+      [x + 0.78 * r, y],
+      [x + 0.16 * r, y + 0.14 * r],
+      [x, y + r],
+      [x - 0.16 * r, y + 0.14 * r],
+      [x - 0.78 * r, y],
+      [x - 0.16 * r, y - 0.14 * r]
+    );
+  }
+  function halo(c2, x, y, r, color2) {
+    box2(c2, x - r, y - r, 2 * r, 2 * r, 0, glow2(c2, x, y, r, color2 + "66", color2 + "00"));
+  }
+  function block(c2, x, y, w, h, r, top, side = ink3, d = 9) {
+    box2(c2, x, y + d, w, h, r, side);
+    box2(c2, x, y, w, h, r, top);
+    box2(c2, x + r, y + 2, w - r * 2, 2, 1, "#ffffff69");
+  }
+  function sheet(c2, w, h, col = paper) {
+    box2(c2, -w / 2 + 9, -h / 2 + 15, w, h, 5, "#10091e59");
+    block(c2, -w / 2, -h / 2, w, h, 5, gradient(c2, -w / 2, -h / 2, w, h, "#fffefa", col, "#e4cba6"), "#ae967e", 5);
+    shape2(c2, "#b7896955", [w / 2 - 46, -h / 2], [w / 2, -h / 2 + 42], [w / 2 - 49, -h / 2 + 47]);
+    shape2(c2, "#fff9de", [w / 2 - 45, -h / 2], [w / 2, -h / 2 + 41], [w / 2 - 45, -h / 2 + 41]);
+  }
+  function barcode(c2, x, y, w, h, color2 = ink3) {
+    for (let i = 0; i < w - 3; i += 3 + i * 7 % 5) box2(c2, x + i, y, 1 + i % 3, h, 0, color2);
+  }
+  function bolt(c2, x, y, r = 6) {
+    disc(c2, x, y + 2, r + 1, "#100e24a8");
+    disc(c2, x, y, r, gradient(c2, x - r, y - r, r, 2 * r, ...metal2));
+    line(c2, "#343042", r * 0.3, [
+      [x - r * 0.48, y + r * 0.48],
+      [x + r * 0.48, y - r * 0.48]
+    ]);
+  }
+  function spill(c2, x, y, t, count, colors) {
+    if (t < 0 || t > 2) return;
+    c2.save();
+    c2.globalAlpha *= 1 - ease6(t, 1, 1.9);
+    for (let i = 0; i < count; i++) {
+      const v = 115 + 73 * (i % 6), a2 = i * 2.4;
+      at(
+        c2,
+        x + v * t * cos9(a2),
+        y + (v * sin9(a2) * 0.72 - 174) * t + 160 * t * t,
+        t * 8 + i,
+        0.78 + 0.17 * (i % 4),
+        () => {
+          box2(c2, -6, -3, 12, 6, 2, colors[i % colors.length]);
+        }
+      );
+    }
+    c2.restore();
+  }
+  var palettes = [
+    ["#40243b", "#fc915b", "#ffe18c"],
+    ["#131638", "#5564d6", "#77f4fc"],
+    ["#762739", "#eb9552", "#ffe177"],
+    ["#062547", "#5bbed2", "#b1fbfb"],
+    ["#231932", "#bb804a", "#fedc8a"],
+    ["#11313a", "#47b99a", "#affccd"],
+    ["#211944", "#4389b6", "#dcff56"],
+    ["#35142f", "#973780", "#ffe2a5"],
+    ["#080e2a", "#34476d", "#69ffe6"],
+    ["#4d134f", "#b33d72", "#ffed64"]
+  ];
+  function place(c2, n, t) {
+    const [night, light, accent] = palettes[n - 1], shadow = "#110c25";
+    box2(c2, 0, 0, 1350, 680, 0, gradient(c2, 0, 0, 0, 520, night, light, night));
+    halo(c2, 670, 340, 720, accent);
+    c2.save();
+    c2.translate(-10 * sin9(t * 0.62), 0);
+    if (n === 1) {
+      disc(c2, 1010, 241, 91, "#ffe296");
+      for (let j = 0; j < 2; j++) {
+        const fill = j ? "#372037" : "#94444a";
+        for (let i = 0; i < 8; i++) disc(c2, i * 214, 454 + 49 * j, 230, fill, 112 + 45 * sin9(i + j));
+        for (let i = 0; i < 14; i++) {
+          const x = i * 107 - 25 + j * 40, y = 326 + 47 * j + sin9(i + j) * 33;
+          box2(c2, x, y, 66, 77, 25, fill);
+          box2(c2, x - 10, y + 57, 86, 70, 2, fill);
+          disc(c2, x + 49, y + 28, 13, "#120e2a32");
+        }
       }
-    ]
+      for (const x of [38, 122, 232, 1100, 1240, 1322]) {
+        const h = 85 + 100 * Math.abs(cos9(x));
+        disc(c2, x, 383 - h * 0.6, 34, shadow, h);
+        box2(c2, x - 8, 341, 16, 151, 1, shadow);
+      }
+    } else if (n === 2 || n === 6) {
+      for (let j = 0; j < 2; j++) {
+        const x = j ? 1020 : 5;
+        box2(c2, x, 87, 319, 350, 5, night);
+        box2(c2, x + 12, 99, 295, 325, 4, gradient(c2, 0, 99, 0, 325, night, accent + "a1"));
+        if (n === 2) disc(c2, x + 160, 219, 60, "#b7fcff8c");
+        for (let i = 0; i < 13; i++) box2(c2, x + 8, 96 + 25 * i, 303, 12, 1, "#12102989");
+        for (let i = 0; i < 3; i++) box2(c2, x + 77 * i, 93, 8, 340, 1, night);
+        for (let i = 0; i < 9; i++) {
+          const a2 = i * 0.39 - 1.48;
+          at(c2, x + 147, 435, a2, 1, () => disc(c2, 0, -61, 14, "#14122d", 77 + i * 3));
+        }
+      }
+      if (n === 6)
+        for (const x of [157, 1189]) {
+          disc(c2, x, 222, 108, night);
+          disc(c2, x, 222, 99, "#84d7be");
+          for (let i = 0; i < 12; i++) disc(c2, x + 83 * sin9(i * PI7 / 6), 222 - 83 * cos9(i * PI7 / 6), 5, night);
+          for (const speed2 of [1, 12]) {
+            const a2 = speed2 * t * 0.42 + x, h = speed2 === 1 ? 46 : 76;
+            line(c2, night, 9, [
+              [x, 222],
+              [x + sin9(a2) * h, 222 - cos9(a2) * h]
+            ]);
+          }
+        }
+      else for (let i = 0; i < 24; i++) disc(c2, i * 63, 158 + Math.cos(i) * 44, 11, accent + "4a");
+    } else if (n === 3 || n === 8) {
+      for (const x of [0, 1350]) {
+        shape2(c2, light + "95", [x, -20], [564, 431], [1034, 443], [x + 160, -20]);
+        shape2(c2, night, [x - 210, 0], [x + 220, 0], [x + 33, 225], [x + 139, 480], [x - 114, 480]);
+      }
+      if (n === 3)
+        for (let i = 0; i < 7; i++) {
+          const x = i * 222 + 20;
+          disc(c2, x, 372, 98, night, 54);
+          disc(c2, x, 314, 14, night, 10);
+          box2(c2, x - 109, 373, 218, 60, 8, "#1b1225");
+          box2(c2, x - 109, 372, 218, 6, 3, accent + "85");
+        }
+      if (n === 8)
+        for (const x of [125, 1209]) {
+          line(c2, night, 4, [
+            [x, 0],
+            [x, 192]
+          ]);
+          disc(c2, x, 219, 71, glow2(c2, x - 25, 191, 105, "#ffe8ac", "#583258"));
+          for (let j = -4; j <= 4; j++) {
+            const w = Math.sqrt(1 - (j / 4.55) ** 2);
+            for (let i = -4; i <= 4; i++) {
+              const y = 219 + j * 14, u = x + i * 14 * w;
+              box2(c2, u - 6 * w, y - 6, 12 * w, 12, 1, cos9(i + j + t * 2.3) > 0.51 ? "#fdfff2bc" : "#28093455");
+            }
+          }
+          shine(c2, x + 41 * sin9(t * 3), 196, 24);
+        }
+      for (let j = 0; j < 2; j++) {
+        const cord = [];
+        for (let i = 0; i < 30; i++) cord.push([i * 48 - 20, 82 + 113 * j + 66 * Math.cos(i * 0.38 + j)]);
+        line(c2, night, 4, cord);
+        for (const [x, y] of cord) {
+          const r = 7 + 2 * sin9(t * 2 + x);
+          disc(c2, x, y + 8, r + 9, accent + "22");
+          disc(c2, x, y + 8, r, accent);
+        }
+      }
+    } else if (n === 4) {
+      for (let i = 0; i < 9; i++) {
+        const x = i * 193 - 70;
+        disc(c2, x, 322 + 40 * sin9(i), 190, "#e5fffe78", 63);
+        box2(c2, x, 395, 161, 50, 0, night);
+      }
+      at(c2, 1400 - 165 * t, 366 - t * 31, -0.21, 1.1, () => {
+        path(
+          c2,
+          "M-132 -4L-145 -42L-130 -42L-100 -17L-7 -17L-37 -56L-16 -56L49 -17Q115 -21 129 -2Q120 13 50 12L-119 9Z",
+          night
+        );
+      });
+      for (let i = 0; i < 7; i++) box2(c2, i * 259, 0, 22, 452, 0, "#152539");
+      box2(c2, -20, 150, 1400, 12, 0, "#152539");
+    } else if (n === 5) {
+      for (let i = 0; i < 18; i++) {
+        const x = i * 83 - 21;
+        box2(c2, x, 0, 52, 420, 0, gradient(c2, x, 0, 52, 0, night, light + "ac", night));
+      }
+      for (let j = 0; j < 3; j++) {
+        const y = 219 + j * 86;
+        for (let i = 0; i < 12; i++) box2(c2, i * 128 - 53 + j % 2 * 64, y, 106, 75, 22, "#391f33");
+        block(c2, -20, y + 35, 1400, 60, 4, gradient(c2, 0, y + 36, 0, 60, "#734533", "#312031"));
+        box2(c2, -20, y + 35, 1400, 7, 1, accent + "c9");
+      }
+    } else if (n === 7) {
+      for (let i = 0; i < 3; i++) {
+        const y = 130 + i * 103;
+        for (let j = 0; j < 31; j++) {
+          const x = j * 48 - 40, h = 48 + 24 * cos9(j + i);
+          box2(c2, x, y + 67 - h, 42, h, 3, ["#454072", "#396287", "#8ab4c6", "#284768"][(i + j) % 4]);
+          box2(c2, x + 3, y + 54 - h, 36, 16, 4, "#191939");
+          box2(c2, x + 3, y + 75 - h, 36, h / 2, 1, "#99cdda5a");
+        }
+        block(c2, -20, y + 67, 1400, 15, 1, night, "#233967");
+        for (let j = 0; j < 12; j++) box2(c2, j * 125, y + 68, 45, 12, 1, "#dfff38aa");
+      }
+    } else if (n === 9) {
+      for (let j = 0; j < 9; j++)
+        for (let i = 0; i < 12; i++) box2(c2, i * 147 - j % 2 * 75 - 22, 55 * j, 143, 51, 4, "#070f2d61");
+      for (const x of [40, 190, 1145, 1280]) {
+        box2(c2, x, -10, 44, 486, 0, gradient(c2, x, 0, 44, 0, night, "#2f4861", night));
+        for (const y of [126, 372]) box2(c2, x - 7, y, 58, 22, 6, night);
+      }
+      for (let i = 0; i < 7; i++) disc(c2, 157 * i + 55 * sin9(t + i), 394, 227, "#74ffdf0e", 75 + 37 * sin9(i + t));
+    } else {
+      for (let i = 0; i < 24; i++) {
+        const a2 = i * TAU2 / 24 + t * 0.07;
+        shape2(
+          c2,
+          "#ffdaa61a",
+          [675, 340],
+          [675 + 970 * cos9(a2), 340 + 970 * sin9(a2)],
+          [675 + 970 * cos9(a2 + 0.12), 340 + 970 * sin9(a2 + 0.12)]
+        );
+      }
+      for (let i = 0; i < 14; i++) {
+        const x = (i < 7 ? 0 : 1060) + 51 * (i % 7), y = 93 + i * 74 % 331 + 21 * sin9(t + i);
+        line(c2, paper + "88", 2, [
+          [x, y],
+          [x + 13, y + 218]
+        ]);
+        disc(c2, x, y, 50, ["#aa5078", "#4562ab", "#d58b43"][i % 3], 63);
+        disc(c2, x - 19, y - 27, 10, "#ffedde85", 15);
+      }
+    }
+    c2.restore();
+    box2(c2, 0, 427, 1350, 253, 0, gradient(c2, 0, 427, 0, 238, light, night, shadow));
+    box2(c2, 0, 427, 1350, 4, 0, accent + "8f");
+    for (let i = -12; i <= 12; i++)
+      line(c2, "#160c261f", 2, [
+        [675 + i * 78, 430],
+        [675 + i * 240, 690]
+      ]);
+    for (let i = 0; i < 32; i++) {
+      const x = (i * 317 + 20 * t) % 1380, y = 414 - (i * 187 + 26 * t) % 410;
+      disc(c2, x, y, 1.7 + i % 5, accent + "64");
+    }
+    box2(c2, 0, 0, 1350, 680, 0, glow2(c2, 675, 318, 870, "#12102600", "#0c071ca6"));
+  }
+  var parking = (c2, t) => {
+    const window2 = land(t, 0.05, 1.42), card = land(t, 2.3, 4.17), lift = ease6(t, 6.1, 7.82);
+    at(c2, 1125, 347, 0, 1, () => {
+      at(c2, 27, -106, 1.37 * lift, 1, () => {
+        block(c2, -582, -21, 596, 42, 10, paper, "#ab773d");
+        for (let j = 0; j < 7; j++)
+          shape2(c2, "#b42831", [-562 + j * 84, -20], [-523 + j * 84, -20], [-541 + j * 84, 21], [-580 + j * 84, 21]);
+      });
+      block(c2, -86, -158, 182, 316, 21, gradient(c2, -86, 0, 177, 0, "#be4916", "#ffba43", "#ee7324", "#8b301c"));
+      block(c2, -66, -134, 142, 109, 16, ink3, "#7c3d2c", 3);
+      const lamp = t > 5.68 ? "#a6fe60" : "#fb6147";
+      halo(c2, 4, -81, 81, lamp);
+      disc(c2, 4, -81, 39, lamp);
+      arc3(c2, 4, -81, 41, 6, "#63606e");
+      block(c2, -59, 3, 128, 31, 5, "#2c1f2c");
+      label(c2, "יציאה", 4, 92, 41, ink3, 154);
+    });
+    at(c2, 340 - 660 * (1 - window2), 331, 0, 1, () => {
+      block(c2, -492, -197, 642, 358, 39, gradient(c2, 0, -202, 0, 358, "#fff6db", "#c1b1b0", paper));
+      block(c2, -482, -175, 603, 236, 28, ink3, "#b0a4ab");
+      box2(c2, -457, -160, 559, 198, 22, gradient(c2, 0, -169, 0, 214, "#1f445b", "#80acbe"));
+      for (const x of [-254, -207, -115])
+        shape2(c2, "#fef7fd36", [x, -159], [x + 30, -159], [x + 131, 38], [x + 105, 38]);
+      box2(c2, -473, 88, 623, 47, 0, "#d3442e");
+      for (let i = 0; i < 4; i++) box2(c2, -365 + 66 * i, 86, 30, 51, 0, paper);
+      block(c2, -45, 68, 139, 25, 11, gradient(c2, 0, 68, 0, 30, ...metal2));
+      at(c2, -186 + card * 425, 9 - 58 * card, -0.08 - 0.055 * sin9(t * 2), land(t, 2, 3.17), () => {
+        path(
+          c2,
+          "M-330 3Q-218 -96 -99 -69Q-16 -88 28 -34L3 65L-297 70Z",
+          gradient(c2, 0, -74, 0, 143, "#fff7ec", "#e8e1da", "#938fa7")
+        );
+        path(c2, "M-260 58Q-254 4 -112 -23Q-211 18 -217 63L-173 62Q-138 -8 -61 -31Q-112 14 -104 63Z", "#68608258");
+        block(c2, -8, -102, 328, 187, 17, gradient(c2, -8, -102, 321, 190, "#173881", "#2b7fc0", "#13296e"), "#07173b");
+        box2(c2, 7, -86, 298, 122, 9, paper);
+        label(c2, "תג חניה", 156, -52, 48, "#113a78", 272);
+        label(c2, "לנכה", 156, -2, 48, "#113a78", 272);
+        barcode(c2, 36, 48, 238, 22, paper);
+      });
+      path(
+        c2,
+        "M-436 39Q-319 -25 -217 -5Q-99 -12 15 32L8 102Q-101 47 -164 73L-436 70Z",
+        gradient(c2, 0, -1, 0, 110, paper, "#aaa6be")
+      );
+    });
+    for (let y = 0; y < 680; y += 6) box2(c2, 0, y, 1350, 2, 0, "#08122018");
+    for (const x of [136, 1214])
+      for (const y of [137, 487]) {
+        line(c2, "#fff8deab", 5, [
+          [x + Math.sign(675 - x) * 48, y],
+          [x, y],
+          [x, y + Math.sign(332 - y) * 38]
+        ]);
+      }
+    if (sin9(t * 7) > 0.1) disc(c2, 188, 168, 11, "#f33736");
   };
+  function fileBack(c2, hue) {
+    block(c2, -255, -121, 258, 83, 17, hue);
+    block(c2, -255, -85, 510, 226, 13, hue, "#9e4c28");
+    for (let i = 0; i < 3; i++) block(c2, -236 + i * 6, -73 + i * 13, 452, 160, 8, paper, "#80604c", 4);
+  }
+  function fileFront(c2, name, detail) {
+    shape2(
+      c2,
+      gradient(c2, 0, -19, 0, 178, "#ffe980", "#f9b94a", "#cb742a"),
+      [-273, -22],
+      [273, -22],
+      [255, 138],
+      [-255, 138]
+    );
+    box2(c2, -269, -23, 538, 7, 3, "#fff2bd");
+    label(c2, name, 0, 30, 52, ink3, 455);
+    label(c2, detail, 0, 90, 35, "#673425", 440);
+  }
+  function dinner(c2) {
+    sheet(c2, 188, 177);
+    box2(c2, -84, -79, 168, 134, 4, "#8a4541");
+    for (let i = 0; i < 10; i++) box2(c2, -79 + i * 17, -79, 8, 134, 0, "#ffe2b649");
+    disc(c2, 0, -8, 61, "#411f2f85", 53);
+    disc(c2, 0, -14, 61, paper, 53);
+    disc(c2, 0, -12, 50, "#abc4c9", 41);
+    disc(c2, 0, -10, 47, paper, 38);
+    for (let i = 0; i < 12; i++)
+      disc(
+        c2,
+        25 * sin9(i * 3.86),
+        -12 + 15 * cos9(i * 3.86),
+        13,
+        ["#63904c", "#e2483b", "#eba12d", "#833b2a"][i % 4],
+        10
+      );
+    line(c2, ink3, 3, [
+      [-27, 68],
+      [27, 68]
+    ]);
+  }
+  var photoFolder = (c2, t) => {
+    const up = land(t, 1.18, 3.45);
+    at(c2, 675 - 167 * ease6(t, 4.34, 5.47), 327 + 27 * up, -0.047, 0.99, () => {
+      fileBack(c2, "#f1a82e");
+      for (let i = -2; i <= 2; i++) {
+        const open = land(t, 1.18 + Math.abs(i) * 0.39, 3.1 + Math.abs(i) * 0.3);
+        at(
+          c2,
+          125 * i * open,
+          10 - open * (148 - i * i * 11),
+          i * (0.04 + 0.22 * open),
+          0.76 + 0.24 * open,
+          () => dinner(c2)
+        );
+      }
+      fileFront(c2, "בדיקות דם", Math.round(ease6(t, 1.1, 4.23) * 300) + " תמונות");
+    });
+    for (let i = 0; i < 2; i++)
+      at(c2, 1014 - 32 * i, 211 + i * 141, 0.11 - i * 0.19, land(t, 5 + i * 0.88, 5.8 + i * 0.88), () => {
+        sheet(c2, 347, 127);
+        label(c2, i ? "המלצר" : "אלון", 0, -31, 29, "#9c3252");
+        label(c2, "״רק סלט״", 0, 21, 48);
+      });
+  };
+  function pastry2(c2) {
+    path(
+      c2,
+      "M-158 86Q-191 76 -167 36L-73 -81Q-58 -61 -39 -79Q-29 -49 -5 -65Q17 -39 32 -65Q64 -55 69 -81L174 53Q190 79 160 89Z",
+      gradient(c2, 0, -71, 0, 164, "#cf6220", "#ba4a14", "#78290d")
+    );
+    path(
+      c2,
+      "M-159 65Q-183 55 -159 20L-72 -96Q-58 -76 -39 -94Q-29 -64 -5 -80Q17 -54 32 -80Q64 -70 69 -96L165 28Q190 56 159 66Z",
+      gradient(c2, 0, -78, 0, 152, "#ffda7d", "#d77823", "#ffbd50", "#c35710")
+    );
+    for (let i = 0; i < 4; i++)
+      line(c2, "#ffdf87", 3, [
+        [i * 7 - 151, 45 + i * 8],
+        [144 - i * 6, 44 + i * 8]
+      ]);
+    for (let i = 0; i < 53; i++) {
+      const y = 37 - i * 47 % 101, x = sin9(i * 12.74) * (94 + y * 0.68);
+      at(c2, x, y, i * 1.36, 1, () => disc(c2, 0, 0, 5, i % 4 ? "#fff1aa" : "#60371c", 2.4));
+    }
+    for (let i = 0; i < 18; i++) disc(c2, 145 * sin9(i * 2.4), 101 + 13 * cos9(i), 1.6 + i % 4, "#ec9c45");
+  }
+  var lab = (c2, t) => {
+    const leave = land(t, 5.11, 6.53);
+    at(c2, 675 - 213 * leave, 310, 0.059, 1, () => {
+      block(c2, -296, -151, 592, 302, 48, gradient(c2, 0, -151, 0, 310, ...metal2));
+      box2(c2, -276, -131, 552, 265, 36, gradient(c2, -230, -109, 422, 272, "#353948", "#9bacc1", "#606d8e"));
+      for (let i = 0; i < 49; i++) box2(c2, -241 + i * 10, 112, 3, i % 5 ? 10 : 18, 0, ink3);
+      pastry2(c2);
+      const y = 101 * sin9(3 * t);
+      if (t < 5.49) {
+        box2(c2, -254, y - 51, 509, 52, 0, gradient(c2, 0, y - 51, 0, 52, "#60ffe300", "#5dffeb6d"));
+        box2(c2, -254, y - 2, 509, 4, 1, "#95ffe4");
+      }
+      at(c2, 76, 117, 0.04, land(t, 3.4, 4.23), () => {
+        block(c2, -139, -26, 278, 52, 6, ink3);
+        label(c2, "התאמה מלאה", 0, 0, 32, "#bcff5b");
+      });
+    });
+    at(c2, 872, 302, -0.14, land(t, 1, 2.25) * (1 - ease6(t, 4.31, 5.19)), () => {
+      line(c2, ink3, 49, [
+        [53, 43],
+        [149, 144]
+      ]);
+      line(c2, "#50526a", 13, [
+        [49, 32],
+        [149, 132]
+      ]);
+      disc(c2, 0, 0, 114, gradient(c2, -100, -100, 188, 180, ...metal2));
+      disc(c2, 0, 0, 102, ink3);
+      for (let i = -3; i <= 3; i++)
+        at(c2, i * 24, -24 + i * i * 3, i * 0.13, 1, () => {
+          block(c2, -11, -17, 22, 41, 7, "#e5ffff", "#82d7df", 5);
+          box2(c2, -10, 33, 21, 28, 7, "#a2dadf");
+        });
+      arc3(c2, 0, 0, 93, 5, "#fff9", 3.34, 4.73);
+    });
+    at(c2, 936, 272, -0.09, leave, () => {
+      sheet(c2, 378, 245);
+      box2(c2, -189, -122, 378, 57, 3, "#1d407a");
+      label(c2, "כרטיס עלייה למטוס", 0, -95, 30, paper, 341);
+      label(c2, "דיוטי פרי", 0, -20, 59);
+      barcode(c2, -136, 37, 272, 57);
+    });
+  };
+  function leaf(c2, x, y, a2, h) {
+    at(c2, x, y, a2, h, () => {
+      path(c2, "M0 0Q-58 -51 0 -135Q58 -51 0 0", gradient(c2, -25, -40, 54, 2, "#205734", "#ace46b", "#1c723e"));
+      line(c2, "#325d32", 2, [
+        [0, -3],
+        [0, -111]
+      ]);
+    });
+  }
+  var border = (c2, t) => {
+    at(c2, 458, 319, 0, 1, () => {
+      block(c2, -196, -157, 392, 299, 19, gradient(c2, 0, -157, 0, 299, ...metal2));
+      box2(c2, -178, -136, 356, 256, 9, ink3);
+      const swing = sin9(t * 6.1) * (1 - ease6(t, 3, 4));
+      at(c2, 25 * swing, -3, 0.24 * swing, 1, () => {
+        path(
+          c2,
+          "M-37 -106Q0 -127 28 -55L76 32Q90 76 32 93L-58 85Q-112 77 -92 31Q-85 15 -60 12Z",
+          gradient(c2, -30, -83, 99, 150, "#ffe1bd", "#ffa381", "#ba564b")
+        );
+        disc(c2, -51, 58, 23, "#863342", 13);
+        disc(c2, 30, 58, 25, "#863342", 13);
+        disc(c2, 13, 9, 15, "#ffd4ae", 20);
+      });
+      const h = 250 * land(t, 2.15, 3.03);
+      for (let i = -2; i <= 2; i++) box2(c2, 68 * i - 7, -132, 14, h, 5, gradient(c2, 68 * i - 7, 0, 14, 0, ...metal2));
+      block(c2, -157, 82, 314, 67, 8, "#b73045");
+      label(c2, "מעוכב לחקירה", 0, 114, 37, paper, 285);
+      for (const x of [-180, 180]) for (const y of [-141, 124]) bolt(c2, x, y);
+    });
+    const crossing = land(t, 3.6, 6.34);
+    at(c2, 962 + 664 * (1 - crossing), 344 + 5 * sin9(t * 5), 0, 1, () => {
+      block(c2, -182, -200, 364, 65, 10, "#167948", "#063929");
+      label(c2, "מסלול ירוק", 0, -169, 42, paper);
+      for (let i = -3; i <= 3; i++) leaf(c2, 0, 26, 0.39 * i + sin9(t * 3) * 0.09, 1.03 - 0.05 * Math.abs(i));
+      shape2(
+        c2,
+        gradient(c2, -82, 0, 175, 0, "#8e3824", "#fa8f46", "#933226"),
+        [-93, 8],
+        [93, 8],
+        [71, 132],
+        [-70, 132]
+      );
+      block(c2, -104, -1, 208, 40, 7, "#eb7232", "#9c3627");
+      at(c2, 10, 82, -0.08, 1, () => {
+        box2(c2, -66, -28, 132, 56, 5, paper);
+        label(c2, "אלון", 0, 0, 39);
+      });
+    });
+  };
+  var vote = (c2, t) => {
+    at(c2, 620, 311, -0.035, 1, () => {
+      block(c2, -335, -190, 670, 380, 22, gradient(c2, -335, -190, 651, 381, "#c77740", "#603722", "#9e4c20"));
+      sheet(c2, 623, 344);
+      block(c2, -116, -189, 232, 45, 12, gradient(c2, -104, 0, 213, 0, ...metal2));
+      for (const x of [-94, 94]) bolt(c2, x, -166);
+      for (let i = 0; i < 3; i++) {
+        const y = -86 + i * 89;
+        line(c2, "#b89b79", 2, [
+          [-270, y + 44],
+          [270, y + 44]
+        ]);
+        if (t < 0.51 + 1.19 * i) continue;
+        at(c2, 0, y, 0, land(t, 0.51 + 1.19 * i, 1.08 + 1.19 * i), () => {
+          disc(c2, 225, 0, 17, ["#14855e", "#d4393c", "#524b63"][i]);
+          label(c2, ["בעד", "נגד", "מת"][i], 128, 0, 48);
+          label(c2, i ? "1" : "32", -207, 0, 59);
+        });
+      }
+      const strike = ease6(t, 4.95, 5.28);
+      if (strike)
+        line(c2, "#b93847", 8, [
+          [189, 85],
+          [189 - 129 * strike, 105]
+        ]);
+      at(c2, -38, 89, 0.08, land(t, 5.45, 5.86), () => {
+        block(c2, -112, -47, 224, 96, 3, "#ffe474", "#d59c4b", 4);
+        label(c2, "נמנע", 0, -15, 45);
+        label(c2, "מטעמי בריאות", 0, 24, 26, "#613441", 205);
+      });
+    });
+    const tap2 = sin9(PI7 * progress(t, 3.83, 4.93)) + 0.78 * sin9(PI7 * progress(t, 6.74, 7.65));
+    at(c2, 1064 - 50 * tap2, 245 + 106 * tap2, -0.28 + tap2 * 0.69, 1, () => {
+      const wood2 = (y, h) => gradient(c2, 0, y, 0, h, "#461f20", "#c17536", "#833c20", "#3d1922");
+      block(c2, -8, -25, 194, 50, 16, wood2(-25, 50));
+      block(c2, -84, -106, 145, 207, 24, gradient(c2, -84, 0, 143, 0, "#4a2428", "#ae672e", "#4a1b24"));
+      for (const y of [-114, 62]) {
+        block(c2, -112, y, 193, 55, 16, wood2(y, 55));
+        box2(c2, -95, y + 11, 160, 6, 3, gold3(c2, -95, 0, 157, 0));
+      }
+      block(c2, -91, -36, 157, 72, 8, gold3(c2, -91, 0, 157, 0), "#6b2e1c");
+    });
+  };
+  function glasses(c2) {
+    for (const x of [-86, 86]) {
+      line(c2, "#7d3330", 13, [
+        [x * 1.78, -22],
+        [x * 1.16, -113],
+        [x * 0.85, -119]
+      ]);
+      disc(c2, x, 0, 76, "#8fd6e2b3", 65);
+      c2.save();
+      c2.scale(1, 0.85);
+      arc3(c2, x, 0, 74, 14, "#882638");
+      arc3(c2, x, 0, 73, 3, "#ffbe6c", PI7, 5.2);
+      c2.restore();
+      line(c2, "#fffd", 11, [
+        [x - 39, 24],
+        [x + 4, -29]
+      ]);
+    }
+    line(c2, "#902237", 14, [
+      [-25, -17],
+      [0, -26],
+      [23, -18]
+    ]);
+  }
+  var message = (c2, t) => {
+    const speed2 = ease6(t, 2.38, 3.07), find = land(t, 5.1, 6.42);
+    at(c2, 656 - 115 * find, 310, -0.042 + 0.017 * sin9(t), 1, () => {
+      block(c2, -365, -173, 730, 345, 56, gradient(c2, -365, 0, 713, 0, ...metal2));
+      block(c2, -357, -168, 714, 334, 51, "#100e1d");
+      box2(c2, -333, -144, 666, 288, 36, gradient(c2, 0, -144, 0, 288, "#113639", "#225659"));
+      disc(c2, -345, 0, 6, "#466878");
+      label(c2, "הודעה קולית מאמא", 0, -100, 41, paper, 560);
+      block(c2, -304, -55, 608, 118, 38, "#aef2c8", "#174b3b");
+      disc(c2, 247, 3, 40, "#197254");
+      shape2(c2, paper, [237, -16], [237, 24], [264, 4]);
+      const count = ease6(t, 0.72, 6.39) * 47;
+      for (let i = 0; i < 49; i++) {
+        const h = 6 + 27 * Math.abs(sin9(i * 1.6 + sin9(t * (1 + speed2)) * 1.2) * cos9(i * 0.47));
+        box2(c2, 190 - i * 7.64, 4 - h, 5.6, h * 2, 3, i < count ? "#116344" : "#6bb78c");
+      }
+      disc(c2, 190 - count * 7.64, 4, 12, "#125446");
+      box2(c2, -288, -32, 111, 72, 34, ink3);
+      label(c2, t > 2.7 ? "×2" : "×1", -232, 5, 41, paper, 106, 800, false);
+      label(c2, "47:00", 203, 105, 38, "#b8f5f0", 180, 700, false);
+      label(c2, t < 5.2 ? "מנגן…" : "23 דקות חיפוש", -126, 105, 34, "#b8f5f0", 320);
+    });
+    at(c2, 1065, 256 + sin9(t * 3) * 9, 0.22 + 0.21 * sin9(t * 2), find, () => {
+      glasses(c2);
+      shine(c2, 130, -30, 21 + 12 * sin9(t * 7));
+    });
+  };
+  function tomato(c2, x, y, a2) {
+    at(c2, x, y, a2, 1, () => {
+      disc(c2, 0, 0, 58, glow2(c2, -28, -20, 89, "#ffb269", "#cb1032"), 52);
+      for (let i = -2; i <= 2; i++) leaf(c2, 0, -42, i * 0.89, 0.23);
+      disc(c2, -28, -20, 9, "#fff7", 6);
+    });
+  }
+  var scale = (c2, t) => {
+    const scan = land(t, 4.22, 5.28), release = ease6(t, 5.32, 6.83);
+    at(c2, 667 - 115 * release, 351, -0.021, 0.96, () => {
+      disc(c2, 3, 149, 362, "#0a09245a", 29);
+      block(c2, -309, 8, 618, 126, 26, gradient(c2, -309, 0, 612, 0, ...metal2));
+      block(c2, -329, -30, 658, 67, 27, gradient(c2, 0, -30, 0, 62, ...metal2), "#323242");
+      box2(c2, -269, 63, 227, 49, 9, ink3);
+      label(c2, "קופה עצמית", -154, 87, 32, paper);
+      for (let i = 0; i < 10; i++) box2(c2, 114 + i * 14, 70, 7, 39, 2, "#323247");
+      block(c2, -166, -221, 332, 148, 20, "#363246");
+      box2(c2, -149, -203, 298, 113, 8, "#071f25");
+      label(c2, t < 5.62 ? "80.00" : "₪ 1.90", 0, -164, 68, "#c7ff62", 273, 900, false);
+      label(c2, t < 5.62 ? "קילוגרם" : "לתשלום", 0, -113, 25, "#9fffeb");
+      box2(c2, -20, -74, 40, 44, 3, gradient(c2, -20, 0, 40, 0, ...metal2));
+      at(c2, -197, -60, 0.15, scan, () => {
+        for (let i = -2; i <= 2; i++) leaf(c2, -51, 35, i * 0.36, 0.91);
+        tomato(c2, -14, -5, -0.28);
+        tomato(c2, 62, 1, 0.16);
+      });
+      at(c2, 206, -57, -0.13, scan, () => {
+        path(
+          c2,
+          "M-27 -85C-52 -119 -125 -6 -75 23Q-13 66 36 -19Q48 -54 -27 -85",
+          gradient(c2, -57, -56, 65, 77, "#bc7acf", "#511463", "#270e32")
+        );
+        leaf(c2, -28, -78, 0.7, 0.35);
+        tomato(c2, 55, 5, 0.29);
+      });
+      if (t > 2.52 && t < 5.48) {
+        const y = -83 + sin9(t * 6) * 68;
+        box2(c2, -302, y, 604, 6, 3, "#ff5d52");
+        box2(c2, -302, y, 604, 39, 0, gradient(c2, 0, y, 0, 39, "#ff203888", "#ff203800"));
+      }
+    });
+    at(c2, 1018, 288, 0.111, release, () => {
+      sheet(c2, 304, 278);
+      label(c2, "ירקות", 0, -84, 55);
+      label(c2, "בתפזורת", 0, -26, 47);
+      line(c2, "#90645a", 2, [
+        [-119, 20],
+        [119, 20]
+      ]);
+      barcode(c2, -99, 46, 198, 64);
+    });
+  };
+  function bouquet(c2, t) {
+    for (let i = -2; i <= 2; i++) leaf(c2, 0, 51, i * 0.39, 1.3);
+    shape2(c2, gold3(c2, -66, 0, 117, 0), [-76, -40], [70, -40], [14, 116], [-14, 116]);
+    for (let i = 0; i < 9; i++) {
+      const a2 = i * TAU2 / 8 + t * 0.084, r = i === 8 ? 0 : 56;
+      at(c2, r * sin9(a2), -57 + r * 0.75 * cos9(a2), a2, 1, () => {
+        for (let j = 0; j < 6; j++)
+          disc(c2, 16 * sin9(j * PI7 / 3), 16 * cos9(j * PI7 / 3), 15, i % 2 ? "#ed5383" : "#fff3de");
+        disc(c2, 0, 0, 12, "#ed9a38");
+      });
+    }
+    for (const side of [-1, 1]) disc(c2, side * 31, 51, 27, "#cc2546", 16);
+    disc(c2, 0, 51, 17, "#ff8b7e");
+  }
+  var magnet = (c2, t) => {
+    const zoom = ease6(t, 1.81, 3.98), flip = land(t, 5.57, 6.72);
+    at(c2, 675 - 219 * flip, 308, -0.13 + 0.21 * zoom, 0.66 + 0.3 * zoom, () => {
+      block(c2, -260, -181, 520, 362, 13, paper, "#171125", 14);
+      box2(c2, -242, -163, 484, 280, 7, gradient(c2, 0, -163, 0, 280, "#472451", "#c84c8b"));
+      for (let i = 0; i < 30; i++)
+        disc(c2, -223 + i * 93 % 435, -137 + i * 57 % 230, i % 7 + 2, "#ffc1549d");
+      at(c2, 182, 67, 0.13, 0.66, () => {
+        disc(c2, 0, 0, 44, "#0b0f24");
+        label(c2, zoom < 0.53 ? "×1" : "×4", 0, 0, 39, paper, 77, 800, false);
+      });
+      const j = progress(t, 0.56, 2.51);
+      at(c2, (1 - j) * 169, -16 - 69 * sin9(j * PI7), TAU2 * (1 - j) - 0.15, 0.25 + 0.75 * zoom, () => bouquet(c2, t));
+      label(c2, "מזכרת מהחתונה", 0, 148, 38, "#562e51", 446);
+      if (t > 3.76 && t < 4.39)
+        box2(c2, -261, -181, 522, 364, 13, "rgba(255,255,255," + 0.93 * (1 - ease6(t, 3.78, 4.39)) + ")");
+    });
+    at(c2, 990, 290, 0.081, 0.86 * flip, () => {
+      fileBack(c2, "#d48736");
+      at(c2, 8, -97, -0.12, land(t, 6.06, 6.91), () => {
+        sheet(c2, 256, 145);
+        for (const i of [-1, 1]) arc3(c2, i * 31, 0, 47, 13, gold3(c2, -40, -50, 55, 89));
+      });
+      fileFront(c2, "חתונה שנייה", "תיקייה חדשה");
+    });
+  };
+  function candle2(c2, x, y, t, h) {
+    const flame = y - h - 28;
+    halo(c2, x, flame, 126, "#ff9645");
+    disc(c2, x, y, 36, ink3, 10);
+    block(c2, x - 29, y - h, 58, h, 8, gradient(c2, x - 29, 0, 58, 0, "#a86741", "#fee6be", "#cc8852"));
+    disc(c2, x, y - h, 29, "#ffeed0", 9);
+    box2(c2, x - 2, y - h - 18, 4, 18, 2, "#4d2525");
+    at(c2, x, flame, sin9(t * 8 + x) * 0.15, 0.99 + 0.09 * sin9(t * 4 + x), () => {
+      path(c2, "M0 12Q-25 2 0 -38Q25 2 0 12", "#ff9e35");
+      disc(c2, 0, -2, 8, "#fffab8", 13);
+    });
+  }
+  var spirit = (c2, t) => {
+    for (const x of [129, 217, 1140, 1243]) candle2(c2, x, 443, t, 139 + 64 * sin9(x));
+    const answer = land(t, 3.35, 4.43);
+    at(c2, 675, 317, -0.03, 1, () => {
+      block(
+        c2,
+        -408,
+        -168,
+        816,
+        316,
+        40,
+        gradient(c2, -190, -163, 0, 305, "#c58550", "#864729", "#4d2b2b"),
+        "#2a1722",
+        16
+      );
+      for (let i = 0; i < 15; i++) {
+        const y = i * 19 - 145;
+        line(c2, "#572c264a", 3, [
+          [-385, y],
+          [sin9(i) * 124, y + 11],
+          [384, y - 3]
+        ]);
+      }
+      for (const x2 of [-376, 376]) for (const y of [-136, 120]) bolt(c2, x2, y, 9);
+      label(c2, "יש חיים אחרי המוות?", 0, -106, 52, "#230f20", 691);
+      const letters = "אבגדהוזחטיכלמנסעפצקרשת";
+      for (let i = 0; i < letters.length; i++)
+        label(c2, letters[i], 337 - i * 32, -36 + 33 * sin9(i * 0.1496), 29, "#f3be75", 32, 600);
+      at(c2, 65, 56, 0.027, answer, () => {
+        block(c2, -245, -43, 490, 90, 35, "#b5ffe9", "#327e7b");
+        label(c2, "חכה שנייה", 77, 1, 48, "#112837");
+        for (let i = 0; i < 3; i++) disc(c2, -100 - 35 * i, 6 - 13 * Math.max(0, sin9(t * 6 - i)), 11, "#185552");
+      });
+      const x = 267 - 411 * ease6(t, 1.26, 2.3) + 229 * ease6(t, 2.3, 2.98) - 356 * ease6(t, 2.98, 4.31);
+      at(c2, x, 14 + 20 * sin9(t * 4), 0.052 * sin9(t * 3), 1, () => {
+        halo(c2, 0, 0, 145, "#6effda");
+        disc(c2, 0, 54, 73, "#0a133164", 23);
+        shape2(
+          c2,
+          gradient(c2, -60, 0, 118, 0, "#dfffffe9", "#83d4ff65", "#cdffff38", "#cadffff5"),
+          [-70, 50],
+          [-47, -93],
+          [47, -93],
+          [70, 50]
+        );
+        disc(c2, 0, -93, 47, "#ceffff78", 13);
+        disc(c2, 0, -93, 37, "#2b597cb9", 9);
+        disc(c2, 0, 50, 70, "#dfffff8a", 17);
+        line(c2, "#fff9", 6, [
+          [-37, -66],
+          [-56, 40]
+        ]);
+      });
+    });
+  };
+  function padlock(c2, t) {
+    const turn2 = ease6(t, 6.82, 7.24);
+    at(c2, 0, -108 + turn2 * 44, 0, 1, () => {
+      arc3(c2, 0, 0, 72, 31, gradient(c2, -74, 0, 144, 0, ...metal2), PI7, TAU2);
+      for (const x of [-72, 72]) box2(c2, x - 15, -3, 30, 110, 2, gradient(c2, x - 15, 0, 30, 0, ...metal2));
+    });
+    block(c2, -119, -36, 238, 173, 20, gold3(c2, -119, -63, 255, 164), "#7b4018", 13);
+    disc(c2, 0, 29, 24, ink3);
+    shape2(c2, ink3, [0, 25], [-17, 91], [17, 91]);
+    for (const x of [-99, 99]) for (const y of [-15, 112]) bolt(c2, x, y);
+    shine(c2, 73, -3, 15 + 10 * sin9(t * 7));
+  }
+  var bill2 = (c2, t) => {
+    const lock = land(t, 5.48, 6.83);
+    for (let i = 0; i < 66; i++) {
+      const k = ease6(t, 0.22 + i * 0.043, 0.8 + i * 0.043);
+      at(
+        c2,
+        99 + i % 11 * 117,
+        155 + Math.floor(i / 11) * 57,
+        (i % 7 - 3) * 0.086,
+        0.69 * k * (1 - ease6(t, 5.15, 5.89)),
+        () => {
+          block(c2, -64, -29, 128, 58, 8, i % 3 ? "#fad18d" : "#fa9897", "#703239");
+          label(c2, "אלון", 0, 0, 34);
+        }
+      );
+    }
+    at(c2, 675 - 158 * lock, 305, -0.041, land(t, 0.12, 1.1), () => {
+      block(c2, -247, -183, 494, 369, 21, gradient(c2, -243, -180, 481, 348, "#7b2539", "#50162a", "#381629"));
+      sheet(c2, 436, 329);
+      label(c2, "חשבון לשולחן", 0, -119, 41);
+      barcode(c2, -177, -85, 354, 10);
+      for (let i = 0; i < 2; i++) {
+        const y = -34 + 61 * i;
+        label(c2, i ? "זיו" : "אלון", 90, y, 49);
+        label(c2, i ? "1" : String(Math.round(66 * ease6(t, 0.66, 3.55))), -117, y, 54);
+      }
+      line(c2, ink3, 3, [
+        [-176, 68],
+        [176, 68]
+      ]);
+      at(c2, 0, 112, 0, land(t, 3.6, 4.31), () => {
+        label(c2, "לחלק?", 0, 0, 55, "#b32247");
+      });
+    });
+    at(c2, 970, 313, 0.17 - 0.16 * lock, lock, () => padlock(c2, t));
+  };
+  var chapters = [
+    [parking, "מצלמת החניון", "המחסום עלה", "החניון באבל", 405, 418],
+    [photoFolder, "הגיבוי המשפחתי", "גרסאות תואמות", "דרוש שחזור", 1002, 449],
+    [lab, "המעבדה לזיהוי פלילי", "השיניים בארץ", "הבעלים בחו״ל", 913, 438],
+    [border, "ביקורת גבולות", "העציץ עבר", "האף נשאר", 681, 281],
+    [vote, "פרוטוקול ההצבעה", "התיקון אושר", "נרשם בפרוטוקול", 1025, 425],
+    [message, "מהירות כפולה", "נמצאו על הראש", "אמא עדיין מחפשת", 1027, 426],
+    [scale, "שקילה חוזרת", "עבר כירק", "ללא שקית", 960, 433],
+    [magnet, "הגדלה במעבדה", "הזר נתפס", "נפתח תיק", 942, 445],
+    [spirit, "תמליל הסיאנס", "עדיין מקליד", "נראה לאחרונה", 813, 456],
+    [bill2, "ספירת מלאי", "הדלת נעולה", "אף אחד לא יוצא", 902, 443]
+  ];
+  function rubberStamp(c2, x, y, t, text3, good) {
+    if (t < 6.91) return;
+    const strike = ease6(t, 6.91, 7.2);
+    const bounce = Math.max(0, 1 - progress(t, 7.2, 7.79));
+    const color2 = good ? "#dfff38" : "#ff917b";
+    c2.save();
+    c2.globalAlpha *= strike;
+    at(
+      c2,
+      x,
+      y - 62 * (1 - strike),
+      -0.1 - 0.28 * (1 - strike) + 0.035 * bounce * sin9((t - 7.2) * 17),
+      2.02 - 1.02 * strike,
+      () => {
+        block(c2, -188, -47, 376, 95, 9, color2, ink3, 9);
+        box2(c2, -179, -39, 358, 78, 6, ink3);
+        box2(c2, -174, -34, 348, 68, 4, color2);
+        label(c2, text3, 0, 0, 48, ink3, 325, 900);
+        shine(c2, 174, -36, 19 + 10 * sin9(t * 5));
+      }
+    );
+    c2.restore();
+    spill(c2, x, y, t - 7.2, 27, [color2, "#fff6cd", "#ffc146"]);
+  }
+  function evidence2(c2, n, t, duration, good) {
+    const [shot, title, yes, no, x, y] = chapters[n - 1];
+    const u = 10 * progress(t, 0, Math.max(0.01, duration));
+    c2.save();
+    c2.globalAlpha = 1;
+    c2.globalCompositeOperation = "source-over";
+    c2.lineJoin = "round";
+    c2.lineCap = "round";
+    place(c2, n, u);
+    c2.save();
+    const shock = sin9(PI7 * progress(u, 7.17, 7.38));
+    const dolly = 0.94 + 0.048 * ease6(u, 0, 4) + 0.029 * ease6(u, 4.5, 8.7);
+    c2.translate(675 + 7 * sin9(0.84 * u), 322 + shock * 7);
+    c2.scale(dolly, dolly);
+    c2.translate(-675, -322);
+    disc(c2, 662, 486, 540, "#0d0b2544", 36);
+    shot(c2, u, good);
+    rubberStamp(c2, x, y, u, good ? yes : no, good);
+    c2.restore();
+    at(c2, 675, 76 - 120 * (1 - land(u, 0, 0.68)), 0, 1, () => {
+      const accent = palettes[n - 1][2];
+      block(c2, -252, -36, 504, 72, 5, ink3, "#080715", 6);
+      box2(c2, -252, -36, 9, 72, 2, accent);
+      box2(c2, 243, -36, 9, 72, 2, accent);
+      label(c2, title, 0, 0, 46, paper, 457);
+    });
+    box2(c2, 0, 480, 1350, 200, 0, gradient(c2, 0, 480, 0, 208, "#11082200", "#0b0725e6"));
+    c2.restore();
+  }
 
   // data/audio.json
   var audio_default = {
@@ -50327,9 +50203,9 @@ void main() {
       return (seed >>> 0) / 4294967296;
     }
     const color2 = random() * 0.4 + 0.8;
-    function hit(at, hz, drift, tail, level, noise = 0, shade = 0.4) {
+    function hit(at2, hz, drift, tail, level, noise = 0, shade = 0.4) {
       let phi = 0, smooth3 = 0;
-      const start = Math.round(at * sr), samples = Math.min(out.length - start, Math.round(tail * sr));
+      const start = Math.round(at2 * sr), samples = Math.min(out.length - start, Math.round(tail * sr));
       for (let i = 0; i < samples; i++) {
         const pos = i / samples;
         phi += 2 * Math.PI * (hz + drift * Math.exp(-5 * pos)) / sr;
@@ -50342,8 +50218,8 @@ void main() {
       hit(time, pitch * color2, 130, 0.128, level, 0.27);
       hit(time + 4e-3, 2200, -400, 0.054, level * 0.83, 0.83, 0.8);
     }
-    function ring(pitch, at = 7e-3) {
-      for (const mul of [1, 1.53, 2.77]) hit(at, pitch * mul, 3, length2 - at, 0.19 / mul);
+    function ring(pitch, at2 = 7e-3) {
+      for (const mul of [1, 1.53, 2.77]) hit(at2, pitch * mul, 3, length2 - at2, 0.19 / mul);
     }
     if (id === "win" || id === "verdict") {
       for (let i = 0; i < length2 * 40; i++)
@@ -50392,6 +50268,10 @@ void main() {
     waiting = /* @__PURE__ */ new Map();
     bank = fetchBank().then((bank) => Object.assign(bank, bonus));
     line;
+    speechTime(id) {
+      if (!this.ctx || this.line?.id !== id) return;
+      return Math.max(0, this.ctx.currentTime - this.line.at);
+    }
     // The animated jaw follows the recorded syllables, including natural pauses.
     get speaker() {
       const line3 = this.line;
@@ -50643,6 +50523,1868 @@ void main() {
     }
   };
 
+  // src/inserts.ts
+  var subjects = [
+    "החזרת נפטרים",
+    "זיהוי פנים",
+    "שירותי הסעדה",
+    "אבידות ומציאות",
+    "פניות הציבור",
+    "שלום בית",
+    "החזרת מוצרים",
+    "רישום נישואין",
+    "שיחות מחו״ל",
+    "איחוד משפחות"
+  ];
+  var replies = [
+    "תחזיקו לי את התור",
+    "האייפד של אמא",
+    "המגש האחרון",
+    "כבודת אף",
+    "שקט במליאה",
+    "תבואו מתי שנוח",
+    "פריט חריג",
+    "מגנט למזכרת",
+    "ממתין למענה",
+    "אחד מתוך 66"
+  ];
+  var sounds = [
+    "printer_feed",
+    "lock",
+    "dish_1",
+    "spring",
+    "t_parliament",
+    "leak",
+    "cash",
+    "magnet_act",
+    "ghost",
+    "tray_bell"
+  ];
+  var track = (id) => extras.find((x) => x.id === id);
+  function subtitle(box4, id, t) {
+    const caption = track(id).captions?.find((row) => t >= row.start && t < row.end)?.text || "";
+    if (box4.textContent !== caption) box4.textContent = caption;
+  }
+  function say(mixer2, id) {
+    return mixer2.voice(id) / 1e3 + 0.2;
+  }
+  function dispatchCall(host, n, mixer2, reduced) {
+    const call = "line" + n, answer = "zreply" + n;
+    mixer2.warm(call, answer, "story" + n, "zcut" + n);
+    if (n === 3) mixer2.warm("einat");
+    const container = document.createElement("div");
+    container.className = "dispatchCall";
+    container.innerHTML = `<div class="holdScreen"><i>67</i><b>${subjects[n - 1]}</b><span>נא להמתין על הקו</span></div>
+ <canvas width="1350" height="680"></canvas>
+ <div class="slate"><b>מוקד 67</b>${subjects[n - 1]}</div>
+ <div class="captionRack"><span>מוקדנית</span><p aria-live="polite"></p></div>`;
+    host.classList.add("hasInsert");
+    host.append(container);
+    const c2 = container.querySelector("canvas").getContext("2d", { alpha: false });
+    const box4 = container.querySelector("p"), badge = container.querySelector(".captionRack span");
+    let ready = false, ended = false, phase = -1, at2 = 0, first = 0, duration = 0, lastPaint = -1, beat = false;
+    let movie, theater, remark;
+    let cue = call;
+    if (!reduced)
+      void stageSet(n, -20).then(() => {
+        if (!ended) ready = true;
+      });
+    mixer2.fx(n === 1 ? "printer_feed" : "lock");
+    if (n === 3) {
+      movie = document.createElement("video");
+      movie.muted = true;
+      movie.playsInline = true;
+      movie.disablePictureInPicture = true;
+      movie.preload = "auto";
+      movie.src = "assets/extended/einat.webm";
+    }
+    function premiere2() {
+      if (!movie) return;
+      mixer2.music("");
+      theater = document.createElement("div");
+      theater.className = "einatFilm";
+      theater.innerHTML = `<div class="slate"><b>מצלמה 03</b>אוהל השבעה</div>
+    <div class="cinemaScreen"><div class="missingVideo">הקלטה מהשבעה</div></div>
+    <div class="pastryLabel">ועדת החקירה<br>לענייני<br><b>בורקס</b></div>
+    <div class="liveVerdict"><small>מצב המגש</small><b></b></div>
+    <div class="captionRack"><p aria-live="polite"></p></div>`;
+      container.hidden = true;
+      host.append(theater);
+      remark = theater.querySelector(".liveVerdict b");
+      theater.querySelector(".cinemaScreen").append(movie);
+      movie.onloadeddata = () => movie?.classList.add("inFocus");
+      if (movie.readyState >= 2) movie.classList.add("inFocus");
+      void movie.play().catch(() => {
+      });
+    }
+    function close() {
+      ended = true;
+      if (movie) {
+        movie.pause();
+        movie.onloadeddata = null;
+        movie.removeAttribute("src");
+        movie.load();
+      }
+      container.remove();
+      theater?.remove();
+      host.classList.remove("hasInsert");
+    }
+    function tick3(t) {
+      if (ended) return true;
+      if (phase === -1 && t < 0.42) return false;
+      if (t - at2 >= duration) {
+        if (phase === 0) first = t - at2;
+        phase++;
+        if (phase >= 3 || phase === 2 && n !== 3) return true;
+        at2 = t;
+        if (phase === 1) {
+          badge.textContent = "זיו";
+          badge.classList.add("pickedUp");
+          mixer2.fx(sounds[n - 1]);
+        }
+        if (phase === 2) premiere2();
+        cue = [call, answer, "einat"][phase];
+        duration = say(mixer2, cue);
+      }
+      const local2 = t - at2;
+      if (phase === 2 && movie && theater) {
+        const playhead = mixer2.speechTime("einat") ?? Math.max(0, local2 - 0.08);
+        if (movie.readyState >= 2 && !movie.seeking && Math.abs(movie.currentTime - playhead) > 0.25 && playhead < 39.75)
+          movie.currentTime = playhead;
+        const title = playhead < 7 ? "בשליטה" : playhead < 16 ? "נלקח ביס" : playhead < 21 ? "יש פירורים" : playhead < 31 ? "איפה המים?!" : "הלך ההספד";
+        if (remark.textContent !== title) remark.textContent = title;
+        subtitle(theater.querySelector("p"), cue, playhead);
+        return false;
+      }
+      subtitle(box4, cue, Math.max(0, local2 - 0.08));
+      if (!beat && phase === 1 && local2 >= duration * 0.68) {
+        beat = true;
+        mixer2.fx(
+          [
+            "stamp_ok",
+            "alarm",
+            "crumbs",
+            "honk",
+            "stamp_miss",
+            "spring",
+            "printer_feed",
+            "wedding",
+            "dish_2",
+            "cash"
+          ][n - 1]
+        );
+      }
+      if (ready && t - lastPaint > 0.025) {
+        lastPaint = t;
+        const a2 = phase === 0 ? duration : first;
+        if (shoot(
+          c2,
+          (phase === 0 ? 0 : first) + local2,
+          void 0,
+          a2,
+          a2 + (phase === 0 ? track(answer).duration + 0.28 : duration)
+        ))
+          c2.canvas.classList.add("inFocus");
+      }
+      return false;
+    }
+    return { tick: tick3, close };
+  }
+  function investigation(parent, n, good, mixer2, reduced) {
+    const name = "file" + n;
+    const extra = n === 7 ? "water" : n === 10 ? "ambulance" : "";
+    const sideNote = n === 7 ? "הקופה קראה לאחראית" : "התקבלה תלונה על הפינוי";
+    const film2 = document.createElement("div");
+    film2.className = "feature evidenceFilm";
+    film2.innerHTML = `<div class="slate"><b>ראיה ${String(n).padStart(2, "0")}</b>${replies[n - 1]}</div>
+ <canvas width="1350" height="680"></canvas>
+ <div class="captionRack"><span>חוקרת</span><p></p></div><div class="take"></div>`;
+    const controls = parent.querySelector("[data-act=next]");
+    const bar = document.createElement("div");
+    bar.id = "controls";
+    if (controls) bar.append(controls);
+    else parent.querySelectorAll(".half .row button").forEach((x) => bar.append(x));
+    bar.querySelectorAll("button").forEach((x) => x.className = "small");
+    film2.append(bar);
+    parent.querySelectorAll("video").forEach((v) => {
+      v.pause();
+      v.removeAttribute("src");
+      v.load();
+    });
+    parent.replaceChildren(film2);
+    const c2 = film2.querySelector("canvas").getContext("2d", { alpha: false });
+    const box4 = film2.querySelector("p"), label2 = film2.querySelector(".captionRack span"), progress2 = film2.querySelector(".take");
+    const duration = say(mixer2, name);
+    let stamp = false, extraAt = -1, extraLength = 0, lastPaint = -1;
+    return (t) => {
+      if (t - lastPaint >= (reduced ? 0.4 : 0.03)) {
+        lastPaint = t;
+        evidence2(c2, n, Math.min(t, duration), duration, good);
+      }
+      if (!stamp && t >= duration * 0.72) {
+        mixer2.fx(good ? "stamp_ok" : "stamp_miss");
+        stamp = true;
+      }
+      progress2.style.transform = "scaleX(" + Math.min(1, t / duration) + ")";
+      if (t < duration) {
+        subtitle(box4, name, Math.max(0, t - 0.08));
+        return false;
+      }
+      if (!extra) return true;
+      if (extraAt < 0) {
+        extraAt = t;
+        label2.textContent = sideNote;
+        label2.classList.add("pickedUp");
+        extraLength = say(mixer2, extra);
+      }
+      subtitle(box4, extra, Math.max(0, t - extraAt - 0.08));
+      return t - extraAt >= extraLength;
+    };
+  }
+
+  // data/opening.json
+  var opening_default = [
+    {
+      start: 0.22,
+      end: 3.33,
+      text: "יום הולדת לאלון. זיו הזמין את כולם למסעדה."
+    },
+    {
+      start: 3.8,
+      end: 7.27,
+      text: "המלצר הביא חשבון."
+    },
+    {
+      start: 7.87,
+      end: 11.34,
+      text: "אלון ביקש לחלק. לשניים? לא. לעולם הזה ולעולם הבא."
+    },
+    {
+      start: 12.5,
+      end: 16.66,
+      text: "האמבולנס טס לבית החולים. אתם שומעים את זה?"
+    },
+    {
+      start: 17.12,
+      end: 20.9,
+      text: "הפגנה. כל מי ששילם על אלון אי פעם, הגיע."
+    },
+    {
+      start: 21.54,
+      end: 25.48,
+      text: "המשטרה ספרה עשרים אלף איש. זיו אומר שזה רק השולחן שלהם."
+    },
+    {
+      start: 26.33,
+      end: 29.89,
+      text: "במיון חתכו לו את החולצה. זיו ביקש שישמרו את הפתק להחלפה."
+    },
+    {
+      start: 30.44,
+      end: 33.98,
+      text: "אין דופק. רגע. לזיו יש רעיון אחרון."
+    },
+    {
+      start: 34.95,
+      end: 36.86,
+      text: "אלון! על חשבון הבית!"
+    },
+    {
+      start: 38.06,
+      end: 39.36,
+      text: "טיפ לא כלול."
+    },
+    {
+      start: 40.22,
+      end: 41.77,
+      text: "הלך."
+    },
+    {
+      start: 42.34,
+      end: 47.71,
+      text: "זיו בטוח שאלון מזייף. הוא צריך אתכם כדי להוכיח את זה."
+    },
+    {
+      start: 48,
+      end: 49.72,
+      text: "עשרה פרקים. אחד על העכבר."
+    },
+    {
+      start: 49.86,
+      end: 52.11,
+      text: "כל השאר מומחים בדיעבד."
+    },
+    {
+      start: 52.38,
+      end: 56.49,
+      text: "קוראים את ההוראות, וכשמוכנים לוחצים על ״התחל משחק״."
+    },
+    {
+      start: 57,
+      end: 60.94,
+      text: "ועכשיו, שקט בבקשה. המנוח מקליט הודעה קולית."
+    }
+  ];
+
+  // node_modules/canvas-confetti/dist/confetti.module.mjs
+  var module = {};
+  (function main(global, module2, isWorker, workerSize) {
+    var canUseWorker = !!(global.Worker && global.Blob && global.Promise && global.OffscreenCanvas && global.OffscreenCanvasRenderingContext2D && global.HTMLCanvasElement && global.HTMLCanvasElement.prototype.transferControlToOffscreen && global.URL && global.URL.createObjectURL);
+    var canUsePaths = typeof Path2D === "function" && typeof DOMMatrix === "function";
+    var canDrawBitmap = (function() {
+      if (!global.OffscreenCanvas) {
+        return false;
+      }
+      try {
+        var canvas2 = new OffscreenCanvas(1, 1);
+        var ctx2 = canvas2.getContext("2d");
+        ctx2.fillRect(0, 0, 1, 1);
+        var bitmap = canvas2.transferToImageBitmap();
+        ctx2.createPattern(bitmap, "no-repeat");
+      } catch (e) {
+        return false;
+      }
+      return true;
+    })();
+    function noop() {
+    }
+    function promise(func) {
+      var ModulePromise = module2.exports.Promise;
+      var Prom = ModulePromise !== void 0 ? ModulePromise : global.Promise;
+      if (typeof Prom === "function") {
+        return new Prom(func);
+      }
+      func(noop, noop);
+      return null;
+    }
+    var bitmapMapper = /* @__PURE__ */ (function(skipTransform, map) {
+      return {
+        transform: function(bitmap) {
+          if (skipTransform) {
+            return bitmap;
+          }
+          if (map.has(bitmap)) {
+            return map.get(bitmap);
+          }
+          var canvas2 = new OffscreenCanvas(bitmap.width, bitmap.height);
+          var ctx2 = canvas2.getContext("2d");
+          ctx2.drawImage(bitmap, 0, 0);
+          map.set(bitmap, canvas2);
+          return canvas2;
+        },
+        clear: function() {
+          map.clear();
+        }
+      };
+    })(canDrawBitmap, /* @__PURE__ */ new Map());
+    var raf = (function() {
+      var TIME = Math.floor(1e3 / 60);
+      var frame2, cancel;
+      var frames = {};
+      var lastFrameTime = 0;
+      if (typeof requestAnimationFrame === "function" && typeof cancelAnimationFrame === "function") {
+        frame2 = function(cb2) {
+          var id = Math.random();
+          frames[id] = requestAnimationFrame(function onFrame(time) {
+            if (lastFrameTime === time || lastFrameTime + TIME - 1 < time) {
+              lastFrameTime = time;
+              delete frames[id];
+              cb2();
+            } else {
+              frames[id] = requestAnimationFrame(onFrame);
+            }
+          });
+          return id;
+        };
+        cancel = function(id) {
+          if (frames[id]) {
+            cancelAnimationFrame(frames[id]);
+          }
+        };
+      } else {
+        frame2 = function(cb2) {
+          return setTimeout(cb2, TIME);
+        };
+        cancel = function(timer) {
+          return clearTimeout(timer);
+        };
+      }
+      return { frame: frame2, cancel };
+    })();
+    var getWorker = /* @__PURE__ */ (function() {
+      var worker;
+      var prom;
+      var resolves = {};
+      function decorate(worker2) {
+        function execute(options, callback) {
+          worker2.postMessage({ options: options || {}, callback });
+        }
+        worker2.init = function initWorker(canvas2) {
+          var offscreen = canvas2.transferControlToOffscreen();
+          worker2.postMessage({ canvas: offscreen }, [offscreen]);
+        };
+        worker2.fire = function fireWorker(options, size, done) {
+          if (prom) {
+            execute(options, null);
+            return prom;
+          }
+          var id = Math.random().toString(36).slice(2);
+          prom = promise(function(resolve) {
+            function workerDone(msg) {
+              if (msg.data.callback !== id) {
+                return;
+              }
+              delete resolves[id];
+              worker2.removeEventListener("message", workerDone);
+              prom = null;
+              bitmapMapper.clear();
+              done();
+              resolve();
+            }
+            worker2.addEventListener("message", workerDone);
+            execute(options, id);
+            resolves[id] = workerDone.bind(null, { data: { callback: id } });
+          });
+          return prom;
+        };
+        worker2.reset = function resetWorker() {
+          worker2.postMessage({ reset: true });
+          for (var id in resolves) {
+            resolves[id]();
+            delete resolves[id];
+          }
+        };
+      }
+      return function() {
+        if (worker) {
+          return worker;
+        }
+        if (!isWorker && canUseWorker) {
+          var code = [
+            "var CONFETTI, SIZE = {}, module = {};",
+            "(" + main.toString() + ")(this, module, true, SIZE);",
+            "onmessage = function(msg) {",
+            "  if (msg.data.options) {",
+            "    CONFETTI(msg.data.options).then(function () {",
+            "      if (msg.data.callback) {",
+            "        postMessage({ callback: msg.data.callback });",
+            "      }",
+            "    });",
+            "  } else if (msg.data.reset) {",
+            "    CONFETTI && CONFETTI.reset();",
+            "  } else if (msg.data.resize) {",
+            "    SIZE.width = msg.data.resize.width;",
+            "    SIZE.height = msg.data.resize.height;",
+            "  } else if (msg.data.canvas) {",
+            "    SIZE.width = msg.data.canvas.width;",
+            "    SIZE.height = msg.data.canvas.height;",
+            "    CONFETTI = module.exports.create(msg.data.canvas);",
+            "  }",
+            "}"
+          ].join("\n");
+          try {
+            worker = new Worker(URL.createObjectURL(new Blob([code])));
+          } catch (e) {
+            typeof console !== "undefined" && typeof console.warn === "function" ? console.warn("🎊 Could not load worker", e) : null;
+            return null;
+          }
+          decorate(worker);
+        }
+        return worker;
+      };
+    })();
+    var defaults = {
+      particleCount: 50,
+      angle: 90,
+      spread: 45,
+      startVelocity: 45,
+      decay: 0.9,
+      gravity: 1,
+      drift: 0,
+      ticks: 200,
+      x: 0.5,
+      y: 0.5,
+      shapes: ["square", "circle"],
+      zIndex: 100,
+      colors: [
+        "#26ccff",
+        "#a25afd",
+        "#ff5e7e",
+        "#88ff5a",
+        "#fcff42",
+        "#ffa62d",
+        "#ff36ff"
+      ],
+      // probably should be true, but back-compat
+      disableForReducedMotion: false,
+      scalar: 1
+    };
+    function convert(val, transform) {
+      return transform ? transform(val) : val;
+    }
+    function isOk(val) {
+      return !(val === null || val === void 0);
+    }
+    function prop(options, name, transform) {
+      return convert(
+        options && isOk(options[name]) ? options[name] : defaults[name],
+        transform
+      );
+    }
+    function onlyPositiveInt(number) {
+      return number < 0 ? 0 : Math.floor(number);
+    }
+    function randomInt(min, max) {
+      return Math.floor(Math.random() * (max - min)) + min;
+    }
+    function toDecimal(str) {
+      return parseInt(str, 16);
+    }
+    function colorsToRgb(colors) {
+      return colors.map(hexToRgb);
+    }
+    function hexToRgb(str) {
+      var val = String(str).replace(/[^0-9a-f]/gi, "");
+      if (val.length < 6) {
+        val = val[0] + val[0] + val[1] + val[1] + val[2] + val[2];
+      }
+      return {
+        r: toDecimal(val.substring(0, 2)),
+        g: toDecimal(val.substring(2, 4)),
+        b: toDecimal(val.substring(4, 6))
+      };
+    }
+    function getOrigin(options) {
+      var origin = prop(options, "origin", Object);
+      origin.x = prop(origin, "x", Number);
+      origin.y = prop(origin, "y", Number);
+      return origin;
+    }
+    function setCanvasWindowSize(canvas2) {
+      canvas2.width = document.documentElement.clientWidth;
+      canvas2.height = document.documentElement.clientHeight;
+    }
+    function setCanvasRectSize(canvas2) {
+      var rect2 = canvas2.getBoundingClientRect();
+      canvas2.width = rect2.width;
+      canvas2.height = rect2.height;
+    }
+    function getCanvas(zIndex) {
+      var canvas2 = document.createElement("canvas");
+      canvas2.style.position = "fixed";
+      canvas2.style.top = "0px";
+      canvas2.style.left = "0px";
+      canvas2.style.pointerEvents = "none";
+      canvas2.style.zIndex = zIndex;
+      return canvas2;
+    }
+    function ellipse(context, x, y, radiusX, radiusY, rotation, startAngle, endAngle, antiClockwise) {
+      context.save();
+      context.translate(x, y);
+      context.rotate(rotation);
+      context.scale(radiusX, radiusY);
+      context.arc(0, 0, 1, startAngle, endAngle, antiClockwise);
+      context.restore();
+    }
+    function randomPhysics(opts2) {
+      var radAngle = opts2.angle * (Math.PI / 180);
+      var radSpread = opts2.spread * (Math.PI / 180);
+      return {
+        x: opts2.x,
+        y: opts2.y,
+        wobble: Math.random() * 10,
+        wobbleSpeed: Math.min(0.11, Math.random() * 0.1 + 0.05),
+        velocity: opts2.startVelocity * 0.5 + Math.random() * opts2.startVelocity,
+        angle2D: -radAngle + (0.5 * radSpread - Math.random() * radSpread),
+        tiltAngle: (Math.random() * (0.75 - 0.25) + 0.25) * Math.PI,
+        color: opts2.color,
+        shape: opts2.shape,
+        tick: 0,
+        totalTicks: opts2.ticks,
+        decay: opts2.decay,
+        drift: opts2.drift,
+        random: Math.random() + 2,
+        tiltSin: 0,
+        tiltCos: 0,
+        wobbleX: 0,
+        wobbleY: 0,
+        gravity: opts2.gravity * 3,
+        ovalScalar: 0.6,
+        scalar: opts2.scalar,
+        flat: opts2.flat
+      };
+    }
+    function updateFetti(context, fetti) {
+      fetti.x += Math.cos(fetti.angle2D) * fetti.velocity + fetti.drift;
+      fetti.y += Math.sin(fetti.angle2D) * fetti.velocity + fetti.gravity;
+      fetti.velocity *= fetti.decay;
+      if (fetti.flat) {
+        fetti.wobble = 0;
+        fetti.wobbleX = fetti.x + 10 * fetti.scalar;
+        fetti.wobbleY = fetti.y + 10 * fetti.scalar;
+        fetti.tiltSin = 0;
+        fetti.tiltCos = 0;
+        fetti.random = 1;
+      } else {
+        fetti.wobble += fetti.wobbleSpeed;
+        fetti.wobbleX = fetti.x + 10 * fetti.scalar * Math.cos(fetti.wobble);
+        fetti.wobbleY = fetti.y + 10 * fetti.scalar * Math.sin(fetti.wobble);
+        fetti.tiltAngle += 0.1;
+        fetti.tiltSin = Math.sin(fetti.tiltAngle);
+        fetti.tiltCos = Math.cos(fetti.tiltAngle);
+        fetti.random = Math.random() + 2;
+      }
+      var progress2 = fetti.tick++ / fetti.totalTicks;
+      var x1 = fetti.x + fetti.random * fetti.tiltCos;
+      var y1 = fetti.y + fetti.random * fetti.tiltSin;
+      var x2 = fetti.wobbleX + fetti.random * fetti.tiltCos;
+      var y2 = fetti.wobbleY + fetti.random * fetti.tiltSin;
+      context.fillStyle = "rgba(" + fetti.color.r + ", " + fetti.color.g + ", " + fetti.color.b + ", " + (1 - progress2) + ")";
+      context.beginPath();
+      if (canUsePaths && fetti.shape.type === "path" && typeof fetti.shape.path === "string" && Array.isArray(fetti.shape.matrix)) {
+        context.fill(transformPath2D(
+          fetti.shape.path,
+          fetti.shape.matrix,
+          fetti.x,
+          fetti.y,
+          Math.abs(x2 - x1) * 0.1,
+          Math.abs(y2 - y1) * 0.1,
+          Math.PI / 10 * fetti.wobble
+        ));
+      } else if (fetti.shape.type === "bitmap") {
+        var rotation = Math.PI / 10 * fetti.wobble;
+        var scaleX = Math.abs(x2 - x1) * 0.1;
+        var scaleY = Math.abs(y2 - y1) * 0.1;
+        var width = fetti.shape.bitmap.width * fetti.scalar;
+        var height = fetti.shape.bitmap.height * fetti.scalar;
+        var matrix = new DOMMatrix([
+          Math.cos(rotation) * scaleX,
+          Math.sin(rotation) * scaleX,
+          -Math.sin(rotation) * scaleY,
+          Math.cos(rotation) * scaleY,
+          fetti.x,
+          fetti.y
+        ]);
+        matrix.multiplySelf(new DOMMatrix(fetti.shape.matrix));
+        var pattern = context.createPattern(bitmapMapper.transform(fetti.shape.bitmap), "no-repeat");
+        pattern.setTransform(matrix);
+        context.globalAlpha = 1 - progress2;
+        context.fillStyle = pattern;
+        context.fillRect(
+          fetti.x - width / 2,
+          fetti.y - height / 2,
+          width,
+          height
+        );
+        context.globalAlpha = 1;
+      } else if (fetti.shape === "circle") {
+        context.ellipse ? context.ellipse(fetti.x, fetti.y, Math.abs(x2 - x1) * fetti.ovalScalar, Math.abs(y2 - y1) * fetti.ovalScalar, Math.PI / 10 * fetti.wobble, 0, 2 * Math.PI) : ellipse(context, fetti.x, fetti.y, Math.abs(x2 - x1) * fetti.ovalScalar, Math.abs(y2 - y1) * fetti.ovalScalar, Math.PI / 10 * fetti.wobble, 0, 2 * Math.PI);
+      } else if (fetti.shape === "star") {
+        var rot = Math.PI / 2 * 3;
+        var innerRadius = 4 * fetti.scalar;
+        var outerRadius = 8 * fetti.scalar;
+        var x = fetti.x;
+        var y = fetti.y;
+        var spikes = 5;
+        var step = Math.PI / spikes;
+        while (spikes--) {
+          x = fetti.x + Math.cos(rot) * outerRadius;
+          y = fetti.y + Math.sin(rot) * outerRadius;
+          context.lineTo(x, y);
+          rot += step;
+          x = fetti.x + Math.cos(rot) * innerRadius;
+          y = fetti.y + Math.sin(rot) * innerRadius;
+          context.lineTo(x, y);
+          rot += step;
+        }
+      } else {
+        context.moveTo(Math.floor(fetti.x), Math.floor(fetti.y));
+        context.lineTo(Math.floor(fetti.wobbleX), Math.floor(y1));
+        context.lineTo(Math.floor(x2), Math.floor(y2));
+        context.lineTo(Math.floor(x1), Math.floor(fetti.wobbleY));
+      }
+      context.closePath();
+      context.fill();
+      return fetti.tick < fetti.totalTicks;
+    }
+    function animate(canvas2, fettis, resizer, size, done) {
+      var animatingFettis = fettis.slice();
+      var context = canvas2.getContext("2d");
+      var animationFrame;
+      var destroy;
+      var prom = promise(function(resolve) {
+        function onDone() {
+          animationFrame = destroy = null;
+          context.clearRect(0, 0, size.width, size.height);
+          bitmapMapper.clear();
+          done();
+          resolve();
+        }
+        function update() {
+          if (isWorker && !(size.width === workerSize.width && size.height === workerSize.height)) {
+            size.width = canvas2.width = workerSize.width;
+            size.height = canvas2.height = workerSize.height;
+          }
+          if (!size.width && !size.height) {
+            resizer(canvas2);
+            size.width = canvas2.width;
+            size.height = canvas2.height;
+          }
+          context.clearRect(0, 0, size.width, size.height);
+          animatingFettis = animatingFettis.filter(function(fetti) {
+            return updateFetti(context, fetti);
+          });
+          if (animatingFettis.length) {
+            animationFrame = raf.frame(update);
+          } else {
+            onDone();
+          }
+        }
+        animationFrame = raf.frame(update);
+        destroy = onDone;
+      });
+      return {
+        addFettis: function(fettis2) {
+          animatingFettis = animatingFettis.concat(fettis2);
+          return prom;
+        },
+        canvas: canvas2,
+        promise: prom,
+        reset: function() {
+          if (animationFrame) {
+            raf.cancel(animationFrame);
+          }
+          if (destroy) {
+            destroy();
+          }
+        }
+      };
+    }
+    function confettiCannon(canvas2, globalOpts) {
+      var isLibCanvas = !canvas2;
+      var allowResize = !!prop(globalOpts || {}, "resize");
+      var hasResizeEventRegistered = false;
+      var globalDisableForReducedMotion = prop(globalOpts, "disableForReducedMotion", Boolean);
+      var shouldUseWorker = canUseWorker && !!prop(globalOpts || {}, "useWorker");
+      var worker = shouldUseWorker ? getWorker() : null;
+      var resizer = isLibCanvas ? setCanvasWindowSize : setCanvasRectSize;
+      var initialized = canvas2 && worker ? !!canvas2.__confetti_initialized : false;
+      var preferLessMotion = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion)").matches;
+      var animationObj;
+      function fireLocal(options, size, done) {
+        var particleCount = prop(options, "particleCount", onlyPositiveInt);
+        var angle = prop(options, "angle", Number);
+        var spread = prop(options, "spread", Number);
+        var startVelocity = prop(options, "startVelocity", Number);
+        var decay = prop(options, "decay", Number);
+        var gravity = prop(options, "gravity", Number);
+        var drift = prop(options, "drift", Number);
+        var colors = prop(options, "colors", colorsToRgb);
+        var ticks = prop(options, "ticks", Number);
+        var shapes = prop(options, "shapes");
+        var scalar = prop(options, "scalar");
+        var flat = !!prop(options, "flat");
+        var origin = getOrigin(options);
+        var temp = particleCount;
+        var fettis = [];
+        var startX = canvas2.width * origin.x;
+        var startY = canvas2.height * origin.y;
+        while (temp--) {
+          fettis.push(
+            randomPhysics({
+              x: startX,
+              y: startY,
+              angle,
+              spread,
+              startVelocity,
+              color: colors[temp % colors.length],
+              shape: shapes[randomInt(0, shapes.length)],
+              ticks,
+              decay,
+              gravity,
+              drift,
+              scalar,
+              flat
+            })
+          );
+        }
+        if (animationObj) {
+          return animationObj.addFettis(fettis);
+        }
+        animationObj = animate(canvas2, fettis, resizer, size, done);
+        return animationObj.promise;
+      }
+      function fire(options) {
+        var disableForReducedMotion = globalDisableForReducedMotion || prop(options, "disableForReducedMotion", Boolean);
+        var zIndex = prop(options, "zIndex", Number);
+        if (disableForReducedMotion && preferLessMotion) {
+          return promise(function(resolve) {
+            resolve();
+          });
+        }
+        if (isLibCanvas && animationObj) {
+          canvas2 = animationObj.canvas;
+        } else if (isLibCanvas && !canvas2) {
+          canvas2 = getCanvas(zIndex);
+          document.body.appendChild(canvas2);
+        }
+        if (allowResize && !initialized) {
+          resizer(canvas2);
+        }
+        var size = {
+          width: canvas2.width,
+          height: canvas2.height
+        };
+        if (worker && !initialized) {
+          worker.init(canvas2);
+        }
+        initialized = true;
+        if (worker) {
+          canvas2.__confetti_initialized = true;
+        }
+        function onResize() {
+          if (worker) {
+            var obj = {
+              getBoundingClientRect: function() {
+                if (!isLibCanvas) {
+                  return canvas2.getBoundingClientRect();
+                }
+              }
+            };
+            resizer(obj);
+            worker.postMessage({
+              resize: {
+                width: obj.width,
+                height: obj.height
+              }
+            });
+            return;
+          }
+          size.width = size.height = null;
+        }
+        function done() {
+          animationObj = null;
+          if (allowResize) {
+            hasResizeEventRegistered = false;
+            global.removeEventListener("resize", onResize);
+          }
+          if (isLibCanvas && canvas2) {
+            if (document.body.contains(canvas2)) {
+              document.body.removeChild(canvas2);
+            }
+            canvas2 = null;
+            initialized = false;
+          }
+        }
+        if (allowResize && !hasResizeEventRegistered) {
+          hasResizeEventRegistered = true;
+          global.addEventListener("resize", onResize, false);
+        }
+        if (worker) {
+          return worker.fire(options, size, done);
+        }
+        return fireLocal(options, size, done);
+      }
+      fire.reset = function() {
+        if (worker) {
+          worker.reset();
+        }
+        if (animationObj) {
+          animationObj.reset();
+        }
+      };
+      return fire;
+    }
+    var defaultFire;
+    function getDefaultFire() {
+      if (!defaultFire) {
+        defaultFire = confettiCannon(null, { useWorker: true, resize: true });
+      }
+      return defaultFire;
+    }
+    function transformPath2D(pathString, pathMatrix, x, y, scaleX, scaleY, rotation) {
+      var path2d = new Path2D(pathString);
+      var t1 = new Path2D();
+      t1.addPath(path2d, new DOMMatrix(pathMatrix));
+      var t2 = new Path2D();
+      t2.addPath(t1, new DOMMatrix([
+        Math.cos(rotation) * scaleX,
+        Math.sin(rotation) * scaleX,
+        -Math.sin(rotation) * scaleY,
+        Math.cos(rotation) * scaleY,
+        x,
+        y
+      ]));
+      return t2;
+    }
+    function shapeFromPath(pathData) {
+      if (!canUsePaths) {
+        throw new Error("path confetti are not supported in this browser");
+      }
+      var path2, matrix;
+      if (typeof pathData === "string") {
+        path2 = pathData;
+      } else {
+        path2 = pathData.path;
+        matrix = pathData.matrix;
+      }
+      var path2d = new Path2D(path2);
+      var tempCanvas = document.createElement("canvas");
+      var tempCtx = tempCanvas.getContext("2d");
+      if (!matrix) {
+        var maxSize = 1e3;
+        var minX = maxSize;
+        var minY = maxSize;
+        var maxX = 0;
+        var maxY = 0;
+        var width, height;
+        for (var x = 0; x < maxSize; x += 2) {
+          for (var y = 0; y < maxSize; y += 2) {
+            if (tempCtx.isPointInPath(path2d, x, y, "nonzero")) {
+              minX = Math.min(minX, x);
+              minY = Math.min(minY, y);
+              maxX = Math.max(maxX, x);
+              maxY = Math.max(maxY, y);
+            }
+          }
+        }
+        width = maxX - minX;
+        height = maxY - minY;
+        var maxDesiredSize = 10;
+        var scale2 = Math.min(maxDesiredSize / width, maxDesiredSize / height);
+        matrix = [
+          scale2,
+          0,
+          0,
+          scale2,
+          -Math.round(width / 2 + minX) * scale2,
+          -Math.round(height / 2 + minY) * scale2
+        ];
+      }
+      return {
+        type: "path",
+        path: path2,
+        matrix
+      };
+    }
+    function shapeFromText(textData) {
+      var text3, scalar = 1, color2 = "#000000", fontFamily = '"Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", "EmojiOne Color", "Android Emoji", "Twemoji Mozilla", "system emoji", sans-serif';
+      if (typeof textData === "string") {
+        text3 = textData;
+      } else {
+        text3 = textData.text;
+        scalar = "scalar" in textData ? textData.scalar : scalar;
+        fontFamily = "fontFamily" in textData ? textData.fontFamily : fontFamily;
+        color2 = "color" in textData ? textData.color : color2;
+      }
+      var fontSize = 10 * scalar;
+      var font = "" + fontSize + "px " + fontFamily;
+      var canvas2 = new OffscreenCanvas(fontSize, fontSize);
+      var ctx2 = canvas2.getContext("2d");
+      ctx2.font = font;
+      var size = ctx2.measureText(text3);
+      var width = Math.ceil(size.actualBoundingBoxRight + size.actualBoundingBoxLeft);
+      var height = Math.ceil(size.actualBoundingBoxAscent + size.actualBoundingBoxDescent);
+      var padding = 2;
+      var x = size.actualBoundingBoxLeft + padding;
+      var y = size.actualBoundingBoxAscent + padding;
+      width += padding + padding;
+      height += padding + padding;
+      canvas2 = new OffscreenCanvas(width, height);
+      ctx2 = canvas2.getContext("2d");
+      ctx2.font = font;
+      ctx2.fillStyle = color2;
+      ctx2.fillText(text3, x, y);
+      var scale2 = 1 / scalar;
+      return {
+        type: "bitmap",
+        // TODO these probably need to be transfered for workers
+        bitmap: canvas2.transferToImageBitmap(),
+        matrix: [scale2, 0, 0, scale2, -width * scale2 / 2, -height * scale2 / 2]
+      };
+    }
+    module2.exports = function() {
+      return getDefaultFire().apply(this, arguments);
+    };
+    module2.exports.reset = function() {
+      getDefaultFire().reset();
+    };
+    module2.exports.create = confettiCannon;
+    module2.exports.shapeFromPath = shapeFromPath;
+    module2.exports.shapeFromText = shapeFromText;
+  })((function() {
+    if (typeof window !== "undefined") {
+      return window;
+    }
+    if (typeof self !== "undefined") {
+      return self;
+    }
+    return this || {};
+  })(), module, false);
+  var confetti_module_default = module.exports;
+  var create = module.exports.create;
+
+  // src/lesson.ts
+  var paper2 = "#fff4e3";
+  var lime2 = "#dfff38";
+  var pink2 = "#ff6598";
+  var mint2 = "#66efdf";
+  var ink4 = "#181127";
+  var panel = "#362854";
+  var edge = "#765b99";
+  var gold5 = "#ffc653";
+  var unit2 = (a2) => Math.max(0, Math.min(1, a2));
+  function ease7(a2) {
+    const k = unit2(a2);
+    return k * k * (3 - 2 * k);
+  }
+  function box3(c2, x, y, w, h, r, color2) {
+    c2.fillStyle = color2;
+    c2.beginPath();
+    c2.roundRect(x - w / 2, y - h / 2, w, h, r);
+    c2.fill();
+  }
+  function dot(c2, x, y, r, color2) {
+    c2.fillStyle = color2;
+    c2.beginPath();
+    c2.arc(x, y, r, 0, 2 * Math.PI);
+    c2.fill();
+  }
+  function line2(c2, color2, w, ...points2) {
+    c2.beginPath();
+    points2.forEach(([x, y], i) => i ? c2.lineTo(x, y) : c2.moveTo(x, y));
+    c2.strokeStyle = color2;
+    c2.lineWidth = w;
+    c2.stroke();
+  }
+  function text(c2, word, x, y, size, color2) {
+    c2.fillStyle = color2;
+    c2.font = "900 " + size + "px Rubik, Arial, sans-serif";
+    c2.fillText(word, x, y + 1);
+  }
+  function tick(c2, x, y) {
+    dot(c2, x, y, 21, ink4);
+    dot(c2, x, y, 17, lime2);
+    line2(c2, ink4, 5, [x - 8, y], [x - 2, y + 6], [x + 9, y - 7]);
+  }
+  function arrow(c2, x, y, angle, color2) {
+    c2.save();
+    c2.translate(x, y);
+    c2.rotate(angle);
+    line2(c2, color2, 5, [-13, 0], [13, 0]);
+    line2(c2, color2, 5, [3, -10], [13, 0], [3, 10]);
+    c2.restore();
+  }
+  function key(c2, x, y, label2, pressed2, w = 62) {
+    const k = y + (pressed2 ? 5 : -2);
+    box3(c2, x, y + 7, w, 49, 11, pressed2 ? "#8a9d21" : edge);
+    box3(c2, x, k, w, 49, 11, pressed2 ? lime2 : paper2);
+    if (typeof label2 === "number") arrow(c2, x, k, label2 * Math.PI / 2, ink4);
+    else text(c2, label2, x, k, label2.length > 1 ? 26 : 32, ink4);
+    if (pressed2)
+      for (const i of [-1, 1]) line2(c2, lime2, 4, [x + i * (w / 2 - 8), k - 30], [x + i * (w / 2 - 1), k - 38]);
+  }
+  function hand(c2, x, y, pressed2) {
+    c2.save();
+    c2.translate(x, y);
+    c2.rotate(-0.24);
+    if (pressed2) {
+      for (const a2 of [2.9, 3.7, 4.7, 5.7, 6.4])
+        line2(c2, lime2, 4, [Math.cos(a2) * 14, Math.sin(a2) * 14], [Math.cos(a2) * 22, Math.sin(a2) * 22]);
+    }
+    c2.scale(pressed2 ? 0.88 : 1, pressed2 ? 0.88 : 1);
+    c2.beginPath();
+    c2.moveTo(-6, 24);
+    c2.lineTo(-6, 6);
+    c2.bezierCurveTo(-6, -2, 6, -2, 6, 6);
+    c2.lineTo(6, 18);
+    c2.quadraticCurveTo(13, 14, 17, 20);
+    c2.quadraticCurveTo(24, 18, 27, 24);
+    c2.quadraticCurveTo(44, 21, 34, 50);
+    c2.lineTo(30, 56);
+    c2.lineTo(3, 56);
+    c2.lineTo(-17, 33);
+    c2.bezierCurveTo(-23, 25, -16, 19, -6, 27);
+    c2.closePath();
+    c2.strokeStyle = ink4;
+    c2.lineWidth = 7;
+    c2.stroke();
+    c2.fillStyle = paper2;
+    c2.fill();
+    for (const i of [6, 17, 27]) line2(c2, ink4, 2, [i, Math.max(19, i - 4)], [i, 29]);
+    box3(c2, 17, 57, 36, 13, 4, ink4);
+    box3(c2, 17, 57, 30, 7, 2, pressed2 ? lime2 : pink2);
+    c2.restore();
+  }
+  function face(c2, x, y, r, style = 1) {
+    c2.save();
+    c2.translate(x, y);
+    c2.scale(r / 30, r / 30);
+    dot(c2, 0, 0, 32, ink4);
+    dot(c2, 0, 0, 28, [pink2, gold5, mint2][style]);
+    if (style === 1) {
+      box3(c2, -10, -4, 17, 14, 5, ink4);
+      box3(c2, 10, -4, 17, 14, 5, ink4);
+      line2(c2, ink4, 4, [-6, -5], [6, -5]);
+      line2(c2, paper2, 2, [-14, -4], [-10, -8]);
+    } else for (const dir of [-1, 1]) dot(c2, 10 * dir, -5, 4, ink4);
+    if (style === 0) dot(c2, 0, 12, 6, ink4);
+    else if (style === 2) line2(c2, ink4, 5, [-10, 13], [10, 13]);
+    else {
+      c2.beginPath();
+      c2.arc(0, 5, 11, 0.22, 2.92);
+      c2.lineWidth = 4;
+      c2.strokeStyle = ink4;
+      c2.stroke();
+    }
+    c2.restore();
+  }
+  function choice(c2, n, t) {
+    const four = n === 7, pick = four ? 2 : 1, selected2 = t >= 1.72, hit = t >= 1.72 && t < 2.19;
+    const shift = ease7((t - 0.94) / 0.78);
+    for (let i = 0; i < (four ? 4 : 3); i++) {
+      const win = selected2 && i === pick;
+      const y = four ? 56 + 84 * Math.floor(i / 2) : 100;
+      key(c2, four ? 113 + 77 * (i % 2) : 83 + 75 * i, y, String(i + 1), win && hit);
+      const x = four ? 405 + 153 * (i % 2) : n === 6 ? 484 : 355 + 128 * i;
+      const cy = n === 6 ? 42 + i * 57 : y;
+      const w = four ? 144 : n === 6 ? 311 : 111, h = four ? 75 : n === 6 ? 47 : 143;
+      box3(c2, x, cy, w, h, 13, win ? lime2 : edge);
+      box3(c2, x, cy, w - 8, h - 8, 9, win ? "#294644" : panel);
+      if (four) {
+        if (t > 0.82 && i === pick) face(c2, x + 12, cy, 28);
+        else {
+          line2(c2, edge, 6, [x - 31, cy + 15], [x - 10, cy - 6], [x + 11, cy + 14], [x + 29, cy - 4]);
+          dot(c2, x + 35, cy - 16, 6, t > 0.65 && t < 0.82 ? paper2 : pink2);
+        }
+      } else if (n === 6) {
+        for (const j of [0, 1])
+          box3(
+            c2,
+            x + 102 - (137 + i * 19 + j * 27) / 2,
+            cy - 6 + j * 13,
+            137 + i * 19 + j * 27,
+            6,
+            3,
+            win ? mint2 : paper2
+          );
+      } else face(c2, x, cy + 6, 37, i);
+      const badgeX = x - w / 2 + 22, badgeY = cy - h / 2 + 21;
+      dot(c2, badgeX, badgeY, 15, win ? lime2 : paper2);
+      text(c2, String(i + 1), badgeX, badgeY, 22, ink4);
+      if (win) tick(c2, x + w / 2 - 9, cy - h / 2 + 7);
+    }
+    hand(c2, (four ? 451 : 520) + (1 - shift) * 91, (four ? 126 : 110) + (1 - shift) * 12, hit);
+  }
+  function gallery(c2, t) {
+    const dir = t < 3.4 ? -1 : 1, a2 = t % 3.4;
+    const drag = ease7((a2 - 0.51) / 1.35), done = a2 >= 1.86;
+    for (const side of [-1, 1]) {
+      const x2 = 360 + side * 216, active3 = dir === side;
+      const color2 = active3 ? done ? lime2 : mint2 : edge;
+      box3(c2, x2, 70, 110, 97, 16, color2);
+      box3(c2, x2, 70, 100, 87, 12, panel);
+      if (side < 0) {
+        dot(c2, x2, 70, 28, color2);
+        dot(c2, x2, 70, 21, panel);
+        for (const i of [-1, 1]) line2(c2, color2, 6, [x2 - 14, 70 + 14 * i], [x2 + 14, 70 - 14 * i]);
+        dot(c2, x2, 70, 9, color2);
+      } else {
+        box3(c2, x2, 69, 71, 53, 5, color2);
+        box3(c2, x2, 69, 63, 45, 3, panel);
+        dot(c2, x2 + 15, 60, 7, color2);
+        line2(c2, color2, 6, [x2 - 25, 83], [x2 - 10, 65], [x2 + 11, 85], [x2 + 19, 77], [x2 + 25, 83]);
+      }
+      key(c2, x2, 156, side < 0 ? 2 : 0, active3 && a2 > 0.45 && a2 < 0.96);
+      arrow(c2, 360 + side * 122, 71, side < 0 ? Math.PI : 0, color2);
+    }
+    const x = 360 + dir * 216 * drag;
+    c2.save();
+    c2.translate(x, 75);
+    c2.rotate(dir * 0.1 * Math.sin(Math.PI * drag));
+    const s = 1 - drag * 0.4;
+    c2.scale(s, s);
+    box3(c2, 0, 0, 95, 116, 9, paper2);
+    box3(c2, 0, -7, 82, 86, 5, pink2);
+    face(c2, 0, -7, 31);
+    c2.restore();
+    if (done) tick(c2, x + 41, 37);
+    hand(c2, x + 6, 92, a2 > 0.42 && a2 < 1.92);
+  }
+  function food(c2, t) {
+    const order = [1, 3, 0], preview = t < 1.68;
+    const step = preview ? t / 0.52 : (t - 1.68) / 0.6;
+    const active3 = order[Math.floor(step)];
+    for (let i = 0; i < 4; i++) {
+      const x = 148 + i * 141, lit = i === active3 && step % 1 < 0.8;
+      dot(c2, x, 65, 52, lit ? preview ? mint2 : lime2 : edge);
+      dot(c2, x, 65, 45, panel);
+      if (i === 0) {
+        c2.beginPath();
+        c2.moveTo(x - 32, 83);
+        c2.lineTo(x + 3, 35);
+        c2.lineTo(x + 33, 83);
+        c2.fillStyle = gold5;
+        c2.fill();
+        for (let j = 0; j < 3; j++) line2(c2, "#ac511f", 4, [x - 12 + 9 * j, 65], [x - 7 + 9 * j, 72]);
+      } else if (i === 3) {
+        dot(c2, x, 65, 31, gold5);
+        for (const [a2, b2] of [
+          [10, 13],
+          [-10, -13],
+          [-13, 11],
+          [13, -9],
+          [0, 0]
+        ])
+          dot(c2, x + a2, 65 + b2, 5, ink4);
+      } else {
+        if (i === 2) {
+          dot(c2, x + 21, 64, 15, paper2);
+          dot(c2, x + 21, 64, 9, panel);
+        }
+        box3(c2, x, 65, 43, 54, 8, paper2);
+        box3(c2, x, 69, 35, 36, 5, i === 1 ? mint2 : "#9f5428");
+        if (i === 2) box3(c2, x, 93, 64, 6, 3, paper2);
+      }
+      key(c2, x, 156, String(i + 1), lit && !preview);
+    }
+    if (preview) {
+      c2.beginPath();
+      c2.ellipse(55, 65, 28, 17, 0, 0, Math.PI * 2);
+      c2.fillStyle = paper2;
+      c2.fill();
+      dot(c2, 55, 65, 13, mint2);
+      dot(c2, 55, 65, 8, ink4);
+    } else {
+      const index = Math.min(2, Math.floor(step));
+      const previous = order[Math.max(0, index - 1)];
+      const to = previous + (order[index] - previous) * ease7(step % 1 / 0.38);
+      hand(c2, 169 + 141 * to, 83, step % 1 > 0.38 && step % 1 < 0.8);
+      if (step > 2.85) tick(c2, 658, 67);
+    }
+  }
+  function clinic2(c2, t) {
+    const stopped = t >= 1.78, hit = stopped && t < 2.27;
+    key(c2, 151, 91, "רווח", hit, 181);
+    hand(c2, 170, 101 + 12 * ease7(t / 1.72), hit);
+    const x = 480 + 119 * Math.sin(2 * Math.PI * unit2(t / 1.78));
+    box3(c2, 480, 100, 340, 131, 23, panel);
+    box3(c2, 480, 100, 88, 131, 0, "#355648");
+    for (const y of [65, 131]) {
+      line2(c2, edge, 4, [327, y], [633, y]);
+      for (const a2 of [436, 524]) line2(c2, paper2, 6, [a2, y - 15], [a2, y + 15]);
+    }
+    face(c2, x, 99, 31);
+    dot(c2, x, 65, 7, Math.abs(x - 480) < 44 ? lime2 : pink2);
+    if (stopped) tick(c2, 551, 41);
+  }
+  function mic2(c2, t) {
+    const held = t < 1.81, warning = t >= 1.57 && t < 1.92, color2 = warning ? gold5 : held ? lime2 : pink2;
+    key(c2, 162, 86, "רווח", held, 198);
+    hand(c2, held ? 185 : 224, held ? 111 : 18, held);
+    const x = 466;
+    for (const sign3 of [-1, 1])
+      for (let i = 0; i < 6; i++) {
+        const height = held ? 25 + 64 * Math.abs(Math.sin(i * 0.81 + t * 7)) : 8;
+        box3(c2, x + sign3 * (73 + 18 * i), 95, 10, height, 5, color2);
+      }
+    box3(c2, x, 77, 62, 94, 31, color2);
+    for (const j of [0, 1, 2]) box3(c2, x, 56 + 12 * j, 31, 5, 3, ink4);
+    c2.beginPath();
+    c2.arc(x, 95, 44, 0, Math.PI);
+    c2.lineWidth = 9;
+    c2.strokeStyle = paper2;
+    c2.stroke();
+    line2(c2, paper2, 9, [x, 139], [x, 165]);
+    line2(c2, paper2, 9, [x - 26, 165], [x + 26, 165]);
+    if (!held) {
+      line2(c2, ink4, 19, [x - 49, 136], [x + 48, 34]);
+      line2(c2, pink2, 10, [x - 49, 136], [x + 48, 34]);
+    }
+    text(c2, held ? "להחזיק" : "לשחרר", 151, held ? 34 : 156, 24, color2);
+  }
+  function wedding3(c2, t) {
+    const inside = t < 3.32, phase = t % 3.32, k = ease7((phase - 0.55) / 1.35), move = k > 0 && k < 1;
+    const x = inside ? 309 + 173 * k : 482 - 173 * k;
+    const flash = phase > 2.12;
+    for (const sign3 of [-1, 1]) key(c2, 125 + sign3 * 40, 101, sign3 < 0 ? 2 : 0, move && sign3 > 0 === inside);
+    box3(c2, 485, 97, 198, 144, 17, panel);
+    for (const s of [-1, 1])
+      for (const v of [-1, 1]) {
+        const px2 = 485 + s * 98, py2 = 97 + v * 72;
+        line2(c2, flash ? lime2 : paper2, 7, [px2 - s * 26, py2], [px2, py2], [px2, py2 - v * 26]);
+      }
+    if (!flash) arrow(c2, 391, 96, inside ? 0 : Math.PI, mint2);
+    face(c2, x, 94, 40);
+    dot(c2, x, 43, 8, pink2);
+    if (flash) tick(c2, 580, 38);
+    hand(c2, x + 15, 115, move);
+    text(c2, inside ? "פנימה" : "החוצה", 641, 102, 26, mint2);
+  }
+  function glass(c2, t) {
+    const p = [
+      [304, 132],
+      [385, 132],
+      [385, 60],
+      [490, 60],
+      [490, 132],
+      [603, 132]
+    ];
+    const f = unit2((t - 0.23) / 2.97) * 5, j = Math.min(4, Math.floor(f));
+    const [a2, b2] = p[j], [u, v] = p[j + 1], x = a2 + (u - a2) * (f - j), y = b2 + (v - b2) * (f - j);
+    const direction = [0, -1, 0, 1, 0][j];
+    for (const k of [2, -1, 1, 0])
+      key(
+        c2,
+        133 + (k === 2 ? -70 : k === 0 ? 70 : 0),
+        k === -1 ? 57 : 129,
+        k,
+        direction === k && f > 0 && f < 5
+      );
+    line2(c2, edge, 65, ...p);
+    line2(c2, panel, 55, ...p);
+    c2.setLineDash([3, 10]);
+    line2(c2, paper2, 4, ...p);
+    c2.setLineDash([]);
+    line2(c2, mint2, 6, ...p.slice(0, j + 1), [x, y]);
+    dot(c2, 603, 132, 29, lime2);
+    text(c2, "א", 603, 132, 33, ink4);
+    dot(c2, x, y, 25, paper2);
+    dot(c2, x, y, 21, "#55adcc");
+    dot(c2, x, y, 16, ink4);
+    if (f < 5) {
+      dot(c2, x - 9, y - 11, 4, paper2);
+      hand(c2, x + 2, y - 1, f > 0);
+    } else tick(c2, x, y);
+  }
+  function gate(c2, t) {
+    const k = ease7((t - 1.34) / 0.52), angle = (k - 1) * Math.PI / 2;
+    key(c2, 115, 93, 2, false);
+    key(c2, 194, 93, 0, t >= 1.34 && t < 1.88);
+    const x = 460, y = 100;
+    dot(c2, x, y, 69, panel);
+    face(c2, x, y, 29);
+    c2.beginPath();
+    c2.arc(x, y, 61, angle + 0.46, angle + Math.PI * 2 - 0.46);
+    c2.strokeStyle = k === 1 ? lime2 : paper2;
+    c2.lineWidth = 13;
+    c2.stroke();
+    for (const i of [0, 1, 2, 3]) {
+      const a2 = Math.PI * i / 2, px2 = x + Math.cos(a2) * 87, py2 = y + Math.sin(a2) * 87;
+      c2.save();
+      c2.translate(px2, py2);
+      c2.rotate(a2);
+      line2(c2, i === 0 ? lime2 : edge, 7, [5, -13], [-5, 0], [5, 13]);
+      c2.restore();
+    }
+    if (k === 1) tick(c2, 608, 67);
+    hand(c2, 553 + 78 * (1 - ease7(t / 1.34)), 110, t >= 1.34 && t < 1.88);
+  }
+  function lesson(c2, n, t, reduced) {
+    c2.save();
+    c2.clearRect(0, 0, 720, 200);
+    c2.lineCap = "round";
+    c2.lineJoin = "round";
+    c2.direction = "ltr";
+    c2.textAlign = "center";
+    c2.textBaseline = "middle";
+    const time = reduced ? [1.9, 0.91, 2.01, 1.87, 0.8, 1.9, 1.9, 1.55, 1.64, 1.71][n - 1] : Math.max(0, t);
+    switch (n) {
+      case 1:
+      case 6:
+      case 7:
+        choice(c2, n, time % 3.23);
+        break;
+      case 2:
+        gallery(c2, time % 6.8);
+        break;
+      case 3:
+        food(c2, time % 3.89);
+        break;
+      case 4:
+        clinic2(c2, time % 3.18);
+        break;
+      case 5:
+        mic2(c2, time % 2.81);
+        break;
+      case 8:
+        wedding3(c2, time % 6.64);
+        break;
+      case 9:
+        glass(c2, time % 3.89);
+        break;
+      case 10:
+        gate(c2, time % 3.32);
+        break;
+    }
+    c2.restore();
+  }
+
+  // data/show.json
+  var show_default = {
+    title: "ALON BIRTHDAY",
+    locale: "he-IL",
+    mode: "pass-the-keyboard",
+    stageHardLimitActiveSec: 600,
+    unitsPerStage: 3,
+    maxPoints: 1e3,
+    stages: [
+      {
+        id: "captcha",
+        number: 1,
+        title: "מי הרג את אלון?",
+        strap: "החשבון הגיע. אלון זייף מוות. זיו לא קנה את זה.",
+        rule: "קראו את השאלה ולחצו על הפרצוף המתאים.",
+        control: "קליק על תמונה או מקשים 1–3",
+        intro: "יש כאן שישים ושישה אנשים. כולם הביאו אותו צ׳ק.",
+        outro: "אומת בהצלחה. ברכות, גם אתם אלון.",
+        bridge: "אמא קיבלה קוד אימות. אמא נכנסה לגלריה.",
+        window_s: 7,
+        accent: "#DDFF36",
+        look: "לוח אימות ירוק, תשעה תאי צילום, יד פלסטיק ענקית",
+        alon_ids: [
+          "01",
+          "02",
+          "04",
+          "06",
+          "07",
+          "08",
+          "09",
+          "11",
+          "12",
+          "14",
+          "15",
+          "17",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24",
+          "26",
+          "27",
+          "31",
+          "34",
+          "35",
+          "36",
+          "37",
+          "39",
+          "42",
+          "43",
+          "45",
+          "47",
+          "51",
+          "55",
+          "56",
+          "59",
+          "65"
+        ],
+        guest_ids: [
+          "G01",
+          "G02",
+          "G03",
+          "G04",
+          "G05"
+        ]
+      },
+      {
+        id: "phone",
+        number: 2,
+        title: "אמא פתחה את הגלריה",
+        strap: "זיו פרץ לטלפון. אמא עומדת לידו עם המשקפיים.",
+        rule: "פרטי לכספת משמאל, משפחתי לאלבום מימין.",
+        control: "גרירה ימינה או שמאלה • חצים",
+        intro: "אלון הלך לעולמו. אמא מחפשת תמונה שלו שיצא בה נורמלי. זאת שעת חירום שנייה.",
+        outro: "נבחרה תמונה למצבה. זאת עם הפילטר של הכלב.",
+        bridge: "מישהו סימן ״מגיע״ לשבעה. פלוס ארבע.",
+        window_s: 6,
+        accent: "#FF9CCC",
+        look: "טלפון זכוכית עצום, אגודל מתקרב, טפט ורדים שחור",
+        alon_ids: [
+          "01",
+          "03",
+          "05",
+          "06",
+          "11",
+          "19",
+          "20",
+          "23",
+          "26",
+          "33",
+          "39",
+          "42",
+          "46",
+          "48",
+          "50",
+          "64",
+          "66"
+        ],
+        guest_ids: [
+          "G06",
+          "G07",
+          "G08",
+          "G09",
+          "G10"
+        ]
+      },
+      {
+        id: "shiva",
+        number: 3,
+        title: "שבעה אכול כפי יכולתך",
+        strap: "השמועה על הבורקס התפשטה מהר מהבשורה.",
+        rule: "הגישו לפי הסדר שראיתם. מותר לפספס מנה אחת.",
+        control: "מקשים 1–4 או לחיצה על המזון",
+        intro: "השולחן מוכן. משפחה משמאל, מי שבא בגלל הקייטרינג כבר יושב.",
+        outro: "אנחנו משתתפים בצערכם. במיוחד של מי שנשאר לו רק בורקס תרד.",
+        bridge: "זיהוי שגוי במודעה. אלון בסך הכול עשה גבות.",
+        window_s: 9,
+        accent: "#FFC149",
+        look: "אפטר פרטי במתנ״ס, נרות פלסטיק, מפות ניילון, תרמוס זהב",
+        alon_ids: [
+          "09",
+          "10",
+          "15",
+          "21",
+          "24",
+          "25",
+          "30",
+          "34",
+          "35",
+          "37",
+          "39",
+          "43",
+          "47",
+          "52",
+          "53",
+          "57",
+          "60"
+        ],
+        guest_ids: [
+          "G11",
+          "G12",
+          "G13",
+          "G14",
+          "G15"
+        ]
+      },
+      {
+        id: "clinic",
+        number: 4,
+        title: "אף אחד לא חוזר מטורקיה",
+        strap: "אלון טס להחליף פנים לפני שהמלצר יזהה אותו.",
+        rule: "עצרו את מרכז הפנים בדיוק בין שני סימני התפירה.",
+        control: "רווח או לחיצה אחת",
+        intro: "המחיר כולל טיסה, מלון ואוזן אחת לבחירתכם.",
+        outro: "זיהוי פנים נכשל. זוהתה אמא של בעל המכשיר.",
+        bridge: "ועדת החקירה התכנסה. הפנים התפצלו לשתי סיעות.",
+        window_s: 6,
+        accent: "#64EFE5",
+        look: "כיסא טיפולים, פרסומת תיירות אופטימית מדי, פסי יישור בציפוי כרום",
+        alon_ids: [
+          "03",
+          "06",
+          "16",
+          "19",
+          "20",
+          "27",
+          "29",
+          "30",
+          "32",
+          "36",
+          "43",
+          "46",
+          "48",
+          "50",
+          "56",
+          "61",
+          "63",
+          "66"
+        ],
+        guest_ids: [
+          "G16",
+          "G17",
+          "G18",
+          "G19",
+          "G20"
+        ]
+      },
+      {
+        id: "parliament",
+        number: 5,
+        title: "דקת דומייה בצעקות",
+        strap: "הכנסת מתכנסת לדון במי שמשלם על החרא הזה.",
+        rule: "החזיקו כדי לדבר כשהמיקרופון פתוח. שחררו לפני ההשתקה.",
+        control: "רווח בהחזקה או לחיצה ממושכת",
+        intro: "לראשונה בתולדות המשכן ננסה להגיע לנקודה בסוף משפט.",
+        outro: "המשפט עבר בקריאה ראשונה. את ההמשך נקרא אחרי החגים.",
+        bridge: "הפרוטוקול הודלף למשרד החינוך. מחר בגרות.",
+        window_s: 8,
+        accent: "#F5D548",
+        look: "עץ אגוז כבד, וילון קטיפה, מיקרופון ענק, מחוון כושר דיבור",
+        alon_ids: [
+          "07",
+          "08",
+          "16",
+          "22",
+          "23",
+          "27",
+          "37",
+          "38",
+          "45",
+          "49",
+          "54",
+          "55",
+          "60",
+          "64"
+        ],
+        guest_ids: [
+          "G21",
+          "G22",
+          "G23",
+          "G24",
+          "G25"
+        ]
+      },
+      {
+        id: "exam",
+        number: 6,
+        title: "הבגרות בפולנית",
+        strap: "אמא גילתה שאלון חי. היא מקלידה כבר שעתיים.",
+        rule: "קראו את ההודעה ובחרו למה אמא התכוונה.",
+        control: "מקשים 1–3 או לחיצה",
+        intro: "חומר עזר מותר. כולל החברה שאומרת לך מה לענות ואז נרדמת.",
+        outro: "המחברת נשלחה לבדיקה אצל מי שאמרה שלא אכפת לה.",
+        bridge: "המבחנים נשמרו בסניף. המאבטח נרדם עם הטוש ביד.",
+        window_s: 12,
+        accent: "#A9BCFF",
+        look: "מחברת משבצות, נייר קופי, טושים זרחניים וחותמת מקפצת",
+        alon_ids: [
+          "04",
+          "08",
+          "09",
+          "10",
+          "23",
+          "26",
+          "28",
+          "33",
+          "36",
+          "37",
+          "46",
+          "48",
+          "50",
+          "60",
+          "64"
+        ],
+        guest_ids: [
+          "G26",
+          "G27",
+          "G28",
+          "G29",
+          "G30"
+        ]
+      },
+      {
+        id: "cctv",
+        number: 7,
+        title: "המנוח במבצע",
+        strap: "זיו קיבל התראה. המנוח השתמש במועדון בסופר.",
+        rule: "חכו שאלון יופיע ולחצו על המצלמה שלו.",
+        control: "מקשים 1–4 או לחיצה",
+        intro: "משמרת ראשונה. אסור לאכול בקופה. אסור לספור את העובדים בקול.",
+        outro: "דיווחתם על עצמכם. אחראי המשמרת בדרך. מסניף אחר.",
+        bridge: "המצלמות זיהו פלאש. כל הסניף הוזמן לחתונה.",
+        window_s: 8,
+        accent: "#B6FF78",
+        look: "קיר ארבעה מסכי אבטחה, פלסטיק כחול, פלורסנט קר, בלי חושך שמסתיר",
+        alon_ids: [
+          "01",
+          "04",
+          "05",
+          "06",
+          "08",
+          "09",
+          "10",
+          "16",
+          "18",
+          "22",
+          "28",
+          "29",
+          "31",
+          "35",
+          "41",
+          "44",
+          "47",
+          "51",
+          "52",
+          "58",
+          "59",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65"
+        ],
+        guest_ids: [
+          "G31",
+          "G32",
+          "G33",
+          "G34",
+          "G35"
+        ]
+      },
+      {
+        id: "magnet",
+        number: 8,
+        title: "מגנט אחרון לפני הגירושים",
+        strap: "אלון חייב להצטלם עם זיו בלי להיתפס בחיים.",
+        rule: "קראו את הוראת הצלם. הזיזו את אלון פנימה או החוצה לפני הפלאש.",
+        control: "חצים ימינה ושמאלה או גרירת אלון",
+        intro: "יש ארבע מאות מוזמנים. צלם אחד. תמונה אחת פנויה על המקרר.",
+        outro: "המגנטים פותחו. הזוג ביקש לקבל רק את המעטפות.",
+        bridge: "בתמונה מאחור זוהה יו״ר ועד הבית. הלובי מבקש לדבר.",
+        window_s: 6,
+        accent: "#FF82C8",
+        look: "קיר שימר, רצפת אורות מתחלפת, עדשה מלבנית עם חיתוך חי",
+        alon_ids: [
+          "02",
+          "03",
+          "11",
+          "12",
+          "13",
+          "14",
+          "17",
+          "18",
+          "19",
+          "20",
+          "26",
+          "31",
+          "32",
+          "33",
+          "34",
+          "38",
+          "41",
+          "42",
+          "46",
+          "49",
+          "53",
+          "54",
+          "56",
+          "59",
+          "61",
+          "64"
+        ],
+        guest_ids: [
+          "G36",
+          "G37",
+          "G38",
+          "G39",
+          "G40"
+        ]
+      },
+      {
+        id: "seance",
+        number: 9,
+        title: "סיאנס ועד הבית",
+        strap: "ועד הבית מזמן את אלון. הוראת הקבע חזרה.",
+        rule: "העבירו את הכוס במסלול אל האות המוארת בלי לגעת בשוליים.",
+        control: "עכבר או חצים",
+        intro: "אם יש איתנו כאן ישות בחדר, שתזיז רגע את המאזדה.",
+        outro: "יש חיים אחרי המוות. יש גם ריבית על המעלית.",
+        bridge: "הכוס הצביעה על החדר הזה. תסתכלו מה ירוק כאן.",
+        window_s: 8,
+        accent: "#CFACFF",
+        look: "שולחן ועד ישן במבט על, כוס תה מרוקאית, קבלות, נרות ופליז",
+        alon_ids: [
+          "05",
+          "14",
+          "18",
+          "21",
+          "24",
+          "27",
+          "30",
+          "36",
+          "37",
+          "38",
+          "44",
+          "45",
+          "51",
+          "52",
+          "53",
+          "57",
+          "62",
+          "63"
+        ],
+        guest_ids: [
+          "G41",
+          "G42",
+          "G43",
+          "G44",
+          "G45"
+        ]
+      },
+      {
+        id: "tray",
+        number: 10,
+        title: "פלישת האלונים",
+        strap: "כולם טוענים שהם אלון. אף אחד לא השאיר טיפ.",
+        rule: "כוונו את הפתח במגן אל החץ המואר.",
+        control: "חצים ימינה ושמאלה או בחירת צד בעכבר",
+        intro: "לפי הנתונים שלנו, אחד העותקים הצליח לצאת מהמסך.",
+        outro: "עותק מספר שישים ושבע נמצא בחדר. שיהיה במזל טוב, אלון.",
+        bridge: "המדפסת מבקשת עוגה. הגיע הזמן להכריז על הזוכה.",
+        window_s: 6,
+        accent: "#6CFF61",
+        look: "מגש אמרלד עם ארבעה פתחים, עוגת קומות, ספרינקלים כמו גשם באולפן",
+        alon_ids: [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05",
+          "06",
+          "07",
+          "08",
+          "12",
+          "13",
+          "22",
+          "23",
+          "25",
+          "28",
+          "31",
+          "32",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "45",
+          "48",
+          "49",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65",
+          "66"
+        ],
+        guest_ids: [
+          "G46",
+          "G47",
+          "G48",
+          "G49",
+          "G50"
+        ]
+      }
+    ]
+  };
+
   // src/early.ts
   var free = { unit: 0, sting: "" };
   var exercises = [
@@ -50665,10 +52407,10 @@ void main() {
       answer: 2
     }
   ];
-  var ink4 = "#171527";
+  var ink5 = "#171527";
   var paper3 = "#fff8e9";
   var lime3 = "#dfff38";
-  var coral2 = "#ff7562";
+  var coral3 = "#ff7562";
   var aqua = "#64efe5";
   var atlas;
   function scenery(img) {
@@ -50685,17 +52427,17 @@ void main() {
     if (depth) {
       c2.save();
       c2.translate(0, depth);
-      c2.fillStyle = ink4;
+      c2.fillStyle = ink5;
       c2.fillRect(x + r, y, w - 2 * r, h);
       c2.restore();
       c2.beginPath();
       c2.roundRect(x, y + depth, w, h, r);
-      c2.fillStyle = ink4;
+      c2.fillStyle = ink5;
       c2.fill();
       c2.beginPath();
       c2.roundRect(x, y, w, h, r);
       c2.lineWidth = 4;
-      c2.strokeStyle = ink4;
+      c2.strokeStyle = ink5;
       c2.stroke();
     }
     c2.fillStyle = color2;
@@ -50707,7 +52449,7 @@ void main() {
     c2.fillStyle = color2;
     c2.fill();
   }
-  function text2(c2, s, x, y, size, w, color2 = ink4, b2 = 800) {
+  function text2(c2, s, x, y, size, w, color2 = ink5, b2 = 800) {
     c2.save();
     c2.fillStyle = color2;
     c2.font = b2 + " " + size + "px Rubik,Arial";
@@ -50740,7 +52482,7 @@ void main() {
   }
   function inkStamp(c2, x, y, angle, width, s, good, age) {
     const dye = good ? "#036442" : "#b21c3a";
-    const hit = 1 + 0.37 * (1 - clamp3(age / 0.115)) ** 2;
+    const hit = 1 + 0.37 * (1 - clamp2(age / 0.115)) ** 2;
     turn(c2, x, y, angle, () => {
       c2.scale(hit, hit);
       rect(c2, -width / 2, -36, width, 72, 10, "#fff6df");
@@ -50833,21 +52575,21 @@ void main() {
     c2.restore();
   }
   function phoneScan(c2, age, success) {
-    const f = clamp3((age - 0.58) / 0.55);
+    const f = clamp2((age - 0.58) / 0.55);
     const h = 134 - 38 * f;
     const x = 563 + (success ? 94 : 10) * f, y = 288 - (success ? 94 : 47) * f;
-    const tint = f < 1 ? aqua : success ? lime3 : coral2;
+    const tint = f < 1 ? aqua : success ? lime3 : coral3;
     c2.save();
-    c2.globalAlpha = clamp3((age - 0.58) * 7);
+    c2.globalAlpha = clamp2((age - 0.58) * 7);
     for (const sx of [-1, 1])
       for (const sy of [-1, 1]) {
         const px2 = x + sx * h, py2 = y + sy * h;
-        stroke(c2, ink4, 11, px2 - 35 * sx, py2, px2, py2, px2, py2 - 35 * sy);
+        stroke(c2, ink5, 11, px2 - 35 * sx, py2, px2, py2, px2, py2 - 35 * sy);
         stroke(c2, tint, 6, px2 - 35 * sx, py2, px2, py2, px2, py2 - 35 * sy);
       }
     if (f < 1) rect(c2, x - h, y - h + 2 * h * f, 2 * h, 6, 3, aqua);
     else {
-      rect(c2, x - 145, y + h + 22, 290, 66, 14, ink4, 4);
+      rect(c2, x - 145, y + h + 22, 290, 66, 14, ink5, 4);
       text2(c2, success ? "הזיהוי הצליח" : "נסו עם טביעת אצבע", x, y + h + 56, 33, 270, tint);
     }
     c2.restore();
@@ -50882,22 +52624,22 @@ void main() {
       hd = !!e.shoot?.(c2, t, g.result?.success);
       if (hd) {
         const age = e.reduced ? 2 : Math.max(0, t - pickedAt);
-        const reveal2 = g.result ? clamp3((age - 0.24) / 0.34) : 0;
+        const reveal2 = g.result ? clamp2((age - 0.24) / 0.34) : 0;
         if (!g.result) {
           rect(c2, 0, 0, 1350, 127, 0, "#120d20eb");
           text2(c2, d.prompt, 675, 35, 48, 1300, paper3, 900);
           text2(c2, d.second, 675, 91, 50, 1300, lime3, 900);
-          rect(c2, 0, 124, 1350 * clamp3(1 - t / g.duration), 5, 0, t > 6 ? coral2 : lime3);
+          rect(c2, 0, 124, 1350 * clamp2(1 - t / g.duration), 5, 0, t > 6 ? coral3 : lime3);
         }
         if (reveal2 < 1)
           tiles.forEach((id, j) => {
             const n = j + 1, over = hover === n, hit = pick === n, answer = g.result && d.answer_slot === n;
-            const tint = answer ? lime3 : hit ? coral2 : over ? aqua : paper3;
-            const lift = hit && !e.reduced ? Math.sin(Math.PI * clamp3(age / 0.2)) * 25 : 0;
+            const tint = answer ? lime3 : hit ? coral3 : over ? aqua : paper3;
+            const lift = hit && !e.reduced ? Math.sin(Math.PI * clamp2(age / 0.2)) * 25 : 0;
             const x = 118 + j * 391, y = (over ? 466 : 483) + lift + reveal2 ** 2 * 253;
             rect(c2, x, y, 337, 187, 19, tint, 5);
             photoCard(c2, e, id, x + 6, y + 6, 325, 175, t, over ? 1.23 : 1.04);
-            circle(c2, x + 29, y + 29, 36, ink4);
+            circle(c2, x + 29, y + 29, 36, ink5);
             text2(c2, String(n), x + 29, y + 30, 46, 60, answer || hit ? tint : lime3);
             if (g.result && (answer || hit))
               inkStamp(c2, x + 189, y + 122, hit ? 0.1 : -0.1, 204, answer ? "זהו זה!" : "פספוס", !!answer, age);
@@ -50910,7 +52652,7 @@ void main() {
           });
         if (g.result) {
           const alive2 = g.result.success;
-          const color2 = alive2 ? lime3 : coral2;
+          const color2 = alive2 ? lime3 : coral3;
           const slot = d.answer_slot;
           const headline = [
             "המת ביקש זכות תגובה",
@@ -50923,7 +52665,7 @@ void main() {
             text2(c2, "שידור חי", 129, 70, 38, 147, paper3);
           }
           const y = 753 - 145 * (1 - (1 - reveal2) ** 3);
-          rect(c2, 116, y - 48, 1118, 102, 16, ink4, 5);
+          rect(c2, 116, y - 48, 1118, 102, 16, ink5, 5);
           rect(c2, 932, y - 37, 288, 79, 10, color2);
           text2(c2, (alive2 ? "בול!" : "התשובה") + " • " + slot, 1076, y + 4, 46, 262);
           text2(c2, headline, 632, y + 3, 43, 565, paper3, 900);
@@ -50935,9 +52677,9 @@ void main() {
           }
           stroke(c2, color2, 5, ...points2);
           if (d.unit === 2 && !e.reduced) {
-            const dirt = clamp3((age - 0.72) / 1.14);
+            const dirt = clamp2((age - 0.72) / 1.14);
             for (let j = 0; j < 26 && dirt > 0; j++) {
-              const v = clamp3(dirt * 1.74 - j % 7 * 0.07);
+              const v = clamp2(dirt * 1.74 - j % 7 * 0.07);
               const radius = (6 + j % 8) * Math.sin(v * 2.1);
               const x = (j % 2 ? 64 : 1286) + Math.cos(j * 2.8) * 78;
               const dy = 53 * j % 391 + 225 * v * v;
@@ -50966,7 +52708,7 @@ void main() {
       text2(c2, d.second, 675, 118, 54, 1280, lime3, 900);
       tiles.forEach((id, i) => {
         const n = i + 1, good = g.result && n === d.answer_slot, bad = pick === n && !good;
-        const inkColor = good ? "#75ffb0" : bad ? coral2 : hover === n ? lime3 : paper3;
+        const inkColor = good ? "#75ffb0" : bad ? coral3 : hover === n ? lime3 : paper3;
         const wobble = e.reduced ? 0 : Math.sin(t * 4 + i * 7);
         turn(
           c2,
@@ -50976,9 +52718,9 @@ void main() {
           () => {
             rect(c2, -195, -226, 390, 435, 27, inkColor, 10);
             photoCard(c2, e, id, -184, -215, 368, 413, t, hover === n || good ? 1.21 : 1.11);
-            circle(c2, 0, 184, 57, ink4);
+            circle(c2, 0, 184, 57, ink5);
             circle(c2, 0, 180, 48, inkColor);
-            text2(c2, good ? "✓" : bad ? "×" : String(n), 0, 182, 62, 75, ink4, 900);
+            text2(c2, good ? "✓" : bad ? "×" : String(n), 0, 182, 62, 75, ink5, 900);
           }
         );
       });
@@ -50988,7 +52730,7 @@ void main() {
   function phone(d, e) {
     const target = d.answer === "left" ? "כספת" : "אלבום";
     const g = base(6, [d.portrait, "X02"], () => "דלף לאמא • היעד היה " + target);
-    let start, dx = 0, at = 0, spring = 0, decidedAt = g.duration;
+    let start, dx = 0, at2 = 0, spring = 0, decidedAt = g.duration;
     g.resetInput = () => {
       start = void 0;
       dx = spring = 0;
@@ -51011,7 +52753,7 @@ void main() {
           if (Math.abs(dx) >= 297 && inBox(a2, 0, 0, 1350, 680)) dir = dx < 0 ? "left" : "right";
           else {
             spring = dx;
-            at = t;
+            at2 = t;
             dx = 0;
           }
           start = void 0;
@@ -51031,14 +52773,14 @@ void main() {
       };
     };
     g.demo = (t) => {
-      if (t > 1.4) dx = -360 * clamp3((t - 1.4) / 1.2);
+      if (t > 1.4) dx = -360 * clamp2((t - 1.4) / 1.2);
       if (t > 2.6) g.input(tap("ArrowLeft"), t);
     };
     g.render = (c2, t) => {
       const hd = e.shoot?.(c2, t, g.result?.success, dx);
       if (!hd) plate2(c2, 0);
       rect(c2, 378, 17, 594, 634, 54, "#563852", 12);
-      rect(c2, 388, 23, 574, 621, 49, ink4);
+      rect(c2, 388, 23, 574, 621, 49, ink5);
       rect(c2, 545, 38, 260, 11, 6, "#796c7f");
       const ready = Math.abs(dx) >= 297;
       for (const x of [200, 1150]) {
@@ -51054,39 +52796,39 @@ void main() {
         }
         rect(c2, x - 146, 204, 292, 285, 28, color2, 10);
         if (x < 600) {
-          circle(c2, x, 290, 50, ink4);
+          circle(c2, x, 290, 50, ink5);
           circle(c2, x, 290, 34, color2);
-          rect(c2, x - 69, 289, 138, 92, 15, ink4);
+          rect(c2, x - 69, 289, 138, 92, 15, ink5);
           circle(c2, x, 326, 16, paper3);
           rect(c2, x - 7, 325, 14, 34, 4, paper3);
         } else {
-          rect(c2, x - 82, 237, 164, 139, 8, ink4);
+          rect(c2, x - 82, 237, 164, 139, 8, ink5);
           rect(c2, x - 73, 244, 146, 112, 6, paper3);
           photoCard(c2, e, "X02", x - 69, 251, 138, 99, t, 1.22);
         }
         text2(c2, caption, x + (left ? 25 : -25), 435, 55, 201);
         text2(c2, left ? "←" : "→", x + (left ? -104 : 104), 435, 53, 52);
       }
-      const slip = g.result ? e.reduced ? 1 : clamp3((t - decidedAt) / 0.19) : 0;
+      const slip = g.result ? e.reduced ? 1 : clamp2((t - decidedAt) / 0.19) : 0;
       const routed = dx < 0 ? "כספת" : "אלבום";
       if (!g.result && dx) {
         const x = 675 - Math.sign(dx) * 97;
-        const progress = clamp3(Math.abs(dx) / 297);
+        const progress2 = clamp2(Math.abs(dx) / 297);
         const tint = ready ? lime3 : dx < 0 ? "#b3b5ff" : "#ff9ccc";
         turn(c2, x, 300, 0, () => {
-          c2.scale(0.65 + 0.35 * progress, 0.65 + 0.35 * progress);
+          c2.scale(0.65 + 0.35 * progress2, 0.65 + 0.35 * progress2);
           if (dx < 0) {
             const y = -70 + (ready ? 38 : 0);
             circle(c2, 0, y, 70, tint);
-            circle(c2, 0, y, 47, ink4);
+            circle(c2, 0, y, 47, ink5);
             rect(c2, -88, -31, 176, 113, 20, tint);
-            circle(c2, 0, 12, 18, ink4);
-            rect(c2, -7, 12, 14, 44, 6, ink4);
+            circle(c2, 0, 12, 18, ink5);
+            rect(c2, -7, 12, 14, 44, 6, ink5);
           } else {
             for (const direction of [-1, 1])
               turn(c2, 0, 0, direction * 0.16, () => {
                 rect(c2, -94, -82, 188, 166, 8, tint, 5);
-                rect(c2, -81, -70, 162, 120, 4, ink4);
+                rect(c2, -81, -70, 162, 120, 4, ink5);
                 circle(c2, 44, -39, 17, paper3);
                 stroke(c2, tint, 11, -66, 31, -29, -17, 8, 25, 33, 2, 68, 31);
               });
@@ -51096,16 +52838,16 @@ void main() {
       }
       if (g.result) {
         const landed = g.result.success;
-        const tint = landed ? lime3 : coral2;
+        const tint = landed ? lime3 : coral3;
         const title = landed ? "נשמר ב" + target : "דלף לאמא!";
         const sub = landed ? target === "כספת" ? "גם אמא לא תפתח" : "תויגתם עם 38 דודים" : "נראה על ידי 86 קרובים";
         text2(c2, title, 675, 270, 66, 517, tint, 900);
         text2(c2, sub, 675, 352, 41, 509, paper3);
         rect(c2, 464, 417, 422, 13, 6, "#483e59");
-        rect(c2, 464, 417, 422 * clamp3(Math.abs(dx) / 297), 13, 6, tint);
+        rect(c2, 464, 417, 422 * clamp2(Math.abs(dx) / 297), 13, 6, tint);
         text2(c2, landed ? "✓" : "✓✓", 675, 490, 61, 155, landed ? lime3 : aqua);
       }
-      const drag = dx + (e.reduced ? 0 : spring * Math.exp(-15 * (t - at)) * Math.cos(19 * (t - at)));
+      const drag = dx + (e.reduced ? 0 : spring * Math.exp(-15 * (t - at2)) * Math.cos(19 * (t - at2)));
       turn(
         c2,
         675 + drag + (dx === 0 ? 472 : Math.sign(dx) * 92) * slip,
@@ -51117,7 +52859,7 @@ void main() {
           rect(c2, -215, -232, 430, 332, 6, "#ffcce2");
           portrait2(c2, e, d.portrait, 0, -226, 320);
           turn(c2, 0, 107, -0.08, () => {
-            rect(c2, -132, -40, 264, 82, 8, ink4, 4);
+            rect(c2, -132, -40, 264, 82, 8, ink5, 4);
             text2(c2, d.stamp, 0, 2, 54, 244, "#ff9ccc");
           });
           const words = d.label.split(" "), mid = d.label.length > 23 ? Math.ceil(words.length / 2) : words.length;
@@ -51126,12 +52868,12 @@ void main() {
           if (start !== void 0 || g.result) {
             const color2 = d.answer === "left" ? "#8f90fa" : "#ec72a7";
             rect(c2, -211, -249, 422, 14, 6, "#ded6d8");
-            rect(c2, -211, -249, 422 * clamp3(Math.abs(dx) / 297), 14, 6, ready ? "#1da765" : color2);
+            rect(c2, -211, -249, 422 * clamp2(Math.abs(dx) / 297), 14, 6, ready ? "#1da765" : color2);
           }
         }
       );
       if (!g.result && start !== void 0) {
-        rect(c2, 468, 595, 414, 66, 16, ink4);
+        rect(c2, 468, 595, 414, 66, 16, ink5);
         text2(
           c2,
           ready ? "שחררו עכשיו" : dx ? "עוד קצת..." : "החליקו לצד",
@@ -51142,7 +52884,7 @@ void main() {
           ready ? lime3 : paper3
         );
       } else if (!g.result && !e.reduced)
-        turn(c2, 1004, 752 - 149 * clamp3(t / 6), -0.68, () => {
+        turn(c2, 1004, 752 - 149 * clamp2(t / 6), -0.68, () => {
           rect(c2, -55, -125, 110, 340, 54, "#db926e", 7);
           rect(c2, -51, -120, 93, 318, 47, "#f6ba96");
           rect(c2, -41, -103, 73, 84, 34, "#bd415e");
@@ -51180,7 +52922,7 @@ void main() {
       rect(c2, -32, -78, 9, 105, 4, "#ffffffaa");
       circle(c2, 10, 5, 8, "#dbffff");
     } else if (k === 2) {
-      circle(c2, 65, 0, 36, ink4);
+      circle(c2, 65, 0, 36, ink5);
       circle(c2, 65, 0, 29, paper3);
       circle(c2, 65, 0, 17, "#b6894d");
       rect(c2, -71, -45, 142, 108, 40, paper3, 5);
@@ -51208,29 +52950,29 @@ void main() {
     const tosses = [];
     function serve(c2, t) {
       if (e.reduced) return;
-      for (const { k, at, right } of tosses) {
-        const f = clamp3((t - at) / 0.53);
+      for (const { k, at: at2, right } of tosses) {
+        const f = clamp2((t - at2) / 0.53);
         if (f >= 1) continue;
         const x = 195 + (k - 1) * 320;
         const lift = 4 * f * (1 - f);
         const y = 571 - 339 * f - 173 * lift;
         const dest = right ? 675 : x < 675 ? 45 : 1305;
-        const size = (right ? 1 - 0.79 * f : 1 + 0.35 * f) * clamp3((1 - f) * 6);
+        const size = (right ? 1 - 0.79 * f : 1 + 0.35 * f) * clamp2((1 - f) * 6);
         turn(c2, x + (dest - x) * f, y, right ? 0.23 * Math.sin(6 * f) : f * (dest > 675 ? 5 : -5), () => {
           c2.scale(size, size);
           dish(c2, k - 1);
         });
         if (!right) {
-          const spill = ["#ffc14a", "#72ceff", "#904820", "#ab6137"][k - 1];
+          const spill2 = ["#ffc14a", "#72ceff", "#904820", "#ab6137"][k - 1];
           for (let j = 0; j < 14; j++) {
-            const dt = clamp3(f * 1.35 - j * 0.018);
+            const dt = clamp2(f * 1.35 - j * 0.018);
             const r = (4 + j % 7) * Math.sin(dt * Math.PI);
             circle(
               c2,
               x + (dest - x) * f + Math.cos(j * 53) * 240 * dt,
               y + Math.sin(j * 32) * 160 * dt + 165 * dt * dt,
               r,
-              spill
+              spill2
             );
           }
         }
@@ -51259,7 +53001,7 @@ void main() {
         e.fx("shiva_act");
         g.result = {
           success: served,
-          q: served ? clamp3(speed(t - 3, 0.35 * seq.length + 0.35, 6) - mistakes * 0.65) : 0,
+          q: served ? clamp2(speed(t - 3, 0.35 * seq.length + 0.35, 6) - mistakes * 0.65) : 0,
           detail: !served ? "ההזמנה חזרה למטבח" : mistakes ? "טעות אחת • הדודה אכלה את הראיות" : "הוגשו כל המנות"
         };
       }
@@ -51280,7 +53022,7 @@ void main() {
       const litIndex = seq[active3(t)] || (pulse > 0 && t - pulse < 0.3 ? sent.at(-1) : 0) || 0;
       if (e.shoot?.(c2, t, g.result?.success, litIndex - 1)) {
         if (d.unit === 1 && g.result) {
-          rect(c2, 195, 587, 960, 74, 20, ink4);
+          rect(c2, 195, 587, 960, 74, 20, ink5);
           text2(c2, "השבעה הופסקה בגלל בורקס מעופף", 675, 626, 47, 922, lime3, 900);
           serve(c2, t);
           return;
@@ -51294,7 +53036,7 @@ void main() {
           47,
           43,
           346,
-          t - buzzer < 0.8 ? coral2 : lime3
+          t - buzzer < 0.8 ? coral3 : lime3
         );
         foods.forEach((f, i) => {
           const x = 195 + 320 * i, lit = litIndex === i + 1;
@@ -51303,7 +53045,7 @@ void main() {
           if (lit) text2(c2, "▼", x, 491, 55, 90, lime3);
         });
         serve(c2, t);
-        rect(c2, 469, 97, 412, 49, 13, ink4);
+        rect(c2, 469, 97, 412, 49, 13, ink5);
         seq.forEach(
           (k, j) => text2(
             c2,
@@ -51312,14 +53054,14 @@ void main() {
             122,
             38,
             73,
-            sent[j] && sent[j] !== k ? coral2 : lime3
+            sent[j] && sent[j] !== k ? coral3 : lime3
           )
         );
         return;
       }
       plate2(c2, 1);
       turn(c2, 195, 171, -0.08, () => {
-        rect(c2, -125, -134, 250, 260, 6, ink4, 7);
+        rect(c2, -125, -134, 250, 260, 6, ink5, 7);
         rect(c2, -115, -124, 230, 243, 3, paper3);
         photoCard(c2, e, "G36", -108, -117, 216, 162, t, 1.16);
         text2(c2, file ? "הדמיה • דלף" : "הדמיה", 0, 64, 25, 196);
@@ -51343,13 +53085,13 @@ void main() {
         turn(c2, 195 + 320 * i, y, 0, () => {
           rect(c2, -146, -131, 292, 291, 33, lit ? "#ffbf26" : "#f4d7a6", 10);
           if (lit) {
-            rect(c2, -138, -124, 276, 275, 28, ink4);
+            rect(c2, -138, -124, 276, 275, 28, ink5);
             rect(c2, -129, -114, 258, 254, 24, lime3);
           }
           dish(c2, i);
           text2(c2, i + 1 + "  " + f, 0, 114, 40, 244);
           if (lit) {
-            circle(c2, -98, -105, 38, ink4);
+            circle(c2, -98, -105, 38, ink5);
             text2(c2, String(i + 1), -98, -103, 53, 70, lime3);
           }
         });
@@ -51376,7 +53118,7 @@ void main() {
   }
   function alignment(dx, pressed2) {
     const d = Math.abs(dx);
-    return { success: pressed2 && d <= 0.145, q: clamp3(1 - Math.max(0, d - 0.03) / 0.115) };
+    return { success: pressed2 && d <= 0.145, q: clamp2(1 - Math.max(0, d - 0.03) / 0.115) };
   }
   function passport(c2, img, id, x, y, h, dx, markers = false) {
     const [lo, hi] = cuts[id] || cuts["04"], w = 0.75 * h;
@@ -51393,10 +53135,10 @@ void main() {
       c2.restore();
     }
     if (markers) {
-      const color2 = Math.abs(dx) <= 0.145 ? lime3 : coral2;
+      const color2 = Math.abs(dx) <= 0.145 ? lime3 : coral3;
       for (const f of [lo, hi]) {
         const u = y + Math.round(h * f);
-        rect(c2, x - w * 0.87, u - 2, w * 1.74, 4, 1, ink4);
+        rect(c2, x - w * 0.87, u - 2, w * 1.74, 4, 1, ink5);
         for (const z of [x - 0.145 * w, x + 0.145 * w]) rect(c2, z - 5, u - 18, 10, 36, 2, paper3, 3);
       }
       rect(c2, x + w * dx - 8, y + lo * h - 8, 16, 16, 6, color2, 3);
@@ -51451,7 +53193,7 @@ void main() {
     g.render = (c2, t) => {
       const dx = Number(g.result?.extra?.dx ?? offset(index, d.period_s, t)), ok = Math.abs(dx) <= 0.145;
       const age = e.reduced ? 1 : Math.max(0, t - stoppedAt);
-      const tint = g.result ? g.result.success ? lime3 : coral2 : ok ? lime3 : coral2;
+      const tint = g.result ? g.result.success ? lime3 : coral3 : ok ? lime3 : coral3;
       if (e.shoot?.(c2, t, g.result?.success, dx)) {
         const shift = dx * 339;
         const [upper, lower] = cuts[p] || cuts["04"];
@@ -51472,7 +53214,7 @@ void main() {
           rect(c2, 381, scan, 586, 9, 0, "#6afff624");
           rect(c2, 381, scan, 586, 2, 0, "#78ffeea6");
         }
-        const snap = g.result ? clamp3(age * 5.6) : 0;
+        const snap = g.result ? clamp2(age * 5.6) : 0;
         for (const side of [-1, 1]) {
           const edge2 = 675 + shift + side * (159 + snap * 146);
           forceps(c2, edge2, y + snap * 90, side, snap);
@@ -51486,7 +53228,7 @@ void main() {
         text2(c2, "▼", mark2, 541, 36, 46, tint);
         const command = g.result ? g.result.success ? "עבר ביקורת" : "נדחה" : ok ? "עכשיו!" : "לעצור באמצע";
         rect(c2, 515, 445, 320, 66, 17, tint, 6);
-        text2(c2, command, 675, 478, 42, 290, ink4, 900);
+        text2(c2, command, 675, 478, 42, 290, ink5, 900);
         c2.restore();
         if (g.result) {
           const caption = g.result.success ? "האף נחת בשלום" : d.unit === 1 ? "נחת באוזן" : d.unit === 5 ? "האף במכס" : "נשלח לאיסטנבול";
@@ -51516,7 +53258,7 @@ void main() {
           g.result.success,
           age
         );
-      rect(c2, 922, 477, 299, 94, 18, ok ? lime3 : ink4, 7);
+      rect(c2, 922, 477, 299, 94, 18, ok ? lime3 : ink5, 7);
       text2(
         c2,
         g.result ? g.result.success ? "✓ הוחתם" : "× נדחה" : ok ? "עכשיו!" : "לעצור במרכז",
@@ -51524,18 +53266,18 @@ void main() {
         524,
         40,
         275,
-        ok ? ink4 : paper3
+        ok ? ink5 : paper3
       );
     };
     return g;
   }
   function airtime(a2, b2) {
-    const grade2 = clamp3(0.55 * a2 + 0.45 * (1 - b2));
-    return { success: grade2 >= 0.72 && a2 >= 0.6, q: clamp3((grade2 - 0.72) / 0.25) };
+    const grade2 = clamp2(0.55 * a2 + 0.45 * (1 - b2));
+    return { success: grade2 >= 0.72 && a2 >= 0.6, q: clamp2((grade2 - 0.72) / 0.25) };
   }
   function gavel(c2, age, reduced) {
-    const hit = reduced ? 1 : clamp3(age / 0.135);
-    const pop = reduced ? 0 : Math.sin(Math.PI * clamp3((age - 0.12) / 0.29));
+    const hit = reduced ? 1 : clamp2(age / 0.135);
+    const pop = reduced ? 0 : Math.sin(Math.PI * clamp2((age - 0.12) / 0.29));
     turn(c2, 1238, 460, -1.15 * (1 - hit * hit) - 0.14 * pop, () => {
       rect(c2, -119, -22, 224, 29, 13, "#77372d", 4);
       rect(c2, -102, -20, 172, 6, 3, "#e49247");
@@ -51561,7 +53303,7 @@ void main() {
   }
   function micPanel(c2, t, ends, held, coverage, stop, near, reduced, finished) {
     const error2 = stop && held;
-    const color2 = finished !== void 0 ? finished ? lime3 : coral2 : stop ? coral2 : near ? "#ffcd56" : lime3;
+    const color2 = finished !== void 0 ? finished ? lime3 : coral3 : stop ? coral3 : near ? "#ffcd56" : lime3;
     const command = finished !== void 0 ? finished ? "עבר בקריאה!" : "הדיון ננעל" : stop ? held ? "שחררו מיד!" : "שקט בבקשה" : near ? held ? "תכף לשחרר" : "החזיקו עד האדום" : held ? "אתם באוויר" : "החזיקו רווח";
     rect(c2, 0, 526, 1350, 154, 0, "#101126f7");
     rect(c2, 0, 526, 1350, 5, 0, color2);
@@ -51569,15 +53311,15 @@ void main() {
     circle(c2, 92, 610, 59, "#5a5168");
     circle(c2, 92, held ? 608 : 593, 56, held ? color2 : paper3);
     turn(c2, 92, held ? 607 : 592, 0, () => {
-      rect(c2, -14, -35, 28, 46, 14, ink4);
+      rect(c2, -14, -35, 28, 46, 14, ink5);
       for (let j = 0; j < 3; j++) rect(c2, -7, -26 + 8 * j, 14, 3, 1, held ? color2 : paper3);
       c2.beginPath();
       c2.arc(0, -6, 23, 0, Math.PI);
-      c2.strokeStyle = ink4;
+      c2.strokeStyle = ink5;
       c2.lineWidth = 6;
       c2.stroke();
-      stroke(c2, ink4, 6, 0, 19, 0, 34);
-      stroke(c2, ink4, 6, -14, 34, 14, 34);
+      stroke(c2, ink5, 6, 0, 19, 0, 34);
+      stroke(c2, ink5, 6, -14, 34, 14, 34);
       if (stop) stroke(c2, "#b32024", 8, -32, -32, 32, 32);
     });
     text2(c2, command, 329, 582, 48, 323, color2, 900);
@@ -51590,7 +53332,7 @@ void main() {
         11,
         21,
         2,
-        j >= level ? "#5f596e" : error2 || j > 16 ? coral2 : j > 13 ? "#ffd25d" : aqua
+        j >= level ? "#5f596e" : error2 || j > 16 ? coral3 : j > 13 ? "#ffd25d" : aqua
       );
     const x = 525, y = 551, w = 788, rate = 458;
     c2.save();
@@ -51602,11 +53344,11 @@ void main() {
     for (const start of ends) {
       const edge2 = x + (start - t) * rate;
       rect(c2, edge2 - 0.55 * rate, y, 0.55 * rate, 60, 0, "#ffd370");
-      rect(c2, edge2, y, 0.85 * rate, 60, 0, coral2);
+      rect(c2, edge2, y, 0.85 * rate, 60, 0, coral3);
       for (let k = 0; k < 8; k++)
         stroke(c2, "#ad214957", 9, edge2 + 8 + k * 44, y + 53, edge2 + 33 + k * 44, y + 6);
       const left = Math.max(x, edge2), right = Math.min(x + w, edge2 + 0.85 * rate);
-      if (right - left > 129) text2(c2, "לשחרר", (left + right) / 2, 582, 37, right - left - 20, ink4, 900);
+      if (right - left > 129) text2(c2, "לשחרר", (left + right) / 2, 582, 37, right - left - 20, ink5, 900);
     }
     c2.restore();
     rect(c2, x - 8, 543, 14, 74, 4, paper3, 3);
@@ -51616,7 +53358,7 @@ void main() {
       rect(c2, x2, 636, 138 * v, 14, 6, tint);
       text2(c2, label2 + " " + Math.round(100 * v) + "%", x2 + 224, 643, 30, 154, tint);
     };
-    meter2(659, "חריגה", coverage.b, coral2);
+    meter2(659, "חריגה", coverage.b, coral3);
     meter2(1004, "שידור", coverage.a, aqua);
   }
   function parliament(d, e) {
@@ -51644,7 +53386,7 @@ void main() {
         const tick3 = (i + 0.5) / words.length * 8;
         return !closed(tick3) && periods.some(([a2, b2]) => tick3 >= a2 && tick3 < b2);
       });
-      return { a: clamp3((held - bad) / (8 - duration)), b: clamp3(bad / duration), heard: heard.join(" ") };
+      return { a: clamp2((held - bad) / (8 - duration)), b: clamp2(bad / duration), heard: heard.join(" ") };
     }
     g.resetInput = release;
     g.input = (a2, t) => {
@@ -51675,7 +53417,7 @@ void main() {
       else if (closed(t)) release(t);
     };
     g.render = (c2, t) => {
-      const stop = closed(t), near = ends.some((v) => t < v && v - t <= 0.55), color2 = stop ? coral2 : near ? "#ffcc41" : lime3;
+      const stop = closed(t), near = ends.some((v) => t < v && v - t <= 0.55), color2 = stop ? coral3 : near ? "#ffcc41" : lime3;
       const pushing = down >= 0;
       const veto = ends.find((v) => v <= t && t < v + 0.85);
       if (e.shoot?.(c2, t, g.result?.success, Number(pushing), Number(stop))) {
@@ -51683,14 +53425,14 @@ void main() {
         const elapsed = veto === void 0 ? 0 : t - veto;
         rect(c2, 0, 0, 1350, 82, 0, "#100e22ef");
         const tag = g.result ? "ננעל" : stop ? "בהשתקה" : pushing ? "בשידור" : "בהמתנה";
-        rect(c2, 19, 14, 181, 54, 10, error2 || stop ? coral2 : pushing ? lime3 : paper3);
-        circle(c2, 38, 41, 8, ink4);
+        rect(c2, 19, 14, 181, 54, 10, error2 || stop ? coral3 : pushing ? lime3 : paper3);
+        circle(c2, 38, 41, 8, ink5);
         text2(c2, tag, 124, 42, 32, 128);
         text2(c2, d.speech, 769, 42, 43, 1062, paper3);
         if (!g.result) {
           c2.save();
           c2.beginPath();
-          c2.rect(1300 - 1062 * clamp3(t / 8), 0, 1062 * clamp3(t / 8), 84);
+          c2.rect(1300 - 1062 * clamp2(t / 8), 0, 1062 * clamp2(t / 8), 84);
           c2.clip();
           text2(c2, d.speech, 769, 42, 43, 1062, pushing ? color2 : "#aba2c3");
           c2.restore();
@@ -51702,18 +53444,18 @@ void main() {
           }
           const order = ends.indexOf(veto);
           const warning = ["קריאה ראשונה!", "קריאה שנייה!", "נא לצאת!"][order] || "שקט!";
-          const message = error2 ? warning : order === 2 ? "סוף סוף שקט" : "המיקרופון סגור";
-          inkStamp(c2, 222, 430, -0.098, 360, message, !error2, e.reduced ? 1 : elapsed);
+          const message2 = error2 ? warning : order === 2 ? "סוף סוף שקט" : "המיקרופון סגור";
+          inkStamp(c2, 222, 430, -0.098, 360, message2, !error2, e.reduced ? 1 : elapsed);
         }
         micPanel(c2, t, ends, pushing, stats(Math.min(t, 8)), stop, near, e.reduced, g.result?.success);
         return;
       }
       plate2(c2, 3);
       turn(c2, 245, 264, e.reduced ? 0 : Math.sin(t * (pushing ? 18 : 3)) * (pushing ? 0.049 : 0.015), () => {
-        rect(c2, -199, -217, 398, 437, 27, stop ? coral2 : lime3, 7);
+        rect(c2, -199, -217, 398, 437, 27, stop ? coral3 : lime3, 7);
         photoCard(c2, e, speaker, -189, -207, 378, 414, pushing ? t * 2 : t, pushing ? 1.26 : 1.1);
         if (stop) {
-          rect(c2, -191, -44, 382, 89, 7, coral2, 5);
+          rect(c2, -191, -44, 382, 89, 7, coral3, 5);
           text2(c2, "סגרו לי את המיקרופון!", 0, 1, 39, 360);
         }
       });
@@ -51755,7 +53497,7 @@ void main() {
   function grade(c2, chosen, answer, age, compact, success, unit3) {
     const mx = compact ? 987 : 1215;
     const y = 297 + (answer - 1) * 123;
-    const q2 = clamp3(age / 0.23);
+    const q2 = clamp2(age / 0.23);
     c2.save();
     c2.translate(mx, y);
     c2.rotate(-0.18);
@@ -51768,14 +53510,14 @@ void main() {
     c2.restore();
     if (chosen && chosen !== answer) {
       const y0 = 297 + (chosen - 1) * 123;
-      const cross = clamp3(age / 0.09);
+      const cross = clamp2(age / 0.09);
       for (const k of [-1, 1])
         stroke(c2, "#e11b3f", 10, mx - 43, y0 + k * 37, mx - 43 + 86 * cross, y0 + k * (37 - 74 * cross));
     }
     if (q2 < 1) pencil(c2, mx + Math.cos(q2 * 6.67) * 55, y + Math.sin(q2 * 6.67) * 44, -1 + 0.21 * q2);
     const verdict = success ? unit3 === 1 ? "פטור מארוחת שישי" : unit3 === 5 ? "הכסף הוחזר" : "נחסמת בהצלחה" : unit3 === 1 ? "תביאו כיסאות" : unit3 === 5 ? "חויבת פעמיים" : "נשלח למשפחה";
-    const message = !chosen ? "נגמר הזמן" : success ? "אמא גאה בך!" : "אמא מקלידה...";
-    text2(c2, message, compact ? 853 : 968, 92, 43, compact ? 341 : 464, compact ? paper3 : "#1c3668");
+    const message2 = !chosen ? "נגמר הזמן" : success ? "אמא גאה בך!" : "אמא מקלידה...";
+    text2(c2, message2, compact ? 853 : 968, 92, 43, compact ? 341 : 464, compact ? paper3 : "#1c3668");
     if (age > 0.1) inkStamp(c2, compact ? 475 : 510, 93, -0.06, 327, verdict, success, age - 0.1);
   }
   var pupils = ["60", "28", "46", "09", "37", "26", "64", "48", "23", "33"];
@@ -51826,12 +53568,12 @@ void main() {
           const good = g.result && d.answer === n;
           const focus = hover === n && !g.result;
           const shade = good ? "#b7ef9c" : pick === n ? "#ffac97" : focus ? "#ffe16a" : paper3;
-          const bounce = pick === n ? 4 * Math.sin(Math.PI * clamp3(age / 0.153)) : 0;
+          const bounce = pick === n ? 4 * Math.sin(Math.PI * clamp2(age / 0.153)) : 0;
           turn(c2, 295, y + bounce, 0, () => {
             rect(c2, 0, 0, 758, 102, 15, shade, 5);
             rect(c2, 634, 1, 3, 100, 1, "#1828534a");
             text2(c2, s, 318, 54, 44, 588, "#17294e");
-            circle(c2, 692, 50, 35, ink4);
+            circle(c2, 692, 50, 35, ink5);
             text2(c2, String(n), 692, 50, 42, 54, paper3);
             if (focus) stroke(c2, "#ce3455", 5, 74, 84, 488, 81, 568, 86);
           });
@@ -51846,7 +53588,7 @@ void main() {
       rect(c2, 255, 23, 3, 613, 0, "#ff9ba1");
       for (let y = 59; y < 640; y += 57) circle(c2, 56, y, 10, "#5b61a0");
       turn(c2, 159, 321, -0.13, () => {
-        rect(c2, -109, -147, 218, 294, 12, ink4, 7);
+        rect(c2, -109, -147, 218, 294, 12, ink5, 7);
         rect(c2, -98, -135, 196, 228, 4, "#acbeff");
         portrait2(c2, e, photo, 0, -133, 223);
         text2(c2, index === 9 ? "קבוצת הכיתה" : "עד מדינה", 0, 117, 27, 191, paper3);
@@ -51867,7 +53609,7 @@ void main() {
           5
         );
         text2(c2, s, 758, y + 54, 47, 804);
-        circle(c2, 1215, y + 52, 35, ink4);
+        circle(c2, 1215, y + 52, 35, ink5);
         text2(c2, String(n), 1215, y + 52, 44, 56, paper3);
       });
       if (g.result) grade(c2, pick, d.answer, age, false, g.result.success, d.unit);
@@ -52154,7 +53896,7 @@ void main() {
       $(".lens").append(video);
     }
     mixer.music("title");
-    mixer.warm(broadcast_default[0][8], "story1");
+    mixer.warm(broadcast_default[0][8], "story1", "line1", "zreply1");
     const length2 = speak("premiere") + 0.25;
     goTime((t) => {
       if (t >= length2) {
@@ -52184,13 +53926,13 @@ void main() {
         location.innerHTML = "<b>חדר הבקרה</b>הוראות מהבמאי";
       }
       while (fired < events.length && events[fired][0] <= t) {
-        const [at, id] = events[fired++];
-        if (t - at < 0.85) mixer.fx(id);
+        const [at2, id] = events[fired++];
+        if (t - at2 < 0.85) mixer.fx(id);
       }
       const line3 = opening_default.find((d) => t >= d.start - 0.15 && t < d.end + 0.2);
       const words = t > 5.7 && t < 7.73 ? "6,666 ₪" : line3?.text || (!ready ? fallback[cut2] : "");
       if (sub.textContent !== words) sub.textContent = words;
-      $(".take").style.transform = "scaleX(" + clamp3(t / length2) + ")";
+      $(".take").style.transform = "scaleX(" + clamp2(t / length2) + ")";
     });
   }
   function rehearsalMenu() {
@@ -52312,16 +54054,18 @@ void main() {
     const shot = $("#movie").getContext("2d", { alpha: false });
     const tutor = $("#lesson").getContext("2d");
     const titleCard = $("#feature");
-    const subtitle = $("#sub");
+    const subtitle2 = $("#sub");
     const buttonBar = $("#controls");
     const zTime = cueDuration(title) + 0.24;
     const guestTime = zTime + cueDuration(monologue) + 0.16;
     const readTime = guestTime + Math.max(cueDuration(reply) + 0.28, 2.55);
     let ready = false, lastPaint = -10;
-    if (!opts.reduced)
-      void stageSet(n, -1).then(() => {
-        ready = true;
-      });
+    function mountChapter() {
+      if (!opts.reduced)
+        void stageSet(n, -1).then(() => {
+          ready = true;
+        });
+    }
     const extraVoices = n === 1 ? ["zfirst"] : n === 6 ? ["zmid"] : n === 10 ? ["zbig", "zend"] : [];
     mixer.warm(title, monologue, ...broadcast_default[n - 1], "cutaway" + n, ...extraVoices);
     function paint(t) {
@@ -52338,8 +54082,18 @@ void main() {
     }
     mixer.music(s.id + "_loop");
     const onsets = [0, zTime, guestTime, readTime];
-    let start = resume ? 0 : coldOpen ? Math.max(2.25, cueDuration(coldOpen)) : 2.25;
-    if (!resume && coldOpen) mixer.voice(coldOpen);
+    let insert = resume ? void 0 : dispatchCall(titleCard, n, mixer, opts.reduced);
+    let start = 0;
+    function finishInsert(skip) {
+      insert?.close();
+      insert = void 0;
+      mountChapter();
+      if (skip) return;
+      mixer.music(s.id + "_loop");
+      if (coldOpen) mixer.voice(coldOpen);
+      start = clock() - since + (coldOpen ? Math.max(2.25, cueDuration(coldOpen)) : 2.25);
+    }
+    if (resume) mountChapter();
     let demoCue = 0;
     let cue = -1, briefing = false, tookOff = 0;
     function brief(t) {
@@ -52349,18 +54103,23 @@ void main() {
       $(".briefing").hidden = false;
       showInstructions = void 0;
       accept = "start";
-      subtitle.textContent = "";
+      subtitle2.textContent = "";
       buttonBar.innerHTML = prime("start", "התחל משחק", "play") + (state.practice ? btn("rehearse", "כל הפרקים", "small") : '<small class="noTimer">הזמן מתחיל רק בלחיצה</small>');
       mixer.fx("stamp_ok");
     }
     showInstructions = () => {
       if (sceneName !== "handoff" || briefing) return;
+      if (insert) finishInsert(true);
       mixer.stop();
       mixer.music(s.id + "_loop");
       brief(clock() - since);
     };
     frame = (t) => {
       if (paused || !overlay.hidden) return;
+      if (insert) {
+        if (!insert.tick(t)) return;
+        finishInsert(false);
+      }
       const sec = briefing ? t - start : Math.min(t - start, onsets[cue + 1]);
       paint(Math.max(0, sec));
       if (!briefing && (resume || sec >= readTime)) brief(t);
@@ -52383,7 +54142,7 @@ void main() {
         cue = part;
         start = clock() - since - sec;
         titleCard.className = "feature onFilm";
-        subtitle.dataset.speaker = ["", "זיו", ""][part];
+        subtitle2.dataset.speaker = ["", "זיו", ""][part];
         speak([title, monologue, reply][part]);
         if (part === 0)
           mixer.fx(
@@ -52431,7 +54190,7 @@ void main() {
   function meter(t) {
     const elapsed = elapsedInChapter + t;
     $("#clock").textContent = pad(Math.floor(elapsed / 60)) + ":" + pad(Math.floor(elapsed) % 60);
-    $("#life i").style.transform = "scaleX(" + clamp3((active2 + clamp3(t / game.duration)) / chapter.length) + ")";
+    $("#life i").style.transform = "scaleX(" + clamp2((active2 + clamp2(t / game.duration)) / chapter.length) + ")";
     canvas.classList.toggle("hurry", game.duration - t < 1.55 && !game.result);
   }
   function launch() {
@@ -52573,16 +54332,16 @@ void main() {
     if (s.number === 10 && active2 === 1) state.reveal = 1;
     save();
     const punch = beats_default[s.number - 1].items[selected(s.number, active2)].sting;
-    const track = broadcast_default[s.number - 1];
-    if (!stinger) airQueue(now, track[1 + active2 * 2]);
+    const track2 = broadcast_default[s.number - 1];
+    if (!stinger) airQueue(now, track2[1 + active2 * 2]);
     const last = history().length === actionsPerChapter;
-    const progress = $("#rail .current");
-    progress.classList.toggle("miss", !r.success);
-    progress.querySelector("span").textContent = r.success ? "בול!" : "פספוס";
+    const progress2 = $("#rail .current");
+    progress2.classList.toggle("miss", !r.success);
+    progress2.querySelector("span").textContent = r.success ? "בול!" : "פספוס";
     if (!opts.reduced)
-      progress.animate([{ transform: "scale(1.12)" }, { transform: "scale(1)" }], { duration: 350 });
+      progress2.animate([{ transform: "scale(1.12)" }, { transform: "scale(1)" }], { duration: 350 });
     if (!(s.number === 3 && active2 === 0) && !(s.number === 5 && active2 === 0 && secondShout))
-      airQueue(now, track[2 + active2 * 2]);
+      airQueue(now, track2[2 + active2 * 2]);
     mixer.fx(
       active2 === 1 ? s.id + (r.success ? "_hit" : "_miss") : r.success ? "t_hit" : active2 === 0 ? "t_goat" : "t_miss"
     );
@@ -52605,7 +54364,7 @@ void main() {
       }
       if (!foley && s.number === 3 && active2 === 0 && elapsed > 0.45) {
         foley = true;
-        airQueue(now + 0.45, track[2]);
+        airQueue(now + 0.45, track2[2]);
       }
       airQueue(now + elapsed);
       const animating = elapsed < duration || outgoing && (archiveUntil > now + elapsed || queued.length > 0);
@@ -52778,9 +54537,14 @@ void main() {
         ready = !!shoot(c2, 8, void 0, 3, 8);
       });
     }
-    mixer.warm(line3);
+    mixer.warm(line3, "file" + n, n === 7 ? "water" : n === 10 ? "ambulance" : "");
     if (!state.practice && n < chapterCount)
-      mixer.warm(...broadcast_default[n].slice(8, 9).filter(Boolean), "story" + (n + 1));
+      mixer.warm(
+        ...broadcast_default[n].slice(8, 9).filter(Boolean),
+        "story" + (n + 1),
+        "line" + (n + 1),
+        "zreply" + (n + 1)
+      );
     const vo = n === 1 ? "zfirst" : n === 6 ? "zmid" : "";
     if (vo) speak(vo);
     else if (broadcast_default[n - 1][7]) speak(broadcast_default[n - 1][7]);
@@ -52788,6 +54552,8 @@ void main() {
     const response = broadcast_default[n - 1][11];
     let answered = false;
     const hold2 = 5.95;
+    let showEvidence;
+    let insertAt = 0, bridgeAt = 0;
     let screening = false, effect = false, length2 = 0;
     frame = (t) => {
       if (t < hold2) {
@@ -52799,7 +54565,14 @@ void main() {
         return;
       }
       if (!screening) {
+        if (!showEvidence) {
+          mixer.music(stage().id + "_loop");
+          showEvidence = investigation(main2, n, score >= 500, mixer, opts.reduced);
+          insertAt = t;
+        }
+        if (!showEvidence(t - insertAt)) return;
         screening = true;
+        bridgeAt = t;
         const text3 = voiceText(line3);
         main2.innerHTML = `<div class="feature onFilm"><div class="lens">${reel(reels[n - 1])}</div>
       <div class="slate"><b>בינתיים</b>${locations[n - 1]}</div>
@@ -52809,7 +54582,7 @@ void main() {
         mixer.music(stage().id + "_loop");
         length2 = Math.max(7.5, speak(line3) + 0.33);
       }
-      const u = t - hold2;
+      const u = t - bridgeAt;
       if (ready && shoot(c2, u, void 0, -100, score) && !cv.isConnected) {
         cv.id = "movie";
         cv.className = "exposed";
@@ -52832,7 +54605,7 @@ void main() {
         );
         effect = true;
       }
-      $(".take").style.transform = "scaleX(" + clamp3(u / length2) + ")";
+      $(".take").style.transform = "scaleX(" + clamp2(u / length2) + ")";
       if (u >= length2) {
         if (state.practice) {
           frame = () => {
