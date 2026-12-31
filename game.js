@@ -1,7 +1,7 @@
 "use strict";
 (() => {
   // <define:EXTRAS>
-  var define_EXTRAS_default = [{ id: "t_lottery", text: "", duration: 1.9 }, { id: "t_win", text: "", duration: 0.9 }, { id: "t_hit", text: "", duration: 0.65 }, { id: "t_miss", text: "", duration: 0.65 }, { id: "t_laugh", text: "", duration: 1 }, { id: "t_goat", text: "", duration: 0.55 }, { id: "t_scratch", text: "", duration: 0.55 }, { id: "t_parliament", text: "", duration: 1.1 }, { id: "t_applause", text: "", duration: 1 }, { id: "v1", text: "מי מתנדב לזה?", duration: 1.068 }, { id: "v2", text: "ההגרלה מכורה!", duration: 1.288 }, { id: "v3", text: "איזה אסון מפואר!", duration: 1.458 }, { id: "v4", text: "תכף חוזרים. הוא פחות.", duration: 1.578 }, { id: "v5", text: "שחררו את הגופה!", duration: 1.238 }, { id: "v6", text: "זאת הייתה שאלה רטורית!", duration: 1.518 }, { id: "v7", text: "זה עשה לי נזק מוחי.", duration: 1.468 }, { id: "v8", text: "מי הזמין אמבולנס בלי גלוטן?", duration: 2.161 }, { id: "G21", file: "assets/voices/G21.mp3", text: "אני מכירה את השיטה שלך!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.265, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • בתגובה למירב בן ארי. לקראת הסוף נשמע גם יו״ר הוועדה.", archive: "https://vod-progressive.ynethd.com/0626/gotlib_to_ben_ari_1080p.mp4", start: 10.885 }, { id: "G23", file: "assets/voices/G23.mp3", text: "זה המפתח", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.28, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 17.67 }, { id: "G22", file: "assets/voices/G22.mp3", text: "חזקים בדיבורים!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.635, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 153.46 }, { id: "G25", file: "assets/voices/G25.mp3", text: "אה, אה, סליחה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.28, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • הערה של יו״ר הישיבה בנוגע לכללי הפנייה.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 5.4 }, { id: "G22b", file: "assets/voices/G22b.mp3", text: "ומה קרה? הוא נפל!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.644, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 135.94 }, { id: "G22c", file: "assets/voices/G22c.mp3", text: "בוא, בוא תשמע את מה שיש לי להגיד לך!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.36, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • פנייה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 129.673 }, { id: "G21b", file: "assets/voices/G21b.mp3", text: "אני מכירה ערסים!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.295, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • בתגובה למירב בן ארי, שנשמעת ברקע.", archive: "https://vod-progressive.ynethd.com/0626/gotlib_to_ben_ari_1080p.mp4", start: 18.455 }, { id: "G23b", file: "assets/voices/G23b.mp3", text: "יש שינויים בדרך, יש הפתעות.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.43, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • הערה על נוסח הנאום בפתח דבריו.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 14.357 }, { id: "G23c", file: "assets/voices/G23c.mp3", text: "יש לי שאלה אחת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.31, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • פתיח לשאלה שהפנה לממשלה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 20.8 }, { id: "G25b", file: "assets/voices/G25b.mp3", text: "יאללה, יאללה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.555, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לנואם לאחר קריאה שלישית לסדר.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 76.474 }, { id: "G26", file: "assets/voices/G26.mp3", text: "אני מאוד שמחה להיות פה.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.226, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • ברכת פתיחה לוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5071.56 }, { id: "G34", file: "assets/voices/G34.mp3", text: "שלום", credit: "ארכיון הבית הלבן • נחלת הכלל", source: "https://obamawhitehouse.archives.gov/photos-and-video/video/interview-president-yonit-levi-israeli-tv", license: "https://obamawhitehouse.archives.gov/copyright", duration: 0.432, context: "יונית לוי • פנייה בעברית בפתיחת ראיון עם נשיא ארצות הברית • 13.07.2010 • Public Domain", archive: "https://obamawhitehouse.archives.gov/videos/2010/July/071310_IsraeliTV.mp3", start: 2.841 }, { id: "G21c", file: "assets/voices/G21c.mp3", text: "אני רוצה להבין!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.014, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • במהלך הדיון בבקשת החסינות.", archive: "https://vod-progressive.ynethd.com/0626/0906261004_gotlib_vaadanew_1080p.mp4", start: 14.414 }, { id: "G21d", file: "assets/voices/G21d.mp3", text: "מה חשבת לעצמך?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.189, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • במהלך הדיון בבקשת החסינות.", archive: "https://vod-progressive.ynethd.com/0626/0906261004_gotlib_vaadanew_1080p.mp4", start: 18.017 }, { id: "G22d", file: "assets/voices/G22d.mp3", text: "באמת משעמם לו.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.4, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 134.21 }, { id: "G22e", file: "assets/voices/G22e.mp3", text: "מה הוא עושה?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.861, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 139.538 }, { id: "G22f", file: "assets/voices/G22f.mp3", text: "הדברן הגדול!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.293, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 149.587 }, { id: "G22g", file: "assets/voices/G22g.mp3", text: "רק לדבר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.057, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 152.3 }, { id: "G23d", file: "assets/voices/G23d.mp3", text: "יש דבר כזה?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.06, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 44.891 }, { id: "G23e", file: "assets/voices/G23e.mp3", text: "אני לא מכיר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.08, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 49.8 }, { id: "G23f", file: "assets/voices/G23f.mp3", text: "בוא נמתן את הוויכוח.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.826, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 70.785 }, { id: "G23g", file: "assets/voices/G23g.mp3", text: "לפני כמה עשרות שנים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.847, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 96.974 }, { id: "G23h", file: "assets/voices/G23h.mp3", text: "לא רומסים ולא נרמסים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.863, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 117.897 }, { id: "G23i", file: "assets/voices/G23i.mp3", text: "מבחינה משפטית!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.46, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 130.25 }, { id: "G23j", file: "assets/voices/G23j.mp3", text: "אני אעשה זאת, כי זה דרוש.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.71, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 133.24 }, { id: "G23k", file: "assets/voices/G23k.mp3", text: "איך הצלחתם?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.49, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 27.95 }, { id: "G23l", file: "assets/voices/G23l.mp3", text: "בזמן כל כך קצר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.02, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 30.56 }, { id: "G23m", file: "assets/voices/G23m.mp3", text: "לקלקל כל כך מהר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.93, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 82.06 }, { id: "G23n", file: "assets/voices/G23n.mp3", text: "ומה עשיתם אתם?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.967, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 133.79 }, { id: "G23o", file: "assets/voices/G23o.mp3", text: "אדוני היושב ראש.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.637, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 0.24 }, { id: "G23p", file: "assets/voices/G23p.mp3", text: "ידידיי חברי הכנסת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.657, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 4.403 }, { id: "G23q", file: "assets/voices/G23q.mp3", text: "פי מאה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.879, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 165.689 }, { id: "G23r", file: "assets/voices/G23r.mp3", text: "למען השם!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.507, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 181.03 }, { id: "G23s", file: "assets/voices/G23s.mp3", text: "מה אתם עושים?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.998, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 182.679 }, { id: "G23t", file: "assets/voices/G23t.mp3", text: "והתשובה היא...", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.408, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 211.756 }, { id: "G23u", file: "assets/voices/G23u.mp3", text: "אתם לא עושים כלום!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.446, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 213.394 }, { id: "G23v", file: "assets/voices/G23v.mp3", text: "בלימה רכה.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.608, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 220.378 }, { id: "G25c", file: "assets/voices/G25c.mp3", text: "מקובל לומר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.307, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 7.762 }, { id: "G25d", file: "assets/voices/G25d.mp3", text: "והוא נקרא שלוש פעמים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.612, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 168.264 }, { id: "G25e", file: "assets/voices/G25e.mp3", text: "אני מבקש להוציא אותו מהאולם.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.32, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 161.1 }, { id: "G25f", file: "assets/voices/G25f.mp3", text: "פעם שלישית!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.764, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 73.966 }, { id: "G26b", file: "assets/voices/G26b.mp3", text: "סוף סוף!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.942, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5096.478 }, { id: "G26c", file: "assets/voices/G26c.mp3", text: "הגעתי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.812, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5099.027 }, { id: "G26d", file: "assets/voices/G26d.mp3", text: "החתימו אותי על הטופס.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.37, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5100.82 }, { id: "G26e", file: "assets/voices/G26e.mp3", text: "כלום ושום דבר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.119, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5122.99 }, { id: "G26f", file: "assets/voices/G26f.mp3", text: "וצילמתי לסטורי שלי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.279, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5129.871 }, { id: "G26g", file: "assets/voices/G26g.mp3", text: "אני משפיענית רשת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.037, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5131.131 }, { id: "G26h", file: "assets/voices/G26h.mp3", text: "וכולם רשמו לי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.019, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5134.406 }, { id: "G26i", file: "assets/voices/G26i.mp3", text: "איך את מקפלת את הרגליים?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.659, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5135.416 }, { id: "G26j", file: "assets/voices/G26j.mp3", text: "וכולם היו בהלם.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.878, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5140.166 }, { id: "X02", file: "assets/pinto/X02.mp3", text: "בוא נראה אם אתה חי או מת.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.08, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 566.62 }, { id: "X02b", file: "assets/pinto/X02b.mp3", text: "מה, מה הלוז?", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.735, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 569.055 }, { id: "X02c", file: "assets/pinto/X02c.mp3", text: "לעולם לא.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.752, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 528.3 }, { id: "X02d", file: "assets/pinto/X02d.mp3", text: "אין לי דוד עשיר שיביא לי כספים.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.72602, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1841.679 }, { id: "X02e", file: "assets/pinto/X02e.mp3", text: "אין לי כלום.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.549, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1843.455 }, { id: "X02f", file: "assets/pinto/X02f.mp3", text: "אלוהים דואג לכולם.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.052, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1846.36 }, { id: "G36", file: "assets/einat/G36.mp3", text: "אני מתה!", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.109, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הופעה בנעליים קטנות ממידתה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3055.423, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "c5dc2fb4038566bfe32c5de2249cd18f583988d97cceecf1e8314946676bb566" }, { id: "G36b", file: "assets/einat/G36b.mp3", text: "מכינה בצק.", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.68, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הכנת בצק ופעילויות אחרות בלילה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 2742.601, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "69f55ebc12ecef810723a8e20c554b4f602e39656f3542a485addc9c06259f15" }, { id: "G36c", file: "assets/einat/G36c.mp3", text: "יאללה בלגן!", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.052, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מתארת צד רציני בדמותה לצד הדימוי של מי שעושה שמח.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3475.004, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "0c173198dbeeab9502cef1bcb612f0584a55d42acc0589abf172f1690665dfc3" }, { id: "G36d", file: "assets/einat/G36d.mp3", text: "קטן קטן.", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 0.997, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הופעה בנעליים קטנות ממידתה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3051.563, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "83fa0931ced5132c395272a42a4dc7d33f2ced41da139ceab1467eb94f67ae16" }, { id: "G36e", file: "assets/burekas/G36e.mp3", video: "assets/burekas/G36e.webm", text: "תפוח אדמה או גבינה? מה אתה אומר?", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 2.58, start: 0.43 }, { id: "G36f", file: "assets/burekas/G36f.mp3", video: "assets/burekas/G36f.webm", text: "מי רוצה בורקס?", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 1.657, start: 14.58 }, { id: "G36g", file: "assets/burekas/G36g.mp3", video: "assets/burekas/G36g.webm", text: "לא יכול להיות.", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 1.264, start: 21.88 }, { id: "G36h", file: "assets/burekas/G36h.mp3", video: "assets/burekas/G36h.webm", text: "[שיעול וצחוק]", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 2.84, start: 23.91 }, { id: "G01", text: "ואז קניתי את הספר", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/bc30e02f-755a-4aa8-9737-b10a008aff58", context: "ארז טל • ynet, מחוץ לפריים עם רן בוקר • ״לבכות זה לא לעשות את העבודה״: ארז טל על מלחמה וטלוויזיה", start: 301.08, file: "assets/cameos/G01.mp3", duration: 1.07 }, { id: "G02", text: "אל תעשה בעיות כלכליות במאפייה", credit: "mako, הקלט כסדרה", source: "https://omny.fm/shows/mako/591df1c8-aa9e-4530-9cc7-b07200c376eb", context: "אסי עזר • mako, הקלט כסדרה • אסי עזר (להיות איתה)", start: 305.19, file: "assets/cameos/G02.mp3", duration: 1.6 }, { id: "G03", text: "זה נשמע פחות סביר", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/3d4ee2d9-13db-4099-b734-af8f00bfc2ae", context: 'רותם סלע • ynet, מחוץ לפריים עם רן בוקר • מאחורי הקלעים עם רותם סלע: "להיות מנחה לא הייתה שאיפת חיי"', start: 312.91, file: "assets/cameos/G03.mp3", duration: 1.21 }, { id: "G04", text: "ויום אחד", credit: "מגזין מעריב", source: "https://omny.fm/shows/magazinemaariv/9505bc2a-c433-44c2-9602-b35100790cfb", context: "צדי צרפתי • מגזין מעריב • צדי צרפתי בריאיון חשוף מאי פעם", start: 308.72, file: "assets/cameos/G04.mp3", duration: 0.764 }, { id: "G05", text: "אני רוצה עוד", credit: "המעבדה להגשמת חלומות עם יובל אברמוביץ׳", source: "https://omny.fm/shows/audioteryabram/088", context: "מיכל ינאי • המעבדה להגשמת חלומות עם יובל אברמוביץ׳ • הרשימה של מיכל ינאי", start: 301.56, file: "assets/cameos/G05.mp3", duration: 1.26 }, { id: "G06", text: "לא היה דבר כזה מלוכלך", credit: "רדיו תל אביב 102FM, תכנית הספורט של ישראל", source: "https://www.102fm.co.il/sport/312050", context: "אופירה אסייג • רדיו תל אביב 102FM, תכנית הספורט של ישראל • לי נוף גזית, ONE עם הפרטים על המשבר בין בעלי מכבי ת''א רקאנטי ופדרמן והאם מישהו יזוז הצידה וימכור את חלקו, יום רביעי, 05 במרץ, 2025", start: 74.453, file: "assets/cameos/G06.mp3", duration: 2.11 }, { id: "G07", text: "איזה שקר?", credit: "103FM, סג״ל וברקו", source: "https://omny.fm/shows/103fmerelsegal/33dc0406-9aba-47c0-8fdd-b52e00a7836b", context: "אייל ברקוביץ׳ • 103FM, סג״ל וברקו • אוהדי הכדורגל ירדו לאיילון?", start: 120.575, file: "assets/cameos/G07.mp3", duration: 0.736 }, { id: "G08", text: "אני לא מאמינה בזה", credit: "ynet, הברזייה עם בר זגה", source: "https://omny.fm/shows/barzaga/100", context: "מעיין אדם • ynet, הברזייה עם בר זגה • מעיין אדם: מציעים 100 אלף שקל בחודש, מי לא תיקח? אני לא לוקחת", start: 306.86, file: "assets/cameos/G08.mp3", duration: 1.22 }, { id: "G09", text: "ואיך אני יודעת את זה?", credit: "ynet, הברזייה עם בר זגה", source: "https://omny.fm/shows/barzaga/2dedb828-78fe-4bd8-a1d9-b35f006e284c", context: 'אביבית בר זוהר • ynet, הברזייה עם בר זגה • אביבית בר זוהר: "לא קל להפיל שני תינוקות. ועדיין אני אומרת תודה לקדוש ברוך הוא. יודעת שמחכה לי משהו מדהים"', start: 318.45, file: "assets/cameos/G09.mp3", duration: 1.4 }, { id: "G10", text: "אני אשאל אותך", credit: "הארץ, 25 שעות ביממה עם רותי רודנר", source: "https://omny.fm/shows/25hrs/8-mixdown-1", context: "גיא פינס • הארץ, 25 שעות ביממה עם רותי רודנר • גיא פינס בודק אם רותי רודנר באמת עומדת בזמנים | פרק 8", start: 534.925, file: "assets/cameos/G10.mp3", duration: 1.44 }, { id: "G11", text: "פעם אחת! פעם אחת!", credit: "לשבת לקחת • נדב בורנשטיין וכפיר ארביב", source: "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e30icrc", context: "ישראל אהרוני, חלק א׳ | לשבת לקחת", start: 938.656, file: "assets/cameos/G11.mp3", duration: 1.964 }, { id: "G12", text: "למשל, יש שמה צ׳ורבה.", credit: "לשבת לקחת • נדב בורנשטיין וכפיר ארביב", source: "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e3f5lkv", context: "חיים כהן (״יפו תל אביב״), חלק א׳ | לשבת לקחת", start: 880.6, file: "assets/cameos/G12.mp3", duration: 1.87 }, { id: "G13", text: "אני זכיתי!", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/7b9e1b0a-07f2-4509-a346-b11500e98e8b", context: "מיכל אנסקי • הברזייה עם בר זגה", start: 182.448, file: "assets/cameos/G13.mp3", duration: 0.637 }, { id: "G14", text: "אז אתה מבין שאסור לך לשנות כלום", credit: "כאן, בין השמשות עם דב אלבוים", source: "https://podcasts.apple.com/il/podcast/%D7%A4%D7%A8%D7%A9%D7%AA-%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A2%D7%9D-%D7%90%D7%99%D7%99%D7%9C-%D7%A9%D7%A0%D7%99/id1309121036?i=1000401760026&uo=4", context: "אייל שני • כאן, בין השמשות • פרשת תולדות | עם אייל שני", start: 301.506, file: "assets/cameos/G14.mp3", duration: 2.343 }, { id: "G15", text: "רק סרטוני אוכל.", credit: "mako • Eats", source: "https://omny.fm/shows/eatsmako/e629f8a1-59e6-47ae-8a9e-b466001586ce", context: "קרין גורן • mako Eats עם ריטה גולדשטיין", start: 199.992, file: "assets/cameos/G15.mp3", duration: 1.13 }, { id: "G16", text: "מה אתה קורא פה?", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/29bar1", context: "מיקי בוגנים • הברזייה עם בר זגה", start: 1228.806, file: "assets/cameos/G16.mp3", duration: 0.936 }, { id: "G17", text: "רציתי שזה כבר יקרה.", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/barzaga145", context: "פנינה רוזנבלום • הברזייה עם בר זגה", start: 190.339, file: "assets/cameos/G17.mp3", duration: 1.513 }, { id: "G18", text: "לאן אתה רוצה לחלץ אותי?", credit: "ישראל היום • סויסה + 1", source: "https://omny.fm/shows/swisaplusone/c88ac7dc-ce8b-428c-afe3-b30f0071d21a", context: "ניקול ראידמן • סויסה + 1 • ערן סויסה", start: 191.945, file: "assets/cameos/G18.mp3", duration: 1.274 }, { id: "G19", text: "What can we do to help?", credit: "National Geographic • The Making Of, episode 24", source: "https://omny.fm/shows/national-geographic-consider-this/episode-24-impact-with-gal-gadot-behind-the-scenes", context: "גל גדות • National Geographic • The Making Of, episode 24 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 242.24, file: "assets/cameos/G19.mp3", duration: 1.495 }, { id: "G20", text: "תרגיע, תרגיע, תרגיע!", credit: "הורים. ילדים. יחסים • מיכל דליות ושרון פאר", source: "https://podcasters.spotify.com/pod/show/sharon6632/episodes/32---e26k859", context: "יעל בר זוהר • הורים. ילדים. יחסים • מיכל דליות ושרון פאר • פרק 32, מספרת איך הרגיעה את בנה אחרי שחש צורך להגן על אחיו", start: 1862.95, file: "assets/cameos/G20.mp3", duration: 1.332 }, { id: "G24", text: "פסיכולוגית!", credit: "וואלה חדשות • ההקלטה משנת 2009", source: "https://www.walla.co.il/news/israel/3130767", context: "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 57.426, file: "assets/cameos/G24.mp3", duration: 1.939 }, { id: "G24b", text: "זהו!", credit: "וואלה חדשות • ההקלטה משנת 2009", source: "https://www.walla.co.il/news/israel/3130767", context: "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 61.065, file: "assets/cameos/G24b.mp3", duration: 0.638 }, { id: "G26k", text: "לא, בחיים לא.", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/44feaa91-2417-4a8d-ac78-b052011152f2", context: "עינב בובליל • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1260.39, file: "assets/cameos/G26k.mp3", duration: 1.17 }, { id: "G27", text: "מאוד אמוציונלי", credit: "ynet • מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/31f486f8-c8cb-42ad-80bf-b07500f7af2e", context: "אילנית לוי • ynet • מחוץ לפריים עם רן בוקר • על החשיפה המשפחתית לצילומים", start: 458.498, file: "assets/cameos/G27.mp3", duration: 1.13 }, { id: "G28", text: "יש לי מטוס פרטי", credit: "מה קשור עושים פודקאסט", source: "https://podcasters.spotify.com/pod/show/-82377/episodes/--e2ek1l0", context: "נסרין קדרי • מה קשור עושים פודקאסט • סיפור על הצעת טיסה לחו״ל", start: 1627.674, file: "assets/cameos/G28.mp3", duration: 1.18 }, { id: "G29", text: "הם חייבים לדעת", credit: "סויסה + 1 • ערן סויסה", source: "https://omny.fm/shows/swisaplusone/7bf480c8-6aa1-4486-80ec-b27100dfdf79", context: "בר רפאלי • סויסה + 1 • ערן סויסה • על הורות משותפת", start: 793.688, file: "assets/cameos/G29.mp3", duration: 1.24 }, { id: "G30", text: "הוא שכנע אותי לרגע", credit: "קשת 12 • אינטימי עם רפי רשף", source: "https://omny.fm/shows/intimi/05f92b9d-3733-44a7-98a8-adf900e37dd6", context: "אילנה דיין • קשת 12 • אינטימי עם רפי רשף • תשובה על התמודדות עם ביקורת", start: 356.692, file: "assets/cameos/G30.mp3", duration: 1.256 }, { id: "G31", text: "נחשים מאיזה סוג?", credit: "אבא (כמעט) מושלם • חיים אתגר", source: "https://podcasters.spotify.com/pod/show/boxy5/episodes/-------2-e3n8vvu", context: "חיים אתגר • אבא (כמעט) מושלם • חיים אתגר • מראיין את צביקה הדר על חיות המחמד בביתו, פרק 2", start: 126.8, file: "assets/cameos/G31.mp3", duration: 1.17 }, { id: "G32", text: "תשמע, דסקסנו את זה ארוכות", credit: "103FM • אראל סג״ל", source: "https://103fm.cyberserve.co.il/programs/media.aspx?ZrqvnVq=IDDKDL&c41t4nzVQ=FJE&gntVQ=IDEG", context: "גיא לרר • 103FM • אראל סג״ל • על חלוקת התרומות שנאספו לצורך מענקים", start: 75.764, file: "assets/cameos/G32.mp3", duration: 1.66 }, { id: "G33", text: "מה אתם שומעים?", credit: "חדשות 12 • אחד ביום", source: "https://omny.fm/shows/ehadbeyom/04f0b9a6-c0bb-47fc-871b-b09d017b1219", context: "דני קושמרו • חדשות 12 • אחד ביום • על שאלות בזמן שידור לעדים לאירועי 7 באוקטובר", start: 460.737, file: "assets/cameos/G33.mp3", duration: 0.87 }, { id: "G35", text: "אומרים רבותיי", credit: "חדשות 12 • אחד ביום", source: "https://omny.fm/shows/ehadbeyom/206bf018-247c-4d01-b8b5-b135014b39eb", context: "מנחם הורוביץ • חדשות 12 • אחד ביום • על השיבה לקריית שמונה", start: 449.412, file: "assets/cameos/G35.mp3", duration: 0.959 }, { id: "G37", text: "הרבה, הרבה, הרבה שתייה", credit: "וואלה סלבס, ריאיון רחוב", source: "https://celebs.walla.co.il/item/3039930", context: "עדן בן זקן • וואלה סלבס, ריאיון רחוב • עדן בן זקן מדברת על הצעת הנישואים", start: 17.63, file: "assets/cameos/G37.mp3", duration: 1.72 }, { id: "G38", text: "יש ביקורות על כל דבר", credit: "ישראל היום, סויסה + 1 עם ערן סויסה", source: "https://omny.fm/shows/swisaplusone/d19dd7f3-daa0-4747-97be-b2ba00c6494a", context: "נועה קירל • ישראל היום, סויסה + 1 עם ערן סויסה • נועה קירל אצל ערן סויסה", start: 307.2, file: "assets/cameos/G38.mp3", duration: 1.356 }, { id: "G39", text: "היה איזה נתק בתקשורת", credit: "וואלה! תרבות • ועדת תרבות", source: "https://e.walla.co.il/item/3566031", context: "סטטיק • וואלה! תרבות • ועדת תרבות • על התקשורת עם הצוות האמריקאי, 14.3.2023", start: 715.198, file: "assets/cameos/G39.mp3", duration: 0.98 }, { id: "G40", text: "מה נראה לך, באתי לעשות פה?", credit: "ynet • רן בוקר, ריאיון עם רעות ברזילי", source: "https://www.ynet.co.il/articles/0%2C7340%2CL-5602193%2C00.html", context: "דנה אינטרנשיונל • ynet • רן בוקר, ריאיון עם רעות ברזילי • בשיחה עם כתבת חדשות קשת, 3.10.2019", start: 23.896, file: "assets/cameos/G40.mp3", duration: 1.345 }, { id: "G41", text: "וזה פתח לי עולם שלם.", credit: "הקלט כסדרה • mako", source: "https://omny.fm/shows/mako/5a38348b-7c70-48a3-a1ee-aea50103d5bb", context: "אדיר מילר • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 173.445, file: "assets/cameos/G41.mp3", duration: 1.7 }, { id: "G42", text: "תרגיע.", credit: "הקלט כסדרה • mako", source: "https://omny.fm/shows/mako/3fbd02cb-d31d-449c-80eb-aed90044ed97", context: "שלום אסייג • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 977.453, file: "assets/cameos/G42.mp3", duration: 0.399 }, { id: "G43", text: "Really?", credit: "StandUp4Israel עם שחר חסון ויוחאי ספונדר", source: "https://omny.fm/shows/standup4israel/lior-suchard-ez", context: "שחר חסון • StandUp4Israel עם שחר חסון ויוחאי ספונדר • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 171.3, file: "assets/cameos/G43.mp3", duration: 0.482 }, { id: "G44", text: "היה משהו פיצי וזה...", credit: "אינטימי עם רפי רשף • קשת", source: "https://omny.fm/shows/intimi/a4f2df75-5190-4509-9b2b-ae480165f942", context: "שני כהן • אינטימי עם רפי רשף • קשת • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 172.103, file: "assets/cameos/G44.mp3", duration: 2.032 }, { id: "G45", text: "באמת אין חוקים בזה.", credit: "מחוץ לפריים עם רן בוקר • ynet", source: "https://omny.fm/shows/ranbo/708a9d0e-1155-4ff4-8fc2-aff80082aa28", context: "אנה זק • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 419.96, file: "assets/cameos/G45.mp3", duration: 1.029 }, { id: "G46", text: "אולי, אולי לא יודעת, אולי נפלט לי.", credit: "שניים עד ארבע • 103FM", source: "https://omny.fm/shows/103fm-2-4/8-2026", context: "מרגלית צנעני • שניים עד ארבע • 103FM • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 216.845, file: "assets/cameos/G46.mp3", duration: 1.61 }, { id: "G47", text: "[צחוק]", credit: "אחד על אחד עם אסף ליברמן • כאן", source: "https://omny.fm/shows/1-1-one-plus-one-with-asaf-liberman/108-1-1", context: "נינט טייב • אחד על אחד עם אסף ליברמן • כאן • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 177.725, file: "assets/cameos/G47.mp3", duration: 2 }, { id: "G48", text: "כל המדינה בית משוגעים.", credit: "מחוץ לפריים עם רן בוקר • ynet", source: "https://omny.fm/shows/ranboker/2fded267-d113-4be2-9e2b-af0a00e107cc", context: "צביקה הדר • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 302.42, file: "assets/cameos/G48.mp3", duration: 1.63 }, { id: "G49", text: "אני לא אקורדיון.", credit: "אנה מחפשת חברים", source: "https://omny.fm/shows/anna/0569edfe-8752-4899-a435-aea400c43611", context: "מירי מסיקה • אנה מחפשת חברים • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 273.332, file: "assets/cameos/G49.mp3", duration: 1.023 }, { id: "G50", text: "לא רצו אותי.", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/eb672cba-c416-43a4-8ba3-b1bd00d95977", context: "יובל שם טוב • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 167.425, file: "assets/cameos/G50.mp3", duration: 0.85 }, { id: "X01", text: "אלא להפך, לשמוח", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/b8fcf451-6c14-4159-a90b-b06700e7294e", context: "טל מוסרי • ynet, מחוץ לפריים עם רן בוקר • טל מוסרי: ״הייתי עם מאבטח אחרי שעזבתי את ערוץ הילדים. פחד אלוהים״", start: 304.72, file: "assets/cameos/X01.mp3", duration: 1.38 }, { id: "X02g", text: "ראבק!", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", context: "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1220.575, file: "assets/cameos/X02g.mp3", duration: 0.62 }, { id: "X02h", text: "מה זה?!", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", context: "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1231.025, file: "assets/cameos/X02h.mp3", duration: 0.494 }, { id: "X03", text: "It was very kind of weird.", credit: "MYX • MYXclusive Interview, 2004 • Internet Archive", source: "https://archive.org/details/myxclusive-interview-britney-spears-2004", context: "בריטני ספירס • MYX • MYXclusive Interview, 2004 • Internet Archive • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 62.082, file: "assets/cameos/X03.mp3", duration: 0.993 }, { id: "funeral", text: "", duration: 5 }, { id: "soil", text: "", duration: 1.2 }, { id: "spring", text: "", duration: 1.1 }, { id: "wedding", text: "", duration: 2 }, { id: "clinic", text: "", duration: 1.5 }, { id: "ghost", text: "", duration: 2.4 }, { id: "story1", text: "הגיע החשבון. אלון העדיף למות.", duration: 2.572, folder: "plot" }, { id: "story2", text: "אמא פתחה לו את הטלפון. הלך עליו.", duration: 2.688, folder: "plot" }, { id: "story3", text: "איפה הבורקס? אנחנו פה מהבוקר!", duration: 2.548, folder: "plot" }, { id: "story4", text: "פרצוף חדש, אותו מינוס.", duration: 1.975, folder: "plot" }, { id: "story5", text: "מי משלם על החרא הזה?", duration: 2.038, folder: "plot" }, { id: "story6", text: "אמא שלחה לב. תברחו.", duration: 2.07, folder: "plot" }, { id: "story7", text: "המנוח נתפס גונב מהסופר.", duration: 2.138, folder: "plot" }, { id: "story8", text: "מי הזמין את המת לחתונה?", duration: 2.033, folder: "plot" }, { id: "story9", text: "גם בגיהינום משלמים ועד בית.", duration: 2.377, folder: "plot" }, { id: "story10", text: "מזל טוב אלון! הטיפ עליך.", duration: 2.338, folder: "plot" }, { id: "zfirst", text: "זיו, בעלו של אלון, מסר בתגובה.", duration: 2.922, folder: "zivvo" }, { id: "zmid", text: "זיו מצא את המנוח מחובר בווטסאפ.", duration: 2.816, folder: "zivvo" }, { id: "zbig", text: "זיו שילם. בכרטיס המשותף!", duration: 2.705, folder: "zivvo" }, { id: "zend", text: "אלון, זיו אוהב אותך. גם בתשלומים.", duration: 3.486, folder: "zivvo" }, { id: "crumbs", duration: 1.8, text: "", folder: "comedy" }, { id: "cash", duration: 0.85, text: "", folder: "comedy" }, { id: "honk", duration: 0.7, text: "", folder: "comedy" }, { id: "zcut1", text: "אני זיו, בעלו של המנוח. הוא ביקש שאבכה רק אחרי שמוודאים שיש חניה.", duration: 6.72, folder: "confession" }, { id: "zcut2", text: "רגע, אמא שלו בפנים. אם היא רואה מה שמור תחת ״בדיקות דם״, קוברים גם אותי.", duration: 6.93, folder: "confession" }, { id: "zcut3", text: "בקושי סגרו את הקבר, וכבר קיבלתי הודעה מאלון. תשמור לי שניים מהפינה.", duration: 6.95, folder: "confession" }, { id: "zcut4", text: "עקבתי אחרי הפירורים עד איסטנבול. הוא שילם על אף חדש בצ׳קים מהשבעה.", duration: 7, folder: "confession" }, { id: "zcut5", text: "ביקשתי דקת דומייה. אחרי ארבע שניות קיבלתי טלפון. תבוא לקחת את בעלך, הוא מפריע.", duration: 6.84, folder: "confession" }, { id: "zcut6", text: "אמא שלו כתבה לי ״תיהנו״. בלי סימן קריאה. אני אורז תיק ובורח מהארץ.", duration: 6.81, folder: "confession" }, { id: "zcut7", text: "המניאק נעלם לשבוע. את מי הוא שם כאיש קשר בקופה העצמית? את האלמן שלו.", duration: 7.46, folder: "confession" }, { id: "zcut8", text: "הוא נשבע שזה מישהו שדומה לו. כפרה, יש לנו מגנט שלך מחזיק את הזר של עצמך.", duration: 6.87, folder: "confession" }, { id: "zcut9", text: "עשינו סיאנס. שאלתי אם הוא איתי. הכוס זזה עד הכיור. גם בתור רוח הוא משאיר לי כלים.", duration: 7.01, folder: "confession" }, { id: "zcut10", text: "שישים ושישה אלונים, ורק אחד השאיר לי פתק. חיים שלי, תחזיק לי שנייה את הארנק.", duration: 7.01, folder: "confession" }, { id: "cutaway1", text: "רגע לפני שכיסו אותו, הטלפון של אלון נפתח בזיהוי פנים. אמא לקחה אותו. עכשיו הוא באמת מת.", duration: 7.25, folder: "script" }, { id: "cutaway2", text: "בתיקייה הסודית אמא מצאה סרטון של אלון, מזמין מגשי אירוח לשבעה של עצמו.", duration: 7.15, folder: "script" }, { id: "cutaway3", text: "זיו נתן ביס בבורקס. בפנים היה כרטיס טיסה לאיסטנבול. על שם המנוח.", duration: 7.44, folder: "script" }, { id: "cutaway4", text: "בביקורת הדרכונים היו לאלון שני אפים ושום הסבר. הוקמה ועדת חקירה.", duration: 7.38, folder: "script" }, { id: "cutaway5", text: "הדיון נסגר מחוסר ראיות. ואז הגיעה הודעה אחת מאמא. כולם חזרו לשבת.", duration: 7.09, folder: "script" }, { id: "cutaway6", text: "להודעה צורפה קבלה מהסופר. אלון קנה נר נשמה, וצבר נקודות במועדון.", duration: 6.98, folder: "script" }, { id: "cutaway7", text: "המצלמות תפסו אותו יוצא עם זר פרחים. זיו עקב אחריו עד אולם אירועים.", duration: 7.14, folder: "script" }, { id: "cutaway8", text: "על גב המגנט נכתב, אם אתם רוצים לדבר איתי, תביאו כוס ותכבו את האור.", duration: 7.26, folder: "script" }, { id: "cutaway9", text: "הכוס זזה לבד וכתבה, אני כאן. ואז נשמעו שישים ושש דפיקות בדלת.", duration: 7.32, folder: "script" }, { id: "cutaway10", text: "בסוף כולם הגיעו ליום ההולדת. זיו ביקש חשבון. אלון, אפילו אל תחשוב על זה.", duration: 7.28, folder: "script" }, { id: "premiere", text: "יום הולדת לאלון. זיו הזמין את כולם למסעדה. המלצר הביא חשבון. אלון ביקש לחלק. לשניים? לא. לעולם הזה ולעולם הבא. האמבולנס טס לבית החולים. אתם שומעים את זה? הפגנה. כל מי ששילם על אלון אי פעם, הגיע. המשטרה ספרה עשרים אלף איש. זיו אומר שזה רק השולחן שלהם. במיון חתכו לו את החולצה. זיו ביקש שישמרו את הפתק להחלפה. אין דופק. רגע. לזיו יש רעיון אחרון. אלון! על חשבון הבית! טיפ לא כלול. הלך. זיו בטוח שאלון מזייף. הוא צריך אתכם כדי להוכיח את זה. בכל פרק נגריל מישהו אחר. כל אחד משחק פעם אחת. תסתכלו על ההדגמה, ואז תורכם. מי שמוציא הכי הרבה נקודות מנצח. מתחילים בהלוויה!", duration: 61.49, folder: "script" }, { id: "road", text: "", duration: 14, folder: "script" }, { id: "ward", text: "", duration: 16, folder: "script" }];
+  var define_EXTRAS_default = [{ id: "t_lottery", text: "", duration: 1.9 }, { id: "t_win", text: "", duration: 0.9 }, { id: "t_hit", text: "", duration: 0.65 }, { id: "t_miss", text: "", duration: 0.65 }, { id: "t_laugh", text: "", duration: 1 }, { id: "t_goat", text: "", duration: 0.55 }, { id: "t_scratch", text: "", duration: 0.55 }, { id: "t_parliament", text: "", duration: 1.1 }, { id: "t_applause", text: "", duration: 1 }, { id: "v1", text: "מי מתנדב לזה?", duration: 1.068 }, { id: "v2", text: "ההגרלה מכורה!", duration: 1.288 }, { id: "v3", text: "איזה אסון מפואר!", duration: 1.458 }, { id: "v4", text: "תכף חוזרים. הוא פחות.", duration: 1.578 }, { id: "v5", text: "שחררו את הגופה!", duration: 1.238 }, { id: "v6", text: "זאת הייתה שאלה רטורית!", duration: 1.518 }, { id: "v7", text: "זה עשה לי נזק מוחי.", duration: 1.468 }, { id: "v8", text: "מי הזמין אמבולנס בלי גלוטן?", duration: 2.161 }, { id: "G21", file: "assets/voices/G21.mp3", text: "אני מכירה את השיטה שלך!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.265, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • בתגובה למירב בן ארי. לקראת הסוף נשמע גם יו״ר הוועדה.", archive: "https://vod-progressive.ynethd.com/0626/gotlib_to_ben_ari_1080p.mp4", start: 10.885 }, { id: "G23", file: "assets/voices/G23.mp3", text: "זה המפתח", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.28, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 17.67 }, { id: "G22", file: "assets/voices/G22.mp3", text: "חזקים בדיבורים!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.635, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 153.46 }, { id: "G25", file: "assets/voices/G25.mp3", text: "אה, אה, סליחה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.28, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • הערה של יו״ר הישיבה בנוגע לכללי הפנייה.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 5.4 }, { id: "G22b", file: "assets/voices/G22b.mp3", text: "ומה קרה? הוא נפל!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.644, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 135.94 }, { id: "G22c", file: "assets/voices/G22c.mp3", text: "בוא, בוא תשמע את מה שיש לי להגיד לך!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.36, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • פנייה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 129.673 }, { id: "G21b", file: "assets/voices/G21b.mp3", text: "אני מכירה ערסים!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.295, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • בתגובה למירב בן ארי, שנשמעת ברקע.", archive: "https://vod-progressive.ynethd.com/0626/gotlib_to_ben_ari_1080p.mp4", start: 18.455 }, { id: "G23b", file: "assets/voices/G23b.mp3", text: "יש שינויים בדרך, יש הפתעות.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.43, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • הערה על נוסח הנאום בפתח דבריו.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 14.357 }, { id: "G23c", file: "assets/voices/G23c.mp3", text: "יש לי שאלה אחת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.31, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • פתיח לשאלה שהפנה לממשלה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 20.8 }, { id: "G25b", file: "assets/voices/G25b.mp3", text: "יאללה, יאללה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.555, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לנואם לאחר קריאה שלישית לסדר.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 76.474 }, { id: "G26", file: "assets/voices/G26.mp3", text: "אני מאוד שמחה להיות פה.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.226, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • ברכת פתיחה לוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5071.56 }, { id: "G34", file: "assets/voices/G34.mp3", text: "שלום", credit: "ארכיון הבית הלבן • נחלת הכלל", source: "https://obamawhitehouse.archives.gov/photos-and-video/video/interview-president-yonit-levi-israeli-tv", license: "https://obamawhitehouse.archives.gov/copyright", duration: 0.432, context: "יונית לוי • פנייה בעברית בפתיחת ראיון עם נשיא ארצות הברית • 13.07.2010 • Public Domain", archive: "https://obamawhitehouse.archives.gov/videos/2010/July/071310_IsraeliTV.mp3", start: 2.841 }, { id: "G21c", file: "assets/voices/G21c.mp3", text: "אני רוצה להבין!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.014, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • במהלך הדיון בבקשת החסינות.", archive: "https://vod-progressive.ynethd.com/0626/0906261004_gotlib_vaadanew_1080p.mp4", start: 14.414 }, { id: "G21d", file: "assets/voices/G21d.mp3", text: "מה חשבת לעצמך?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhjsvszzg", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.189, context: "טלי גוטליב • ועדת הכנסת • 09.06.2026 • במהלך הדיון בבקשת החסינות.", archive: "https://vod-progressive.ynethd.com/0626/0906261004_gotlib_vaadanew_1080p.mp4", start: 18.017 }, { id: "G22d", file: "assets/voices/G22d.mp3", text: "באמת משעמם לו.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.4, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 134.21 }, { id: "G22e", file: "assets/voices/G22e.mp3", text: "מה הוא עושה?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.861, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 139.538 }, { id: "G22f", file: "assets/voices/G22f.mp3", text: "הדברן הגדול!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.293, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 149.587 }, { id: "G22g", file: "assets/voices/G22g.mp3", text: "רק לדבר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/ryX5ZywOD", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.057, context: "מירי רגב • מליאת הכנסת • 28.10.2020 • דברי תשובה לבצלאל סמוטריץ׳.", archive: "https://progressive-video-ynet.ynethd.com/1020/2bff8019e9ede79718fd4236e0eb9d35-hd720.mp4", start: 152.3 }, { id: "G23d", file: "assets/voices/G23d.mp3", text: "יש דבר כזה?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.06, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 44.891 }, { id: "G23e", file: "assets/voices/G23e.mp3", text: "אני לא מכיר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.08, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 49.8 }, { id: "G23f", file: "assets/voices/G23f.mp3", text: "בוא נמתן את הוויכוח.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.826, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 70.785 }, { id: "G23g", file: "assets/voices/G23g.mp3", text: "לפני כמה עשרות שנים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.847, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 96.974 }, { id: "G23h", file: "assets/voices/G23h.mp3", text: "לא רומסים ולא נרמסים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.863, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 117.897 }, { id: "G23i", file: "assets/voices/G23i.mp3", text: "מבחינה משפטית!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.46, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 130.25 }, { id: "G23j", file: "assets/voices/G23j.mp3", text: "אני אעשה זאת, כי זה דרוש.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/byhzkx0u11g", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.71, context: "בנימין נתניהו • מליאת הכנסת • 02.02.2026 • נאום על האיזון בין הרשויות.", archive: "https://vod-progressive.ynethd.com/0226/020226_bb_lapid_2_1080p.mp4", start: 133.24 }, { id: "G23k", file: "assets/voices/G23k.mp3", text: "איך הצלחתם?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.49, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 27.95 }, { id: "G23l", file: "assets/voices/G23l.mp3", text: "בזמן כל כך קצר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.02, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 30.56 }, { id: "G23m", file: "assets/voices/G23m.mp3", text: "לקלקל כל כך מהר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.93, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 82.06 }, { id: "G23n", file: "assets/voices/G23n.mp3", text: "ומה עשיתם אתם?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.967, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 133.79 }, { id: "G23o", file: "assets/voices/G23o.mp3", text: "אדוני היושב ראש.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.637, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 0.24 }, { id: "G23p", file: "assets/voices/G23p.mp3", text: "ידידיי חברי הכנסת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.657, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 4.403 }, { id: "G23q", file: "assets/voices/G23q.mp3", text: "פי מאה!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.879, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 165.689 }, { id: "G23r", file: "assets/voices/G23r.mp3", text: "למען השם!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.507, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 181.03 }, { id: "G23s", file: "assets/voices/G23s.mp3", text: "מה אתם עושים?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.998, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 182.679 }, { id: "G23t", file: "assets/voices/G23t.mp3", text: "והתשובה היא...", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.408, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 211.756 }, { id: "G23u", file: "assets/voices/G23u.mp3", text: "אתם לא עושים כלום!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.446, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 213.394 }, { id: "G23v", file: "assets/voices/G23v.mp3", text: "בלימה רכה.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/bk0bl2fpd", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.608, context: "בנימין נתניהו • מליאת הכנסת • 12.07.2021 • נאום במסגרת דיון במליאה.", archive: "https://progressive-video-ynet.ynethd.com/0721/c8ec98f240294562140576619bae3c0f-hd720.mp4", start: 220.378 }, { id: "G25c", file: "assets/voices/G25c.mp3", text: "מקובל לומר.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.307, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 7.762 }, { id: "G25d", file: "assets/voices/G25d.mp3", text: "והוא נקרא שלוש פעמים.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.612, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 168.264 }, { id: "G25e", file: "assets/voices/G25e.mp3", text: "אני מבקש להוציא אותו מהאולם.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 2.32, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 161.1 }, { id: "G25f", file: "assets/voices/G25f.mp3", text: "פעם שלישית!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.ynet.co.il/news/article/s1odffhco", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.764, context: "אחמד טיבי • מליאת הכנסת • 26.07.2021 • יו״ר הישיבה פונה לחברי הכנסת. בחלק מהקטעים נשמעים גם קולות מהאולם.", archive: "https://progressive-video-ynet.ynethd.com/0721/67403c6ffdd83e4164fd37636c234813-hd720.mp4", start: 73.966 }, { id: "G26b", file: "assets/voices/G26b.mp3", text: "סוף סוף!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.942, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5096.478 }, { id: "G26c", file: "assets/voices/G26c.mp3", text: "הגעתי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.812, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5099.027 }, { id: "G26d", file: "assets/voices/G26d.mp3", text: "החתימו אותי על הטופס.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.37, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5100.82 }, { id: "G26e", file: "assets/voices/G26e.mp3", text: "כלום ושום דבר!", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.119, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5122.99 }, { id: "G26f", file: "assets/voices/G26f.mp3", text: "וצילמתי לסטורי שלי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.279, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5129.871 }, { id: "G26g", file: "assets/voices/G26g.mp3", text: "אני משפיענית רשת.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.037, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5131.131 }, { id: "G26h", file: "assets/voices/G26h.mp3", text: "וכולם רשמו לי.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.019, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5134.406 }, { id: "G26i", file: "assets/voices/G26i.mp3", text: "איך את מקפלת את הרגליים?", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 1.659, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5135.416 }, { id: "G26j", file: "assets/voices/G26j.mp3", text: "וכולם היו בהלם.", credit: "באדיבות ערוץ כנסת 99", source: "https://www.knesset.tv/committees/committee-on-the-status-of-women-and-gender-equality/video/48289/", license: "https://www.knesset.tv/documents/terms-and-privacy/", duration: 0.878, context: "עינב בובליל • הוועדה לקידום מעמד האישה ולשוויון מגדרי • 16.01.2023 • מתוך עדות אישית בפני הוועדה.", archive: "https://api.bynetcdn.com/Redirector/knesset/manifest/V_Isha-160123-1034-PART1_167389781099/HLS/playlist.m3u8?tn=&ts=1673901059", start: 5140.166 }, { id: "X02", file: "assets/pinto/X02.mp3", text: "בוא נראה אם אתה חי או מת.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.08, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 566.62 }, { id: "X02b", file: "assets/pinto/X02b.mp3", text: "מה, מה הלוז?", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.735, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 569.055 }, { id: "X02c", file: "assets/pinto/X02c.mp3", text: "לעולם לא.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.752, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 528.3 }, { id: "X02d", file: "assets/pinto/X02d.mp3", text: "אין לי דוד עשיר שיביא לי כספים.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.72602, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1841.679 }, { id: "X02e", file: "assets/pinto/X02e.mp3", text: "אין לי כלום.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 0.549, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1843.455 }, { id: "X02f", file: "assets/pinto/X02f.mp3", text: "אלוהים דואג לכולם.", credit: "הברזייה • בר זגה, ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", duration: 1.052, context: "אודיה פינטו בשיחה עם בר זגה בתוכנית הברזייה. קטע דיבור קצר מתוך הריאיון, בהקשר משחקי דמיוני.", archive: "https://traffic.omny.fm/d/clips/de0f04c1-f777-4661-b029-af6d01426cad/73069524-c0c4-4ec1-b655-af7800691ad1/54e87599-3714-481f-8082-b3240093c68c/audio.mp3?download=true", start: 1846.36 }, { id: "G36", file: "assets/einat/G36.mp3", text: "אני מתה!", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.109, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הופעה בנעליים קטנות ממידתה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3055.423, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "c5dc2fb4038566bfe32c5de2249cd18f583988d97cceecf1e8314946676bb566" }, { id: "G36b", file: "assets/einat/G36b.mp3", text: "מכינה בצק.", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.68, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הכנת בצק ופעילויות אחרות בלילה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 2742.601, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "69f55ebc12ecef810723a8e20c554b4f602e39656f3542a485addc9c06259f15" }, { id: "G36c", file: "assets/einat/G36c.mp3", text: "יאללה בלגן!", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 1.052, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מתארת צד רציני בדמותה לצד הדימוי של מי שעושה שמח.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3475.004, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "0c173198dbeeab9502cef1bcb612f0584a55d42acc0589abf172f1690665dfc3" }, { id: "G36d", file: "assets/einat/G36d.mp3", text: "קטן קטן.", credit: "בית הפודיום • חצי הכוס המלאה 38", source: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", license: "https://hapodium.com/podcast/שמחה-כדרך-חיים-עם-עינת-שרוף-חצי-הכוס-המ/", duration: 0.997, context: "עינת שרוף • שיחה עם שלמור שטרוזמן, חצי הכוס המלאה, פרק 38 • 12.11.2024 • מספרת על הופעה בנעליים קטנות ממידתה.", archive: "https://traffic.megaphone.fm/POLTD9651345228.mp3?updated=1731346972", start: 3051.563, rights: "כל הזכויות שמורות לבית הפודיום. לא אותר רישיון להפצה חוזרת.", timing: "מיקום משוער בקובץ הפיד, לאחר הסרת גודל תג ID3. ייתכנו הבדלים בין נגנים.", sha256: "83fa0931ced5132c395272a42a4dc7d33f2ced41da139ceab1467eb94f67ae16" }, { id: "G36e", file: "assets/burekas/G36e.mp3", video: "assets/burekas/G36e.webm", text: "תפוח אדמה או גבינה? מה אתה אומר?", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 2.58, start: 0.43 }, { id: "G36f", file: "assets/burekas/G36f.mp3", video: "assets/burekas/G36f.webm", text: "מי רוצה בורקס?", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 1.657, start: 14.58 }, { id: "G36g", file: "assets/burekas/G36g.mp3", video: "assets/burekas/G36g.webm", text: "לא יכול להיות.", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 1.264, start: 21.88 }, { id: "G36h", file: "assets/burekas/G36h.mp3", video: "assets/burekas/G36h.webm", text: "[שיעול וצחוק]", credit: "האח הגדול • רשת 13", source: "https://www.tiktok.com/@eliya_here/video/7399243978324921607", context: "עינת שרוף • שחזור הבורקס בבית האח הגדול. קטע מתוך הקובץ שסיפק עומר, בעריכת אורך ומסגור. קישור לסרטון של ‎@eliya_here.", duration: 2.84, start: 23.91 }, { id: "G01", text: "ואז קניתי את הספר", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/bc30e02f-755a-4aa8-9737-b10a008aff58", context: "ארז טל • ynet, מחוץ לפריים עם רן בוקר • ״לבכות זה לא לעשות את העבודה״: ארז טל על מלחמה וטלוויזיה", start: 301.08, file: "assets/cameos/G01.mp3", duration: 1.07 }, { id: "G02", text: "אל תעשה בעיות כלכליות במאפייה", credit: "mako, הקלט כסדרה", source: "https://omny.fm/shows/mako/591df1c8-aa9e-4530-9cc7-b07200c376eb", context: "אסי עזר • mako, הקלט כסדרה • אסי עזר (להיות איתה)", start: 305.19, file: "assets/cameos/G02.mp3", duration: 1.6 }, { id: "G03", text: "זה נשמע פחות סביר", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/3d4ee2d9-13db-4099-b734-af8f00bfc2ae", context: 'רותם סלע • ynet, מחוץ לפריים עם רן בוקר • מאחורי הקלעים עם רותם סלע: "להיות מנחה לא הייתה שאיפת חיי"', start: 312.91, file: "assets/cameos/G03.mp3", duration: 1.21 }, { id: "G04", text: "ויום אחד", credit: "מגזין מעריב", source: "https://omny.fm/shows/magazinemaariv/9505bc2a-c433-44c2-9602-b35100790cfb", context: "צדי צרפתי • מגזין מעריב • צדי צרפתי בריאיון חשוף מאי פעם", start: 308.72, file: "assets/cameos/G04.mp3", duration: 0.764 }, { id: "G05", text: "אני רוצה עוד", credit: "המעבדה להגשמת חלומות עם יובל אברמוביץ׳", source: "https://omny.fm/shows/audioteryabram/088", context: "מיכל ינאי • המעבדה להגשמת חלומות עם יובל אברמוביץ׳ • הרשימה של מיכל ינאי", start: 301.56, file: "assets/cameos/G05.mp3", duration: 1.26 }, { id: "G06", text: "לא היה דבר כזה מלוכלך", credit: "רדיו תל אביב 102FM, תכנית הספורט של ישראל", source: "https://www.102fm.co.il/sport/312050", context: "אופירה אסייג • רדיו תל אביב 102FM, תכנית הספורט של ישראל • לי נוף גזית, ONE עם הפרטים על המשבר בין בעלי מכבי ת''א רקאנטי ופדרמן והאם מישהו יזוז הצידה וימכור את חלקו, יום רביעי, 05 במרץ, 2025", start: 74.453, file: "assets/cameos/G06.mp3", duration: 2.11 }, { id: "G07", text: "איזה שקר?", credit: "103FM, סג״ל וברקו", source: "https://omny.fm/shows/103fmerelsegal/33dc0406-9aba-47c0-8fdd-b52e00a7836b", context: "אייל ברקוביץ׳ • 103FM, סג״ל וברקו • אוהדי הכדורגל ירדו לאיילון?", start: 120.575, file: "assets/cameos/G07.mp3", duration: 0.736 }, { id: "G08", text: "אני לא מאמינה בזה", credit: "ynet, הברזייה עם בר זגה", source: "https://omny.fm/shows/barzaga/100", context: "מעיין אדם • ynet, הברזייה עם בר זגה • מעיין אדם: מציעים 100 אלף שקל בחודש, מי לא תיקח? אני לא לוקחת", start: 306.86, file: "assets/cameos/G08.mp3", duration: 1.22 }, { id: "G09", text: "ואיך אני יודעת את זה?", credit: "ynet, הברזייה עם בר זגה", source: "https://omny.fm/shows/barzaga/2dedb828-78fe-4bd8-a1d9-b35f006e284c", context: 'אביבית בר זוהר • ynet, הברזייה עם בר זגה • אביבית בר זוהר: "לא קל להפיל שני תינוקות. ועדיין אני אומרת תודה לקדוש ברוך הוא. יודעת שמחכה לי משהו מדהים"', start: 318.45, file: "assets/cameos/G09.mp3", duration: 1.4 }, { id: "G10", text: "אני אשאל אותך", credit: "הארץ, 25 שעות ביממה עם רותי רודנר", source: "https://omny.fm/shows/25hrs/8-mixdown-1", context: "גיא פינס • הארץ, 25 שעות ביממה עם רותי רודנר • גיא פינס בודק אם רותי רודנר באמת עומדת בזמנים | פרק 8", start: 534.925, file: "assets/cameos/G10.mp3", duration: 1.44 }, { id: "G11", text: "פעם אחת! פעם אחת!", credit: "לשבת לקחת • נדב בורנשטיין וכפיר ארביב", source: "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e30icrc", context: "ישראל אהרוני, חלק א׳ | לשבת לקחת", start: 938.656, file: "assets/cameos/G11.mp3", duration: 1.964 }, { id: "G12", text: "למשל, יש שמה צ׳ורבה.", credit: "לשבת לקחת • נדב בורנשטיין וכפיר ארביב", source: "https://podcasters.spotify.com/pod/show/nadvav/episodes/ep-e3f5lkv", context: "חיים כהן (״יפו תל אביב״), חלק א׳ | לשבת לקחת", start: 880.6, file: "assets/cameos/G12.mp3", duration: 1.87 }, { id: "G13", text: "אני זכיתי!", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/7b9e1b0a-07f2-4509-a346-b11500e98e8b", context: "מיכל אנסקי • הברזייה עם בר זגה", start: 182.448, file: "assets/cameos/G13.mp3", duration: 0.637 }, { id: "G14", text: "אז אתה מבין שאסור לך לשנות כלום", credit: "כאן, בין השמשות עם דב אלבוים", source: "https://podcasts.apple.com/il/podcast/%D7%A4%D7%A8%D7%A9%D7%AA-%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%A2%D7%9D-%D7%90%D7%99%D7%99%D7%9C-%D7%A9%D7%A0%D7%99/id1309121036?i=1000401760026&uo=4", context: "אייל שני • כאן, בין השמשות • פרשת תולדות | עם אייל שני", start: 301.506, file: "assets/cameos/G14.mp3", duration: 2.343 }, { id: "G15", text: "רק סרטוני אוכל.", credit: "mako • Eats", source: "https://omny.fm/shows/eatsmako/e629f8a1-59e6-47ae-8a9e-b466001586ce", context: "קרין גורן • mako Eats עם ריטה גולדשטיין", start: 199.992, file: "assets/cameos/G15.mp3", duration: 1.13 }, { id: "G16", text: "מה אתה קורא פה?", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/29bar1", context: "מיקי בוגנים • הברזייה עם בר זגה", start: 1228.806, file: "assets/cameos/G16.mp3", duration: 0.936 }, { id: "G17", text: "רציתי שזה כבר יקרה.", credit: "ynet • הברזייה", source: "https://omny.fm/shows/barzaga/barzaga145", context: "פנינה רוזנבלום • הברזייה עם בר זגה", start: 190.339, file: "assets/cameos/G17.mp3", duration: 1.513 }, { id: "G18", text: "לאן אתה רוצה לחלץ אותי?", credit: "ישראל היום • סויסה + 1", source: "https://omny.fm/shows/swisaplusone/c88ac7dc-ce8b-428c-afe3-b30f0071d21a", context: "ניקול ראידמן • סויסה + 1 • ערן סויסה", start: 191.945, file: "assets/cameos/G18.mp3", duration: 1.274 }, { id: "G19", text: "What can we do to help?", credit: "National Geographic • The Making Of, episode 24", source: "https://omny.fm/shows/national-geographic-consider-this/episode-24-impact-with-gal-gadot-behind-the-scenes", context: "גל גדות • National Geographic • The Making Of, episode 24 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 242.24, file: "assets/cameos/G19.mp3", duration: 1.495 }, { id: "G20", text: "תרגיע, תרגיע, תרגיע!", credit: "הורים. ילדים. יחסים • מיכל דליות ושרון פאר", source: "https://podcasters.spotify.com/pod/show/sharon6632/episodes/32---e26k859", context: "יעל בר זוהר • הורים. ילדים. יחסים • מיכל דליות ושרון פאר • פרק 32, מספרת איך הרגיעה את בנה אחרי שחש צורך להגן על אחיו", start: 1862.95, file: "assets/cameos/G20.mp3", duration: 1.332 }, { id: "G24", text: "פסיכולוגית!", credit: "וואלה חדשות • ההקלטה משנת 2009", source: "https://www.walla.co.il/news/israel/3130767", context: "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 57.426, file: "assets/cameos/G24.mp3", duration: 1.939 }, { id: "G24b", text: "זהו!", credit: "וואלה חדשות • ההקלטה משנת 2009", source: "https://www.walla.co.il/news/israel/3130767", context: "שרה נתניהו • וואלה חדשות • ההקלטה משנת 2009 • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 61.065, file: "assets/cameos/G24b.mp3", duration: 0.638 }, { id: "G26k", text: "לא, בחיים לא.", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/44feaa91-2417-4a8d-ac78-b052011152f2", context: "עינב בובליל • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1260.39, file: "assets/cameos/G26k.mp3", duration: 1.17 }, { id: "G27", text: "מאוד אמוציונלי", credit: "ynet • מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/31f486f8-c8cb-42ad-80bf-b07500f7af2e", context: "אילנית לוי • ynet • מחוץ לפריים עם רן בוקר • על החשיפה המשפחתית לצילומים", start: 458.498, file: "assets/cameos/G27.mp3", duration: 1.13 }, { id: "G28", text: "יש לי מטוס פרטי", credit: "מה קשור עושים פודקאסט", source: "https://podcasters.spotify.com/pod/show/-82377/episodes/--e2ek1l0", context: "נסרין קדרי • מה קשור עושים פודקאסט • סיפור על הצעת טיסה לחו״ל", start: 1627.674, file: "assets/cameos/G28.mp3", duration: 1.18 }, { id: "G29", text: "הם חייבים לדעת", credit: "סויסה + 1 • ערן סויסה", source: "https://omny.fm/shows/swisaplusone/7bf480c8-6aa1-4486-80ec-b27100dfdf79", context: "בר רפאלי • סויסה + 1 • ערן סויסה • על הורות משותפת", start: 793.688, file: "assets/cameos/G29.mp3", duration: 1.24 }, { id: "G30", text: "הוא שכנע אותי לרגע", credit: "קשת 12 • אינטימי עם רפי רשף", source: "https://omny.fm/shows/intimi/05f92b9d-3733-44a7-98a8-adf900e37dd6", context: "אילנה דיין • קשת 12 • אינטימי עם רפי רשף • תשובה על התמודדות עם ביקורת", start: 356.692, file: "assets/cameos/G30.mp3", duration: 1.256 }, { id: "G31", text: "נחשים מאיזה סוג?", credit: "אבא (כמעט) מושלם • חיים אתגר", source: "https://podcasters.spotify.com/pod/show/boxy5/episodes/-------2-e3n8vvu", context: "חיים אתגר • אבא (כמעט) מושלם • חיים אתגר • מראיין את צביקה הדר על חיות המחמד בביתו, פרק 2", start: 126.8, file: "assets/cameos/G31.mp3", duration: 1.17 }, { id: "G32", text: "תשמע, דסקסנו את זה ארוכות", credit: "103FM • אראל סג״ל", source: "https://103fm.cyberserve.co.il/programs/media.aspx?ZrqvnVq=IDDKDL&c41t4nzVQ=FJE&gntVQ=IDEG", context: "גיא לרר • 103FM • אראל סג״ל • על חלוקת התרומות שנאספו לצורך מענקים", start: 75.764, file: "assets/cameos/G32.mp3", duration: 1.66 }, { id: "G33", text: "מה אתם שומעים?", credit: "חדשות 12 • אחד ביום", source: "https://omny.fm/shows/ehadbeyom/04f0b9a6-c0bb-47fc-871b-b09d017b1219", context: "דני קושמרו • חדשות 12 • אחד ביום • על שאלות בזמן שידור לעדים לאירועי 7 באוקטובר", start: 460.737, file: "assets/cameos/G33.mp3", duration: 0.87 }, { id: "G35", text: "אומרים רבותיי", credit: "חדשות 12 • אחד ביום", source: "https://omny.fm/shows/ehadbeyom/206bf018-247c-4d01-b8b5-b135014b39eb", context: "מנחם הורוביץ • חדשות 12 • אחד ביום • על השיבה לקריית שמונה", start: 449.412, file: "assets/cameos/G35.mp3", duration: 0.959 }, { id: "G37", text: "הרבה, הרבה, הרבה שתייה", credit: "וואלה סלבס, ריאיון רחוב", source: "https://celebs.walla.co.il/item/3039930", context: "עדן בן זקן • וואלה סלבס, ריאיון רחוב • עדן בן זקן מדברת על הצעת הנישואים", start: 17.63, file: "assets/cameos/G37.mp3", duration: 1.72 }, { id: "G38", text: "יש ביקורות על כל דבר", credit: "ישראל היום, סויסה + 1 עם ערן סויסה", source: "https://omny.fm/shows/swisaplusone/d19dd7f3-daa0-4747-97be-b2ba00c6494a", context: "נועה קירל • ישראל היום, סויסה + 1 עם ערן סויסה • נועה קירל אצל ערן סויסה", start: 307.2, file: "assets/cameos/G38.mp3", duration: 1.356 }, { id: "G39", text: "היה איזה נתק בתקשורת", credit: "וואלה! תרבות • ועדת תרבות", source: "https://e.walla.co.il/item/3566031", context: "סטטיק • וואלה! תרבות • ועדת תרבות • על התקשורת עם הצוות האמריקאי, 14.3.2023", start: 715.198, file: "assets/cameos/G39.mp3", duration: 0.98 }, { id: "G40", text: "מה נראה לך, באתי לעשות פה?", credit: "ynet • רן בוקר, ריאיון עם רעות ברזילי", source: "https://www.ynet.co.il/articles/0%2C7340%2CL-5602193%2C00.html", context: "דנה אינטרנשיונל • ynet • רן בוקר, ריאיון עם רעות ברזילי • בשיחה עם כתבת חדשות קשת, 3.10.2019", start: 23.896, file: "assets/cameos/G40.mp3", duration: 1.345 }, { id: "G41", text: "וזה פתח לי עולם שלם.", credit: "הקלט כסדרה • mako", source: "https://omny.fm/shows/mako/5a38348b-7c70-48a3-a1ee-aea50103d5bb", context: "אדיר מילר • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 173.445, file: "assets/cameos/G41.mp3", duration: 1.7 }, { id: "G42", text: "תרגיע.", credit: "הקלט כסדרה • mako", source: "https://omny.fm/shows/mako/3fbd02cb-d31d-449c-80eb-aed90044ed97", context: "שלום אסייג • הקלט כסדרה • mako • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 977.453, file: "assets/cameos/G42.mp3", duration: 0.399 }, { id: "G43", text: "Really?", credit: "StandUp4Israel עם שחר חסון ויוחאי ספונדר", source: "https://omny.fm/shows/standup4israel/lior-suchard-ez", context: "שחר חסון • StandUp4Israel עם שחר חסון ויוחאי ספונדר • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 171.3, file: "assets/cameos/G43.mp3", duration: 0.482 }, { id: "G44", text: "היה משהו פיצי וזה...", credit: "אינטימי עם רפי רשף • קשת", source: "https://omny.fm/shows/intimi/a4f2df75-5190-4509-9b2b-ae480165f942", context: "שני כהן • אינטימי עם רפי רשף • קשת • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 172.103, file: "assets/cameos/G44.mp3", duration: 2.032 }, { id: "G45", text: "באמת אין חוקים בזה.", credit: "מחוץ לפריים עם רן בוקר • ynet", source: "https://omny.fm/shows/ranbo/708a9d0e-1155-4ff4-8fc2-aff80082aa28", context: "אנה זק • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 419.96, file: "assets/cameos/G45.mp3", duration: 1.029 }, { id: "G46", text: "אולי, אולי לא יודעת, אולי נפלט לי.", credit: "שניים עד ארבע • 103FM", source: "https://omny.fm/shows/103fm-2-4/8-2026", context: "מרגלית צנעני • שניים עד ארבע • 103FM • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 216.845, file: "assets/cameos/G46.mp3", duration: 1.61 }, { id: "G47", text: "[צחוק]", credit: "אחד על אחד עם אסף ליברמן • כאן", source: "https://omny.fm/shows/1-1-one-plus-one-with-asaf-liberman/108-1-1", context: "נינט טייב • אחד על אחד עם אסף ליברמן • כאן • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 177.725, file: "assets/cameos/G47.mp3", duration: 2 }, { id: "G48", text: "כל המדינה בית משוגעים.", credit: "מחוץ לפריים עם רן בוקר • ynet", source: "https://omny.fm/shows/ranboker/2fded267-d113-4be2-9e2b-af0a00e107cc", context: "צביקה הדר • מחוץ לפריים עם רן בוקר • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 302.42, file: "assets/cameos/G48.mp3", duration: 1.63 }, { id: "G49", text: "אני לא אקורדיון.", credit: "אנה מחפשת חברים", source: "https://omny.fm/shows/anna/0569edfe-8752-4899-a435-aea400c43611", context: "מירי מסיקה • אנה מחפשת חברים • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 273.332, file: "assets/cameos/G49.mp3", duration: 1.023 }, { id: "G50", text: "לא רצו אותי.", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/eb672cba-c416-43a4-8ba3-b1bd00d95977", context: "יובל שם טוב • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 167.425, file: "assets/cameos/G50.mp3", duration: 0.85 }, { id: "X01", text: "אלא להפך, לשמוח", credit: "ynet, מחוץ לפריים עם רן בוקר", source: "https://omny.fm/shows/ranbo/b8fcf451-6c14-4159-a90b-b06700e7294e", context: "טל מוסרי • ynet, מחוץ לפריים עם רן בוקר • טל מוסרי: ״הייתי עם מאבטח אחרי שעזבתי את ערוץ הילדים. פחד אלוהים״", start: 304.72, file: "assets/cameos/X01.mp3", duration: 1.38 }, { id: "X02g", text: "ראבק!", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", context: "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1220.575, file: "assets/cameos/X02g.mp3", duration: 0.62 }, { id: "X02h", text: "מה זה?!", credit: "הברזייה עם בר זגה • ynet", source: "https://omny.fm/shows/barzaga/54e87599-3714-481f-8082-b3240093c68c", context: "אודיה פינטו • הברזייה עם בר זגה • ynet • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 1231.025, file: "assets/cameos/X02h.mp3", duration: 0.494 }, { id: "X03", text: "It was very kind of weird.", credit: "MYX • MYXclusive Interview, 2004 • Internet Archive", source: "https://archive.org/details/myxclusive-interview-britney-spears-2004", context: "בריטני ספירס • MYX • MYXclusive Interview, 2004 • Internet Archive • קטע דיבור מתוך שיחה. השיבוץ בעלילה בדיוני.", start: 62.082, file: "assets/cameos/X03.mp3", duration: 0.993 }, { id: "funeral", text: "", duration: 5 }, { id: "soil", text: "", duration: 1.2 }, { id: "spring", text: "", duration: 1.1 }, { id: "wedding", text: "", duration: 2 }, { id: "clinic", text: "", duration: 1.5 }, { id: "ghost", text: "", duration: 2.4 }, { id: "story1", text: "הגיע החשבון. אלון העדיף למות.", duration: 2.572, folder: "plot" }, { id: "story2", text: "אמא פתחה לו את הטלפון. הלך עליו.", duration: 2.688, folder: "plot" }, { id: "story3", text: "איפה הבורקס? אנחנו פה מהבוקר!", duration: 2.548, folder: "plot" }, { id: "story4", text: "פרצוף חדש, אותו מינוס.", duration: 1.975, folder: "plot" }, { id: "story5", text: "מי משלם על החרא הזה?", duration: 2.038, folder: "plot" }, { id: "story6", text: "אמא שלחה לב. תברחו.", duration: 2.07, folder: "plot" }, { id: "story7", text: "המנוח נתפס גונב מהסופר.", duration: 2.138, folder: "plot" }, { id: "story8", text: "מי הזמין את המת לחתונה?", duration: 2.033, folder: "plot" }, { id: "story9", text: "גם בגיהינום משלמים ועד בית.", duration: 2.377, folder: "plot" }, { id: "story10", text: "מזל טוב אלון! הטיפ עליך.", duration: 2.338, folder: "plot" }, { id: "zfirst", text: "זיו, בעלו של אלון, מסר בתגובה.", duration: 2.922, folder: "zivvo" }, { id: "zmid", text: "זיו מצא את המנוח מחובר בווטסאפ.", duration: 2.816, folder: "zivvo" }, { id: "zbig", text: "זיו שילם. בכרטיס המשותף!", duration: 2.705, folder: "zivvo" }, { id: "zend", text: "אלון, זיו אוהב אותך. גם בתשלומים.", duration: 3.486, folder: "zivvo" }, { id: "crumbs", duration: 1.8, text: "", folder: "comedy" }, { id: "cash", duration: 0.85, text: "", folder: "comedy" }, { id: "honk", duration: 0.7, text: "", folder: "comedy" }, { id: "zcut1", text: "אני זיו, בעלו של המנוח. הוא ביקש שאבכה רק אחרי שמוודאים שיש חניה.", duration: 6.72, folder: "confession" }, { id: "zcut2", text: "רגע, אמא שלו בפנים. אם היא רואה מה שמור תחת ״בדיקות דם״, קוברים גם אותי.", duration: 6.93, folder: "confession" }, { id: "zcut3", text: "בקושי סגרו את הקבר, וכבר קיבלתי הודעה מאלון. תשמור לי שניים מהפינה.", duration: 6.95, folder: "confession" }, { id: "zcut4", text: "עקבתי אחרי הפירורים עד איסטנבול. הוא שילם על אף חדש בצ׳קים מהשבעה.", duration: 7, folder: "confession" }, { id: "zcut5", text: "ביקשתי דקת דומייה. אחרי ארבע שניות קיבלתי טלפון. תבוא לקחת את בעלך, הוא מפריע.", duration: 6.84, folder: "confession" }, { id: "zcut6", text: "אמא שלו כתבה לי ״תיהנו״. בלי סימן קריאה. אני אורז תיק ובורח מהארץ.", duration: 6.81, folder: "confession" }, { id: "zcut7", text: "המניאק נעלם לשבוע. את מי הוא שם כאיש קשר בקופה העצמית? את האלמן שלו.", duration: 7.46, folder: "confession" }, { id: "zcut8", text: "הוא נשבע שזה מישהו שדומה לו. כפרה, יש לנו מגנט שלך מחזיק את הזר של עצמך.", duration: 6.87, folder: "confession" }, { id: "zcut9", text: "עשינו סיאנס. שאלתי אם הוא איתי. הכוס זזה עד הכיור. גם בתור רוח הוא משאיר לי כלים.", duration: 7.01, folder: "confession" }, { id: "zcut10", text: "שישים ושישה אלונים, ורק אחד השאיר לי פתק. חיים שלי, תחזיק לי שנייה את הארנק.", duration: 7.01, folder: "confession" }, { id: "cutaway1", text: "רגע לפני שכיסו אותו, הטלפון של אלון נפתח בזיהוי פנים. אמא לקחה אותו. עכשיו הוא באמת מת.", duration: 7.25, folder: "script" }, { id: "cutaway2", text: "בתיקייה הסודית אמא מצאה סרטון של אלון, מזמין מגשי אירוח לשבעה של עצמו.", duration: 7.15, folder: "script" }, { id: "cutaway3", text: "זיו נתן ביס בבורקס. בפנים היה כרטיס טיסה לאיסטנבול. על שם המנוח.", duration: 7.44, folder: "script" }, { id: "cutaway4", text: "בביקורת הדרכונים היו לאלון שני אפים ושום הסבר. הוקמה ועדת חקירה.", duration: 7.38, folder: "script" }, { id: "cutaway5", text: "הדיון נסגר מחוסר ראיות. ואז הגיעה הודעה אחת מאמא. כולם חזרו לשבת.", duration: 7.09, folder: "script" }, { id: "cutaway6", text: "להודעה צורפה קבלה מהסופר. אלון קנה נר נשמה, וצבר נקודות במועדון.", duration: 6.98, folder: "script" }, { id: "cutaway7", text: "המצלמות תפסו אותו יוצא עם זר פרחים. זיו עקב אחריו עד אולם אירועים.", duration: 7.14, folder: "script" }, { id: "cutaway8", text: "על גב המגנט נכתב, אם אתם רוצים לדבר איתי, תביאו כוס ותכבו את האור.", duration: 7.26, folder: "script" }, { id: "cutaway9", text: "הכוס זזה לבד וכתבה, אני כאן. ואז נשמעו שישים ושש דפיקות בדלת.", duration: 7.32, folder: "script" }, { id: "cutaway10", text: "בסוף כולם הגיעו ליום ההולדת. זיו ביקש חשבון. אלון, אפילו אל תחשוב על זה.", duration: 7.28, folder: "script" }, { id: "premiere", text: "יום הולדת לאלון. זיו הזמין את כולם למסעדה. המלצר הביא חשבון. אלון ביקש לחלק. לשניים? לא. לעולם הזה ולעולם הבא. האמבולנס טס לבית החולים. אתם שומעים את זה? הפגנה. כל מי ששילם על אלון אי פעם, הגיע. המשטרה ספרה עשרים אלף איש. זיו אומר שזה רק השולחן שלהם. במיון חתכו לו את החולצה. זיו ביקש שישמרו את הפתק להחלפה. אין דופק. רגע. לזיו יש רעיון אחרון. אלון! על חשבון הבית! טיפ לא כלול. הלך. זיו בטוח שאלון מזייף. הוא צריך אתכם כדי להוכיח את זה. עשרה פרקים. אחד על העכבר. כל השאר מומחים בדיעבד. קוראים את ההוראות, וכשמוכנים לוחצים על ״התחל משחק״. ועכשיו, שקט בבקשה. המנוח מקליט הודעה קולית.", duration: 61.33, folder: "script" }, { id: "road", text: "", duration: 14, folder: "script" }, { id: "ward", text: "", duration: 16, folder: "script" }];
 
   // <define:GUESTS>
   var define_GUESTS_default = [{ id: "G01", file: "assets/guests/G01.webp", name: "ארז טל" }, { id: "G02", file: "assets/guests/G02.webp", name: "אסי עזר" }, { id: "G03", file: "assets/guests/G03.webp", name: "רותם סלע" }, { id: "G04", file: "assets/guests/G04.webp", name: "צדי צרפתי" }, { id: "G05", file: "assets/guests/G05.webp", name: "מיכל ינאי" }, { id: "G06", file: "assets/guests/G06.webp", name: "אופירה אסייג" }, { id: "G07", file: "assets/guests/G07.webp", name: "אייל ברקוביץ׳" }, { id: "G08", file: "assets/guests/G08.webp", name: "מעיין אדם" }, { id: "G09", file: "assets/guests/G09.webp", name: "אביבית בר זוהר" }, { id: "G10", file: "assets/guests/G10.webp", name: "גיא פינס" }, { id: "G11", file: "assets/guests/G11.webp", name: "ישראל אהרוני" }, { id: "G12", file: "assets/guests/G12.webp", name: "חיים כהן" }, { id: "G13", file: "assets/guests/G13.webp", name: "מיכל אנסקי" }, { id: "G14", file: "assets/guests/G14.webp", name: "אייל שני" }, { id: "G15", file: "assets/guests/G15.webp", name: "קרין גורן" }, { id: "G16", file: "assets/guests/G16.webp", name: "מיקי בוגנים" }, { id: "G17", file: "assets/guests/G17.webp", name: "פנינה רוזנבלום" }, { id: "G18", file: "assets/guests/G18.webp", name: "ניקול ראידמן" }, { id: "G19", file: "assets/guests/G19.webp", name: "גל גדות" }, { id: "G20", file: "assets/guests/G20.webp", name: "יעל בר זוהר" }, { id: "G21", file: "assets/guests/G21.webp", name: "טלי גוטליב" }, { id: "G22", file: "assets/guests/G22.webp", name: "מירי רגב" }, { id: "G23", file: "assets/guests/G23.webp", name: "בנימין נתניהו" }, { id: "G24", file: "assets/guests/G24.webp", name: "שרה נתניהו" }, { id: "G25", file: "assets/guests/G25.webp", name: "אחמד טיבי" }, { id: "G26", file: "assets/guests/G26.webp", name: "עינב בובליל" }, { id: "G27", file: "assets/guests/G27.webp", name: "אילנית לוי" }, { id: "G28", file: "assets/guests/G28.webp", name: "נסרין קדרי" }, { id: "G29", file: "assets/guests/G29.webp", name: "בר רפאלי" }, { id: "G30", file: "assets/guests/G30.webp", name: "אילנה דיין" }, { id: "G31", file: "assets/guests/G31.webp", name: "חיים אתגר" }, { id: "G32", file: "assets/guests/G32.webp", name: "גיא לרר" }, { id: "G33", file: "assets/guests/G33.webp", name: "דני קושמרו" }, { id: "G34", file: "assets/guests/G34.webp", name: "יונית לוי" }, { id: "G35", file: "assets/guests/G35.webp", name: "מנחם הורוביץ" }, { id: "G36", file: "assets/guests/G36.webp", name: "עינת שרוף" }, { id: "G37", file: "assets/guests/G37.webp", name: "עדן בן זקן" }, { id: "G38", file: "assets/guests/G38.webp", name: "נועה קירל" }, { id: "G39", file: "assets/guests/G39.webp", name: "סטטיק" }, { id: "G40", file: "assets/guests/G40.webp", name: "דנה אינטרנשיונל" }, { id: "G41", file: "assets/guests/G41.webp", name: "אדיר מילר" }, { id: "G42", file: "assets/guests/G42.webp", name: "שלום אסייג" }, { id: "G43", file: "assets/guests/G43.webp", name: "שחר חסון" }, { id: "G44", file: "assets/guests/G44.webp", name: "שני כהן" }, { id: "G45", file: "assets/guests/R06.webp", name: "אנה זק" }, { id: "G46", file: "assets/guests/G46.webp", name: "מרגלית צנעני" }, { id: "G47", file: "assets/guests/G47.webp", name: "נינט טייב" }, { id: "G48", file: "assets/guests/G48.webp", name: "צביקה הדר" }, { id: "G49", file: "assets/guests/G49.webp", name: "מירי מסיקה" }, { id: "G50", file: "assets/guests/G50.webp", name: "יובל שם טוב" }, { id: "X01", file: "assets/guests/X01.webp", name: "טל מוסרי" }, { id: "X02", file: "assets/guests/X02.webp", name: "אודיה פינטו" }, { id: "X03", file: "assets/guests/X03.webp", name: "בריטני ספירס" }];
@@ -123,14 +123,24 @@
       text: "זיו בטוח שאלון מזייף. הוא צריך אתכם כדי להוכיח את זה."
     },
     {
-      start: 48.12,
-      end: 53.85,
-      text: "בכל פרק נגריל מישהו אחר. כל אחד משחק פעם אחת. תסתכלו על ההדגמה, ואז תורכם."
+      start: 48,
+      end: 49.72,
+      text: "עשרה פרקים. אחד על העכבר."
     },
     {
-      start: 54.12,
-      end: 61.54,
-      text: "מי שמוציא הכי הרבה נקודות מנצח. מתחילים בהלוויה!"
+      start: 49.86,
+      end: 52.11,
+      text: "כל השאר מומחים בדיעבד."
+    },
+    {
+      start: 52.38,
+      end: 56.49,
+      text: "קוראים את ההוראות, וכשמוכנים לוחצים על ״התחל משחק״."
+    },
+    {
+      start: 57,
+      end: 60.94,
+      text: "ועכשיו, שקט בבקשה. המנוח מקליט הודעה קולית."
     }
   ];
 
@@ -4797,8 +4807,8 @@
      * @param {number} start - Index of the first array element to update.
      * @param {number} count - The number of array elements to update.
      */
-    addUpdateRange(start, count2) {
-      this.updateRanges.push({ start, count: count2 });
+    addUpdateRange(start, count) {
+      this.updateRanges.push({ start, count });
     }
     /**
      * Clears the update ranges.
@@ -5824,8 +5834,8 @@
       this.scissorTest = false;
       this.viewport = new Vector4(0, 0, width, height);
       this.textures = [];
-      const count2 = options.count;
-      for (let i = 0; i < count2; i++) {
+      const count = options.count;
+      for (let i = 0; i < count; i++) {
         this.textures[i] = new Texture({ width, height, depth: options.depth });
         this.textures[i].isRenderTargetTexture = true;
         this.textures[i].renderTarget = this;
@@ -10689,8 +10699,8 @@
      * @param {number} start - The index into the array (in elements, not items) at which to start the update.
      * @param {number} count - The number of components to update.
      */
-    addUpdateRange(start, count2) {
-      this.updateRanges.push({ start, count: count2 });
+    addUpdateRange(start, count) {
+      this.updateRanges.push({ start, count });
     }
     /**
      * Clears the update ranges.
@@ -11497,10 +11507,10 @@
      * @param {number} count - Specifies how many vertices (or indices) are part of this group.
      * @param {number} [materialIndex=0] - The material array index to use.
      */
-    addGroup(start, count2, materialIndex = 0) {
+    addGroup(start, count, materialIndex = 0) {
       this.groups.push({
         start,
-        count: count2,
+        count,
         materialIndex
       });
     }
@@ -11517,9 +11527,9 @@
      * @param {number} count - For non-indexed BufferGeometry, `count` is the number of vertices to render.
      * For indexed BufferGeometry, `count` is the number of indices to render.
      */
-    setDrawRange(start, count2) {
+    setDrawRange(start, count) {
       this.drawRange.start = start;
-      this.drawRange.count = count2;
+      this.drawRange.count = count;
     }
     /**
      * Applies the given 4x4 transformation matrix to the geometry.
@@ -11856,8 +11866,8 @@
       for (let i = 0, il = groups.length; i < il; ++i) {
         const group2 = groups[i];
         const start = group2.start;
-        const count2 = group2.count;
-        for (let j = start, jl = Math.min(index.count, start + count2); j < jl; j += 3) {
+        const count = group2.count;
+        for (let j = start, jl = Math.min(index.count, start + count); j < jl; j += 3) {
           handleTriangle(
             index.getX(j + 0),
             index.getX(j + 1),
@@ -12206,8 +12216,8 @@
      * @param {number} start - The index into the array (in elements, not items) at which to start the update.
      * @param {number} count - The number of components to update.
      */
-    addUpdateRange(start, count2) {
-      this.updateRanges.push({ start, count: count2 });
+    addUpdateRange(start, count) {
+      this.updateRanges.push({ start, count });
     }
     /**
      * Clears the update ranges.
@@ -14574,17 +14584,17 @@
      * @param {Material|Array<Material>} [material] - The mesh material.
      * @param {number} count - The number of instances.
      */
-    constructor(geometry, material, count2) {
+    constructor(geometry, material, count) {
       super(geometry, material);
       this.isInstancedMesh = true;
-      this.instanceMatrix = new InstancedBufferAttribute(new Float32Array(count2 * 16), 16);
+      this.instanceMatrix = new InstancedBufferAttribute(new Float32Array(count * 16), 16);
       this.instanceColor = null;
       this.morphTexture = null;
       this.previousMorphTexture = null;
-      this.count = count2;
+      this.count = count;
       this.boundingBox = null;
       this.boundingSphere = null;
-      for (let i = 0; i < count2; i++) {
+      for (let i = 0; i < count; i++) {
         this.setMatrixAt(i, _identity);
       }
     }
@@ -14595,7 +14605,7 @@
      */
     computeBoundingBox() {
       const geometry = this.geometry;
-      const count2 = this.count;
+      const count = this.count;
       if (this.boundingBox === null) {
         this.boundingBox = new Box3();
       }
@@ -14603,7 +14613,7 @@
         geometry.computeBoundingBox();
       }
       this.boundingBox.makeEmpty();
-      for (let i = 0; i < count2; i++) {
+      for (let i = 0; i < count; i++) {
         this.getMatrixAt(i, _instanceLocalMatrix);
         _box3.copy(geometry.boundingBox).applyMatrix4(_instanceLocalMatrix);
         this.boundingBox.union(_box3);
@@ -14616,7 +14626,7 @@
      */
     computeBoundingSphere() {
       const geometry = this.geometry;
-      const count2 = this.count;
+      const count = this.count;
       if (this.boundingSphere === null) {
         this.boundingSphere = new Sphere();
       }
@@ -14624,7 +14634,7 @@
         geometry.computeBoundingSphere();
       }
       this.boundingSphere.makeEmpty();
-      for (let i = 0; i < count2; i++) {
+      for (let i = 0; i < count; i++) {
         this.getMatrixAt(i, _instanceLocalMatrix);
         _sphere$4.copy(geometry.boundingSphere).applyMatrix4(_instanceLocalMatrix);
         this.boundingSphere.union(_sphere$4);
@@ -23666,7 +23676,7 @@
     const defaultState = createBindingState(null);
     let currentState = defaultState;
     let forceUpdate = false;
-    function setup2(object, material, program, geometry, index) {
+    function setup(object, material, program, geometry, index) {
       let updateBuffers = false;
       const state2 = getBindingState(object, geometry, program, material);
       if (currentState !== state2) {
@@ -24012,7 +24022,7 @@
       defaultState.wireframe = false;
     }
     return {
-      setup: setup2,
+      setup,
       reset,
       resetDefaultState,
       dispose,
@@ -24029,14 +24039,14 @@
     function setMode(value) {
       mode = value;
     }
-    function render(start, count2) {
-      gl.drawArrays(mode, start, count2);
-      info.update(count2, mode, 1);
+    function render(start, count) {
+      gl.drawArrays(mode, start, count);
+      info.update(count, mode, 1);
     }
-    function renderInstances(start, count2, primcount) {
+    function renderInstances(start, count, primcount) {
       if (primcount === 0) return;
-      gl.drawArraysInstanced(mode, start, count2, primcount);
-      info.update(count2, mode, primcount);
+      gl.drawArraysInstanced(mode, start, count, primcount);
+      info.update(count, mode, primcount);
     }
     function renderMultiDraw(starts, counts, drawCount) {
       if (drawCount === 0) return;
@@ -24741,12 +24751,12 @@
       return texture2;
     }
     function isCubeTextureComplete(image) {
-      let count2 = 0;
+      let count = 0;
       const length2 = 6;
       for (let i = 0; i < length2; i++) {
-        if (image[i] !== void 0) count2++;
+        if (image[i] !== void 0) count++;
       }
-      return count2 === length2;
+      return count === length2;
     }
     function onCubemapDispose(event) {
       const texture2 = event.target;
@@ -24859,14 +24869,14 @@
       if (geometryPosition === void 0) {
         return;
       }
-      const count2 = geometryIndex !== null ? geometryIndex.count : geometryPosition.count - 1;
+      const count = geometryIndex !== null ? geometryIndex.count : geometryPosition.count - 1;
       const IndexBufferAttribute = geometryPosition.count >= 65535 ? Uint32BufferAttribute : Uint16BufferAttribute;
-      const attribute = new IndexBufferAttribute(Math.ceil(count2 / 3) * 6, 1);
+      const attribute = new IndexBufferAttribute(Math.ceil(count / 3) * 6, 1);
       const indices = attribute.array;
       if (geometryIndex !== null) {
         const array = geometryIndex.array;
         version = geometryIndex.version;
-        for (let i = 0, j = 0; i < count2; i += 3) {
+        for (let i = 0, j = 0; i < count; i += 3) {
           const a2 = array[i + 0];
           const b2 = array[i + 1];
           const c2 = array[i + 2];
@@ -24879,7 +24889,7 @@
         }
       } else {
         version = geometryPosition.version;
-        for (let i = 0, j = 0; i < count2; i += 3) {
+        for (let i = 0, j = 0; i < count; i += 3) {
           const a2 = i + 0;
           const b2 = i + 1;
           const c2 = i + 2;
@@ -24933,14 +24943,14 @@
       type = value.type;
       bytesPerElement = value.bytesPerElement;
     }
-    function render(start, count2) {
-      gl.drawElements(mode, count2, type, start * bytesPerElement);
-      info.update(count2, mode, 1);
+    function render(start, count) {
+      gl.drawElements(mode, count, type, start * bytesPerElement);
+      info.update(count, mode, 1);
     }
-    function renderInstances(start, count2, primcount) {
+    function renderInstances(start, count, primcount) {
       if (primcount === 0) return;
-      gl.drawElementsInstanced(mode, count2, type, start * bytesPerElement, primcount);
-      info.update(count2, mode, primcount);
+      gl.drawElementsInstanced(mode, count, type, start * bytesPerElement, primcount);
+      info.update(count, mode, primcount);
     }
     function renderMultiDraw(starts, counts, drawCount) {
       if (drawCount === 0) return;
@@ -24970,23 +24980,23 @@
       points: 0,
       lines: 0
     };
-    function update(count2, mode, instanceCount) {
+    function update(count, mode, instanceCount) {
       render.calls++;
       switch (mode) {
         case gl.TRIANGLES:
-          render.triangles += instanceCount * (count2 / 3);
+          render.triangles += instanceCount * (count / 3);
           break;
         case gl.LINES:
-          render.lines += instanceCount * (count2 / 2);
+          render.lines += instanceCount * (count / 2);
           break;
         case gl.LINE_STRIP:
-          render.lines += instanceCount * (count2 - 1);
+          render.lines += instanceCount * (count - 1);
           break;
         case gl.LINE_LOOP:
-          render.lines += instanceCount * count2;
+          render.lines += instanceCount * count;
           break;
         case gl.POINTS:
-          render.points += instanceCount * count2;
+          render.points += instanceCount * count;
           break;
         default:
           error("WebGLInfo: Unknown draw mode:", mode);
@@ -27509,7 +27519,7 @@
     const vector3 = new Vector3();
     const matrix4 = new Matrix4();
     const matrix42 = new Matrix4();
-    function setup2(lights2) {
+    function setup(lights2) {
       let r = 0, g = 0, b2 = 0;
       let sunLength = 0;
       let numSunShadows = 0;
@@ -27756,7 +27766,7 @@
       }
     }
     return {
-      setup: setup2,
+      setup,
       setupView,
       state: state2
     };
@@ -28408,13 +28418,13 @@
     const viewportParam = gl.getParameter(gl.VIEWPORT);
     const currentScissor = new Vector4().fromArray(scissorParam);
     const currentViewport = new Vector4().fromArray(viewportParam);
-    function createTexture(type, target, count2, dimensions) {
+    function createTexture(type, target, count, dimensions) {
       const data = new Uint8Array(4);
       const texture2 = gl.createTexture();
       gl.bindTexture(type, texture2);
       gl.texParameteri(type, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
       gl.texParameteri(type, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
-      for (let i = 0; i < count2; i++) {
+      for (let i = 0; i < count; i++) {
         if (type === gl.TEXTURE_3D || type === gl.TEXTURE_2D_ARRAY) {
           gl.texImage3D(target, 0, gl.RGBA, 1, 1, dimensions, 0, gl.RGBA, gl.UNSIGNED_BYTE, data);
         } else {
@@ -32994,9 +33004,9 @@ void main() {
         object.onAfterRender(_this, scene, camera2, geometry, material, group2);
       }
       function countLightProbeGrids(grids) {
-        let count2 = 0;
-        for (const grid of grids) if (grid.texture !== null) count2++;
-        return count2;
+        let count = 0;
+        for (const grid of grids) if (grid.texture !== null) count++;
+        return count;
       }
       function getProgram(material, scene, object) {
         if (scene.isScene !== true) scene = _emptyScene;
@@ -33299,17 +33309,17 @@ void main() {
           materials.refreshMaterialUniforms(m_uniforms, material, _pixelRatio, _height, currentRenderState.state.transmissionRenderTarget[camera2.id]);
           if (materialProperties.needsLights && materialProperties.numLightProbeGrids > 0) {
             const grids = lightProbeGridUniforms;
-            let count2 = 0;
+            let count = 0;
             for (const grid of currentRenderState.state.lightProbeGridArray) {
               if (grid.texture === null) continue;
-              grids.textures[count2] = grid.texture;
-              grids.min[count2] = grid.boundingBox.min;
-              grids.max[count2] = grid.boundingBox.max;
-              grids.resolution[count2] = grid.resolution;
-              grids.intensity[count2] = grid.intensity;
-              count2++;
+              grids.textures[count] = grid.texture;
+              grids.min[count] = grid.boundingBox.min;
+              grids.max[count] = grid.boundingBox.max;
+              grids.resolution[count] = grid.resolution;
+              grids.intensity[count] = grid.intensity;
+              count++;
             }
-            for (const key3 in grids) grids[key3].length = count2;
+            for (const key3 in grids) grids[key3].length = count;
             m_uniforms.probesSH.value = grids.textures;
             m_uniforms.probesMin.value = grids.min;
             m_uniforms.probesMax.value = grids.max;
@@ -35161,17 +35171,17 @@ void main() {
         return null;
       }
       if (useGroups) {
-        let count2;
+        let count;
         if (isIndexed) {
-          count2 = geometry.index.count;
+          count = geometry.index.count;
         } else if (geometry.attributes.position !== void 0) {
-          count2 = geometry.attributes.position.count;
+          count = geometry.attributes.position.count;
         } else {
           console.error("THREE.BufferGeometryUtils: .mergeGeometries() failed with geometry at index " + i + ". The geometry must have either an index or a position attribute");
           return null;
         }
-        mergedGeometry.addGroup(offset2, count2, i);
-        offset2 += count2;
+        mergedGeometry.addGroup(offset2, count, i);
+        offset2 += count;
       }
     }
     if (isIndexed) {
@@ -35294,8 +35304,8 @@ void main() {
         o.updateMatrix();
         const geo = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone();
         geo.applyMatrix4(o.matrix);
-        const count2 = geo.getAttribute("position").count, colors = new Float32Array(3 * count2);
-        for (let i = 0; i < count2; i++) o.material.color.toArray(colors, i * 3);
+        const count = geo.getAttribute("position").count, colors = new Float32Array(3 * count);
+        for (let i = 0; i < count; i++) o.material.color.toArray(colors, i * 3);
         geo.setAttribute("color", new BufferAttribute(colors, 3));
         return geo;
       });
@@ -35918,10 +35928,10 @@ void main() {
       if (!geometry.index)
         geometry.setIndex(Array.from({ length: geometry.attributes.position.count }, (_, i) => i));
       geometry.applyMatrix4(this.world);
-      const count2 = geometry.attributes.position.count;
-      const colors = new Float32Array(3 * count2);
+      const count = geometry.attributes.position.count;
+      const colors = new Float32Array(3 * count);
       const tint = new Color(color2);
-      for (let i = 0; i < count2; i++) tint.toArray(colors, 3 * i);
+      for (let i = 0; i < count; i++) tint.toArray(colors, 3 * i);
       geometry.setAttribute("color", new BufferAttribute(colors, 3));
       if (!this.batches.has(mat)) this.batches.set(mat, []);
       this.batches.get(mat).push(geometry);
@@ -36154,49 +36164,14 @@ void main() {
   var sum = (x) => x.reduce((a2, b2) => a2 + b2, 0);
   var actionsPerChapter = 3;
   var total = (x) => Math.round(sum(x.map(points)) * 10 / actionsPerChapter);
-  function rank(players2, history2, order) {
-    const sorted = players2.map((p, i) => {
-      const scores = history2.filter((a2, n) => order[n] === i && a2.length === actionsPerChapter).map(total);
-      return { ...p, sum: sum(scores), turns: scores.length, place: 0 };
-    });
-    const cmp = (a2, b2) => a2.turns && b2.turns ? b2.sum * a2.turns - a2.sum * b2.turns : b2.turns - a2.turns;
-    sorted.sort(cmp);
-    sorted.forEach(
-      (p, i) => p.place = !p.turns ? 0 : i && cmp(p, sorted[i - 1]) === 0 ? sorted[i - 1].place : i + 1
-    );
-    return sorted;
-  }
-  var names = (p) => p.map((x, i) => ({
-    ...x,
-    name: (x.name || "שחקן " + (i + 1)) + (x.name && p.filter((y) => y.name === x.name).length > 1 ? " · " + (i + 1) : "")
-  }));
-  function clean(s) {
-    return [...s.replace(/[\u0000-\u001f\u202a-\u202e\u2066-\u2069]/gu, "").trim()].slice(0, 17).join("");
-  }
-  function shuffled(values) {
-    const a2 = values.slice();
-    for (let i = a2.length - 1; i > 0; i--) {
-      const j = Math.floor(crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296 * (i + 1));
-      [a2[i], a2[j]] = [a2[j], a2[i]];
-    }
-    return a2;
-  }
-  function newGame(players2, single = 0) {
-    const slots = shuffled(players2.map((_, i) => i));
-    const stages = single ? [single] : players2.length === 1 ? [1] : [
-      1,
-      ...shuffled([2, 3, 4, 5, 6, 7, 8, 9]).slice(0, players2.length - 2).sort((a2, b2) => a2 - b2),
-      10
-    ];
+  var chapterCount = 10;
+  function newGame(practiceStage) {
     return {
-      version: 2,
-      seed: crypto.getRandomValues(new Uint32Array(1))[0],
-      players: players2,
-      order: Array.from({ length: 10 }, (_, i) => slots[stages.indexOf(i + 1)] ?? -1),
-      stage: stages[0],
-      history: Array.from({ length: 10 }, () => []),
+      version: 3,
+      stage: practiceStage ?? 1,
+      practice: practiceStage !== void 0,
+      history: Array.from({ length: chapterCount }, () => []),
       reveal: 0,
-      winners: [],
       finish: ""
     };
   }
@@ -36204,21 +36179,15 @@ void main() {
     try {
       if (!raw || raw.length > 9e4) return null;
       const x = JSON.parse(raw);
-      if (x.version !== 2 || !Number.isInteger(x.seed) || x.seed < 0 || x.seed > 4294967295 || !Array.isArray(x.players) || !x.players.length || x.players.length > 10 || new Set(x.players.map((p) => p.id)).size !== x.players.length || x.players.some(
-        (p) => typeof p.id !== "string" || !/^[\da-f-]{1,50}$/i.test(p.id) || clean(p.name) !== p.name
-      ))
-        return null;
-      if (!Array.isArray(x.order) || x.order.length !== 10 || x.order.some((i) => !Number.isInteger(i) || i < -1 || i >= x.players.length) || x.players.some((_, i) => x.order.filter((v) => v === i).length !== 1) || x.order[x.stage - 1] === -1 || !Number.isInteger(x.stage) || x.stage < 1 || x.stage > 10 || !Array.isArray(x.history) || x.history.length !== 10 || x.history.some(
-        (a2, i) => !Array.isArray(a2) || a2.length > actionsPerChapter || x.order[i] === -1 && a2.length !== 0 || i < x.stage - 1 && x.order[i] !== -1 && a2.length !== actionsPerChapter || i >= x.stage && a2.length !== 0 || a2.some(
+      if (x.version !== 3 || typeof x.practice !== "boolean" || !Number.isInteger(x.stage) || x.stage < 1 || x.stage > chapterCount || !Array.isArray(x.history) || x.history.length !== chapterCount || x.history.some(
+        (a2, i) => !Array.isArray(a2) || a2.length > actionsPerChapter || i < x.stage - 1 && a2.length !== (x.practice ? 0 : actionsPerChapter) || i >= x.stage && a2.length !== 0 || a2.some(
           (r) => typeof r.success !== "boolean" || typeof r.detail !== "string" || r.detail.length > 200 || !Number.isFinite(r.q) || r.q < 0 || r.q > 1 || r.extra && Object.values(r.extra).some((v) => !["number", "string", "boolean"].includes(typeof v))
         )
       ))
         return null;
-      if (![0, 1, 2, 3].includes(x.reveal) || (x.history[9].length < 2 ? x.reveal !== 0 : x.history[9].length > 2 ? x.reveal !== 3 : !x.reveal))
+      if (![0, 1, 2, 3].includes(x.reveal) || (x.history[chapterCount - 1].length < 2 ? x.reveal !== 0 : x.history[chapterCount - 1].length > 2 ? x.reveal !== 3 : !x.reveal))
         return null;
-      if (!["", "crown", "contract", "replace", "renew", "end"].includes(x.finish) || !Array.isArray(x.winners) || new Set(x.winners).size !== x.winners.length || !x.finish && x.winners.length > 0 || x.finish && x.winners.length !== rank(x.players, x.history, x.order).filter((y) => y.place === 1).length || x.winners.some(
-        (id) => !rank(x.players, x.history, x.order).some((y) => y.id === id && y.place === 1)
-      ) || x.finish && (x.history[x.stage - 1].length !== actionsPerChapter || x.order.slice(x.stage).some((i) => i >= 0) || !x.winners.length))
+      if (!["", "crown", "contract", "replace", "renew", "end"].includes(x.finish) || x.finish && (x.practice || x.stage !== chapterCount || x.history[chapterCount - 1].length !== actionsPerChapter))
         return null;
       return x;
     } catch {
@@ -43754,7 +43723,7 @@ void main() {
       return seed / 4294967296;
     };
     const choose = (values) => values[Math.floor(rand() * values.length)];
-    const masonry = new Batch(), names2 = new Batch(), ground = new Batch(), soil = new Batch(), shadows = new Batch();
+    const masonry = new Batch(), names = new Batch(), ground = new Batch(), soil = new Batch(), shadows = new Batch();
     const distant = new Batch(), woods = new Batch(), leaves = new Batch(), props = new Batch(), blooms = new Batch(), needles = new Batch();
     sky(scene);
     function shade(x, y, z, w, d) {
@@ -43841,7 +43810,7 @@ void main() {
       if (row <= 1) {
         const a2 = markerW / 2 - 0.022;
         const b2 = markerZ + 0.08, slot = polished ? 1 : choose([0, 2, 3]);
-        names2.quad(
+        names.quad(
           [x - a2, top + 0.045, b2],
           [x + a2, top + 0.045, b2],
           [x + a2, top + markerH - 0.022, b2],
@@ -43871,7 +43840,7 @@ void main() {
         if (rand() > 0.47) flowers(x - 0.19, top, z + 0.51, 0.18);
       } else {
         const a2 = markerW / 2 - 0.025, b2 = markerZ + 0.081, slot = polished ? 1 : 3;
-        names2.quad(
+        names.quad(
           [x - a2, top + 0.034, b2],
           [x + a2, top + 0.034, b2],
           [x + a2, top + markerH - 0.019, b2],
@@ -44021,7 +43990,7 @@ void main() {
     masonry.mesh(scene, matte(mineral("limestone", rand)), true, true);
     soil.mesh(scene, basic(mineral("earth", rand)));
     props.mesh(scene, matte());
-    names2.mesh(scene, matte(inscriptions()), false, true);
+    names.mesh(scene, matte(inscriptions()), false, true);
     woods.mesh(scene, matte(mineral("needles", rand)), true, true);
     const fronds = matte(spray(rand));
     fronds.alphaTest = 0.43;
@@ -47350,9 +47319,9 @@ void main() {
     if (reduced) return;
     const u = clamp4(t / 0.68);
     set(c2, 675, 340);
-    const count2 = low ? 28 : 69;
+    const count = low ? 28 : 69;
     const palette = win ? ["#FFDA53", "#FFA72D", "#53FFCB", "#FB83F1", paper2] : ["#F0608B", "#FFAAC8", paper2];
-    for (let i = 0; i < count2; i++) {
+    for (let i = 0; i < count; i++) {
       const a2 = i * 2.39996, d = (1 - (1 - u) ** 2) * (218 + i % 11 * 40);
       set(c2, Math.cos(a2) * d, Math.sin(a2) * d * 0.87 + 211 * u * u - 60 * u, a2 + u * (i % 13 + 3));
       const color2 = palette[i % palette.length];
@@ -47964,12 +47933,12 @@ void main() {
         else if (a2.type === "cancel" || a2.type === "key") this.aim = void 0;
       }
       if (this.result || t < revealAt) return;
-      const count2 = this.practice ? 2 : 4;
+      const count = this.practice ? 2 : 4;
       if (a2.type === "key") {
         const n = Number(/^(?:Digit|Numpad)([1-4])$/.exec(a2.code)?.[1]);
-        if (n <= count2) this.resolve(t, n);
+        if (n <= count) this.resolve(t, n);
       } else if (a2.type === "down") {
-        for (let i = 0; i < count2; i++) {
+        for (let i = 0; i < count; i++) {
           const [x, y] = feedOrigin(i, this.practice);
           if (a2.x >= x && a2.x < x + 642 && a2.y >= y && a2.y < y + (this.practice ? 516 : 272)) {
             this.resolve(t, i + 1);
@@ -47980,7 +47949,7 @@ void main() {
     }
     render(c2, t) {
       const d = this.cue, phase = this.result ? "after" : cameraPhase(t), h = this.practice ? 516 : 272;
-      const count2 = this.practice ? 2 : 4, changed = phase === "after";
+      const count = this.practice ? 2 : 4, changed = phase === "after";
       const bonus2 = changed && !this.result ? Math.round(20 * cameraBonus(t)) : 0;
       const cue = this.result ? "אלון במצלמה " + d.quadrant : {
         before: "חכו שאלון יופיע",
@@ -48009,7 +47978,7 @@ void main() {
         box3(c2, 465, 70, 420, 6, 3, "#495571");
         box3(c2, 465, 70, 420 * cameraBonus(t), 6, 3, lime2);
       }
-      for (let i = 0; i < count2; i++) {
+      for (let i = 0; i < count; i++) {
         const [x, y] = feedOrigin(i, this.practice), isAnswer = i + 1 === d.quadrant;
         const id = isAnswer && changed ? d.after : this.ids[i];
         c2.save();
@@ -48630,7 +48599,7 @@ void main() {
       a2.root.position.set((j - 2) * 1.02, 0, -1.23);
       return a2;
     });
-    const player2 = performer(scene, ["12", "65", "02", "02"][i], i ? 3490162 : 16774373, "suit");
+    const player = performer(scene, ["12", "65", "02", "02"][i], i ? 3490162 : 16774373, "suit");
     const bouquet = group(scene);
     for (let k = 0; k < 10; k++) {
       const x = sin7(k * 3.9) * 0.136, z = cos7(k * 3.9) * 0.12;
@@ -48654,8 +48623,8 @@ void main() {
           [0, 1.321, 0],
           39
         );
-      player2.root.position.x = (a2 - 0.5) * 2 * z * Math.tan(fov2 * pi / 360) * cam.aspect;
-      player2.act(t, ok === false ? "cry" : "dance", 2);
+      player.root.position.x = (a2 - 0.5) * 2 * z * Math.tan(fov2 * pi / 360) * cam.aspect;
+      player.act(t, ok === false ? "cry" : "dance", 2);
       dancers.forEach((d, j) => d.act(t, "dance", j * 3.67));
       const f = clamp3((t - 1.11) / 1.62);
       bouquet.visible = t > 1.11 && i !== 3;
@@ -50429,12 +50398,12 @@ void main() {
       if (!line3 || !this.ctx) return;
       const i = Math.floor((this.ctx.currentTime - line3.at) * line3.rate);
       if (i < 0 || i >= line3.samples.length) return;
-      let sum2 = 0, count2 = 0;
+      let sum2 = 0, count = 0;
       for (let j = i; j < Math.min(i + line3.rate * 0.035, line3.samples.length); j += 8) {
         sum2 += line3.samples[j] ** 2;
-        count2++;
+        count++;
       }
-      return { id: line3.id, level: Math.min(1, Math.sqrt(sum2 / count2) * 5.1) };
+      return { id: line3.id, level: Math.min(1, Math.sqrt(sum2 / count) * 5.1) };
     }
     prepareEffects(...ids) {
       this.preload(ids.map((id) => "fx/" + id));
@@ -51935,7 +51904,6 @@ void main() {
   connectMic(() => mixer.speaker);
   var pad = (n) => String(n).padStart(2, "0");
   var esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  var fmt = (v) => "<bdi>" + esc(v) + "</bdi>";
   var paths = {
     full: "M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5",
     mute: "M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6",
@@ -51967,10 +51935,9 @@ void main() {
   var pauseAt = 0;
   var unfreeze = 0;
   var hold = 0;
-  var rehearsal = false;
   var showRun = false;
   var active2 = 0;
-  var keyShow = "AB:turbo2";
+  var keyShow = "AB:solo1";
   var keyTech = "AB:solo2";
   var keyConfig = "AB:opts2";
   var opts = {
@@ -51997,16 +51964,14 @@ void main() {
     opts.mute = JSON.parse(storage(keyConfig) || "{}").mute === true;
   } catch {
   }
-  var makePlayers = (n) => Array.from({ length: n }, () => ({ id: crypto.randomUUID(), name: "" }));
-  var state = newGame(makePlayers(10));
+  var state = newGame();
   var savedRun = readSave(storage(keyShow));
+  if (savedRun?.practice) savedRun = null;
   var stage = () => show_default.stages[state.stage - 1];
   var history = () => state.history[state.stage - 1];
-  var player = () => names(state.players)[state.order[state.stage - 1]];
-  var ordered = () => rank(names(state.players), state.history, state.order);
   var save = () => {
-    if (!rehearsal) savedRun = structuredClone(state);
-    storage(rehearsal ? keyTech : keyShow, state);
+    if (!state.practice) savedRun = structuredClone(state);
+    storage(state.practice ? keyTech : keyShow, state);
   };
   function fit() {
     const s = Math.min(innerWidth / 1920, innerHeight / 1080);
@@ -52034,6 +51999,7 @@ void main() {
     });
     confetti_module_default.reset();
     if (stop) mixer.stop();
+    if (id !== "handoff") showInstructions = void 0;
     generation++;
     sceneName = id;
     document.body.dataset.screen = id;
@@ -52057,9 +52023,9 @@ void main() {
     if (box4) box4.textContent = opts.captions ? voiceText(id) : "";
     return mixer.voice(id) / 1e3;
   }
-  function sparkles(count2 = 56, fall = false) {
+  function sparkles(count = 56, fall = false) {
     if (opts.low) return "";
-    return Array.from({ length: count2 }, (_, i) => {
+    return Array.from({ length: count }, (_, i) => {
       const x = (i * 31.43 + 2) % 100, y = fall ? -6 : (i * 55.52 + 3) % 100;
       if (!fall && x > 5 && x < 48 && y > 12 && y < 93) return "";
       const star2 = i % 5 === 0;
@@ -52097,48 +52063,21 @@ void main() {
   function boot() {
     clearSet();
     showRun = false;
-    rehearsal = false;
     cache.clear();
     screen(
       "boot",
-      sparkles() + `<div class="opening"><div class="projector">${face2("02")}<canvas id="premiere" width="1350" height="680"></canvas></div><div class="sash">הערב • חוגגים לאלון</div></div><div class="marquee stack"><div class="logotype" lang="en" dir="ltr"><strong>ALON</strong>BIRTHDAY<em dir="rtl">מהדורת<br>הסרט</em></div><p>איך ארוחת יום הולדת נגמרה בהלוויה?</p><div class="menu">
- ${savedRun ? prime("resume", savedRun.finish === "end" ? "להקדשה ולתוצאות" : "להמשיך מהשמירה", "play") + btn("new", "טורניר חדש") : prime("new", "מתחילים טורניר", "play")}
- ${btn("rehearse", "בחירת משחק", "quick", "star")}</div></div>`,
+      sparkles() + `<div class="opening"><div class="projector">${face2("02")}<canvas id="premiere" width="1350" height="680"></canvas></div><div class="sash">הערב • חוגגים לאלון</div></div><div class="marquee stack"><div class="logotype" lang="en" dir="ltr"><strong>ALON</strong>BIRTHDAY<em dir="rtl">מהדורת<br>הסרט</em></div><p>איך ארוחת יום הולדת נגמרה בהלוויה?</p><div class="menu" dir="rtl">
+ ${savedRun ? prime("resume", savedRun.finish === "end" ? "להקדשה של אלון" : savedRun.finish ? "להמשיך לסיום" : "להמשיך לפרק " + savedRun.stage, "play") + btn("new", "משחק חדש") : prime("new", "התחל משחק", "play")}
+ ${btn("rehearse", "בחירת פרק", "quick", "star")}</div></div>`,
       savedRun ? "resume" : "new"
     );
     void lights(generation);
   }
-  var roster2 = makePlayers(10);
-  var count = 10;
-  function setup(fresh = false) {
-    if (fresh) {
-      mixer.warm("premiere");
-      mixer.prepareEffects("road", "ward", "funeral", "spring", "cash");
-      clearSet();
-      roster2 = makePlayers(10);
-      count = 10;
-    }
-    screen(
-      "setup",
-      mark + `<div class="center" id="setup"><div class="stack">
- <span class="tag">אליפות יום ההולדת</span><h1>מי בחדר?</h1>
- <div class="row">${btn("less", "−")}<h3>${count} ${count === 1 ? "שחקן" : "משתתפים"}</h3>${btn("more", "+")}</div>
- <p>פרק אחד לכל משתתף.<br>מי שכבר שיחק יוצא מההגרלה.</p>
- <small>${count === 10 ? "בכל פרק מחכים ללחיצה על ״התחל משחק״." : count === 1 ? "משחקים בפרק הראשון. לבחירת פרק אחר חזרו לתפריט." : "נשחק " + count + " פרקים, מהחידון עד הגמר."}</small>
- ${prime("confirm", "יאללה, מתחילים", "play")}${back}</div>
- <div class="paper stack"><h3>שמות השחקנים</h3><div class="slots">${roster2.slice(0, count).map(
-        (p, i) => `<label><b>${pad(i + 1)}</b><input dir="auto" autocomplete="off" maxlength="17" value="${esc(p.name)}" placeholder="שחקן ${i + 1}" aria-label="שחקן ${i + 1}"></label>`
-      ).join("")}</div></div></div>`,
-      "confirm",
-      false
-    );
-    for (const [id, off] of Object.entries({ less: count === 1, more: count === 10 }))
-      $(`[data-act="${id}"]`).toggleAttribute("disabled", off);
-    main2.querySelectorAll(".slots input").forEach((el, i) => el.oninput = () => roster2[i].name = el.value);
-  }
   async function begin() {
-    rehearsal = false;
-    state = newGame(roster2.slice(0, count).map((p) => ({ ...p, name: clean(p.name) })));
+    mixer.warm("premiere");
+    mixer.prepareEffects("road", "ward", "funeral", "spring", "cash");
+    clearSet();
+    state = newGame();
     save();
     blurWhileLoading = false;
     screen("load", mark + '<div class="center stack"><h2>זיו מזמין שולחן…</h2></div>');
@@ -52155,7 +52094,7 @@ void main() {
       `<div class="feature onFilm"><div class="lens">${reel(5)}<canvas id="movie" width="1350" height="680"></canvas></div>
     <div class="slate" id="location"></div>
     <div id="sub" class="subtitles" aria-live="polite"></div>
-    <div id="controls">${btn("skipIntro", "ישר להגרלה", "small", "play")}</div>
+    <div id="controls">${btn("skipIntro", "ישר לפרק הראשון", "small", "play")}</div>
     <div class="take"></div></div>`,
       "skipIntro"
     );
@@ -52168,7 +52107,7 @@ void main() {
       "המסעדה • רגע לפני האסון",
       "בדרך למיון • מחלף ההלכה",
       "חדר מיון • ללא טופס 17",
-      "תיק מספר 67 • דרושים עדים"
+      "תיק מספר 67 • דרוש אליבי"
     ];
     const fallback = [
       "שמח עד שהגיע החשבון",
@@ -52189,7 +52128,7 @@ void main() {
       [35.42, "spring"],
       [38.59, "t_goat"],
       [41, "ghost"],
-      [48.08, "t_lottery"],
+      [47.83, "stamp_ok"],
       [60, "funeral"]
     ];
     let index = -1, ready = false, fired = 0, last = -1;
@@ -52215,7 +52154,7 @@ void main() {
       $(".lens").append(video);
     }
     mixer.music("title");
-    mixer.warm(broadcast_default[0][8]);
+    mixer.warm(broadcast_default[0][8], "story1");
     const length2 = speak("premiere") + 0.25;
     goTime((t) => {
       if (t >= length2) {
@@ -52242,8 +52181,7 @@ void main() {
       }
       if (cut2 === 3 && t >= 47.9 && !location.dataset.how) {
         location.dataset.how = "1";
-        const count2 = state.players.length;
-        location.innerHTML = "<b>" + count2 + " " + (count2 > 1 ? "פרקים" : "פרק") + "</b>פרק אחד לכל משתתף";
+        location.innerHTML = "<b>חדר הבקרה</b>הוראות מהבמאי";
       }
       while (fired < events.length && events[fired][0] <= t) {
         const [at, id] = events[fired++];
@@ -52257,11 +52195,10 @@ void main() {
   }
   function rehearsalMenu() {
     clearSet();
-    rehearsal = true;
     showRun = false;
     screen(
       "rehearse",
-      mark + `<div class="center stack"><h2>מה בא לכם לשחק?</h2><div class="chooser">${show_default.stages.map((s, i) => `<button style="--c:${s.accent}" data-act="jump${i + 1}"><b>${pad(i + 1)}</b> ${s.title}</button>`).join("")}</div><div class="row"><small>משחק בודד • הטורניר השמור נשאר במקומו</small>${back}</div></div>`
+      mark + `<div class="center stack"><h2>איזה פרק מריצים?</h2><div class="chooser">${show_default.stages.map((s, i) => `<button style="--c:${s.accent}" data-act="jump${i + 1}"><b>${pad(i + 1)}</b> ${s.title}</button>`).join("")}</div><div class="row"><small>פרק בודד • ההתקדמות בסיפור המלא נשמרת בנפרד</small>${back}</div></div>`
     );
   }
   function salute(grand = false) {
@@ -52318,10 +52255,8 @@ void main() {
     low: opts.low,
     reduced: opts.reduced
   });
-  var currentName = player;
   var poster = (id, s, n = "") => `<div class="poster"><b>${n}</b>${face2(id)}<i>${s}</i></div>`;
-  var settleDraw = () => {
-  };
+  var showInstructions;
   var locations = [
     "חלקת גדולי החוב",
     "האייפד של אמא",
@@ -52349,29 +52284,24 @@ void main() {
   function handoff(resume = false) {
     showRun = true;
     const s = stage(), n = s.number;
-    const left = state.order.slice(state.stage - 1).filter((i) => i >= 0);
-    const pool = names(state.players).filter((_, i) => left.includes(i));
-    const pos = state.players.length - left.length + 1;
-    const roll = !rehearsal && !resume && !history().length;
-    const [drawLine, setupLine, punchLine] = broadcast_default[n - 1].slice(8, 11);
+    const [coldOpen, setupLine, punchLine] = broadcast_default[n - 1].slice(8, 11);
     const title = "story" + n, monologue = "zcut" + n, reply = broadcast_default[n - 1][0];
     screen(
       "handoff",
       `
-    <div class="feature rolling" id="feature">
+    <div class="feature chapterIntro" id="feature">
     <div class="lens">${reel(reels[n - 1])}<canvas width="1350" height="680" id="movie"></canvas></div>
-    <div class="slate"><b>${rehearsal ? "הקרנה פרטית" : "פרק " + pad(pos) + " / " + pad(state.players.length)}</b> ${locations[n - 1]}</div>
-    <div class="creditLine"><div id="drawTitle">מי נדפק הפעם?</div>
-    <div id="wheel" aria-live="polite"></div></div>
+    <div class="slate"><b>${state.practice ? "פרק בודד" : "פרק"} <bdi dir="ltr">${pad(n)} / ${chapterCount}</bdi></b> ${locations[n - 1]}</div>
+    <div class="chapterTitle">${s.title}</div>
     <div id="sub" class="subtitles" aria-live="polite"></div>
     <div class="briefing" hidden>
     <h1>${s.title}</h1><div class="mission">${missions[n - 1]}</div>
     <div class="directive">${s.rule}</div>
     <canvas dir="ltr" id="lesson" width="720" height="200"></canvas>
     <p>${bidi(s.control)}</p></div>
-    <div id="controls">${btn("settle", "עצירת ההגרלה", "small")}</div>
+    <div id="controls">${btn("brief", "להוראות", "small")}</div>
     </div>`,
-      "settle"
+      "brief"
     );
     mixer.releaseIntro();
     chapter = makeChapter(n);
@@ -52382,17 +52312,12 @@ void main() {
     const shot = $("#movie").getContext("2d", { alpha: false });
     const tutor = $("#lesson").getContext("2d");
     const titleCard = $("#feature");
-    const die = $("#wheel");
     const subtitle = $("#sub");
     const buttonBar = $("#controls");
     const zTime = cueDuration(title) + 0.24;
     const guestTime = zTime + cueDuration(monologue) + 0.16;
     const readTime = guestTime + Math.max(cueDuration(reply) + 0.28, 2.55);
-    const setName = (name) => {
-      die.innerHTML = fmt(name);
-      die.style.fontSize = Math.min(94, 891 / Math.max(name.length, 1)) + "px";
-    };
-    let ready = false, decided = false, lastPaint = -10;
+    let ready = false, lastPaint = -10;
     if (!opts.reduced)
       void stageSet(n, -1).then(() => {
         ready = true;
@@ -52411,120 +52336,83 @@ void main() {
         }
       }
     }
-    settleDraw = () => {
-      if (decided || sceneName !== "handoff") return;
-      decided = true;
-      setName(player().name);
-      die.className = "selected";
-      $("#drawTitle").textContent = rehearsal ? "משחק חופשי" : resume ? "חוזרים לאותו שחקן" : "עלה בגורל!";
-      buttonBar.innerHTML = btn("start", "התחל משחק", "small", "play");
-      accept = "";
-      if (roll) mixer.fx("t_win");
-      const start = clock() - since + 0.64;
-      let demoCue = 0;
-      let cue = -1, briefing = false, tookOff = 0;
-      function brief(t) {
-        briefing = true;
-        tookOff = t;
-        titleCard.className = "feature ready";
-        $(".briefing").hidden = false;
-        $("#drawTitle").textContent = "מחכים לך ליד המחשב";
-        accept = "start";
-        subtitle.textContent = "";
-        buttonBar.innerHTML = prime("start", "התחל משחק", "play") + (rehearsal ? btn("rehearse", "כל המשחקים", "small") : btn("rename", "שינוי שם", "small"));
-        mixer.fx("stamp_ok");
-      }
-      frame = (t) => {
-        if (paused || !overlay.hidden) return;
-        const sec = t - start;
-        paint(sec);
-        if (!briefing && (resume || sec >= readTime)) brief(t);
-        if (briefing) {
-          const ago = t - tookOff;
-          lesson(tutor, n, ago, opts.reduced);
-          if (!resume && demoCue === 0 && ago >= 1.05) {
-            demoCue = 1;
-            if (setupLine && ago < 1.7) mixer.voice(setupLine);
-          }
-          if (!resume && demoCue === 1 && ago >= 4.54) {
-            demoCue = 2;
-            if (punchLine && ago < 5.05) mixer.voice(punchLine);
-          }
-          return;
-        }
-        if (sec < 0) return;
-        const part = sec < zTime ? 0 : sec < guestTime ? 1 : 2;
-        if (part !== cue) {
-          cue = part;
-          titleCard.className = "feature onFilm";
-          subtitle.dataset.speaker = ["", "זיו", ""][part];
-          speak([title, monologue, reply][part]);
-          if (part === 0)
-            mixer.fx(
-              [
-                "funeral",
-                "lock",
-                "dish_1",
-                "clinic",
-                "t_parliament",
-                "leak",
-                "cash",
-                "wedding",
-                "ghost",
-                "tray_bell"
-              ][n - 1]
-            );
-        }
-        if (sec >= zTime + 3.8 && !titleCard.hasAttribute("data-spill")) {
-          titleCard.dataset.spill = "1";
-          mixer.fx(
-            [
-              "cash",
-              "alarm",
-              "dish_2",
-              "spring",
-              "stamp_miss",
-              "honk",
-              "cash",
-              "magnet_act",
-              "dish_3",
-              "spring"
-            ][n - 1]
-          );
-        }
-      };
-      frame(clock() - since);
-    };
     mixer.music(s.id + "_loop");
-    if (!roll) {
-      settleDraw();
-      return;
+    const onsets = [0, zTime, guestTime, readTime];
+    let start = resume ? 0 : coldOpen ? Math.max(2.25, cueDuration(coldOpen)) : 2.25;
+    if (!resume && coldOpen) mixer.voice(coldOpen);
+    let demoCue = 0;
+    let cue = -1, briefing = false, tookOff = 0;
+    function brief(t) {
+      briefing = true;
+      tookOff = t;
+      titleCard.className = "feature ready";
+      $(".briefing").hidden = false;
+      showInstructions = void 0;
+      accept = "start";
+      subtitle.textContent = "";
+      buttonBar.innerHTML = prime("start", "התחל משחק", "play") + (state.practice ? btn("rehearse", "כל הפרקים", "small") : '<small class="noTimer">הזמן מתחיל רק בלחיצה</small>');
+      mixer.fx("stamp_ok");
     }
-    mixer.fx("t_lottery");
-    if (drawLine && !opts.reduced) mixer.voice(drawLine);
-    let last = -1;
-    goTime((t) => {
-      paint(t - 2.6);
-      if (t >= 1.88 || opts.reduced && t > 0.65) {
-        settleDraw();
+    showInstructions = () => {
+      if (sceneName !== "handoff" || briefing) return;
+      mixer.stop();
+      mixer.music(s.id + "_loop");
+      brief(clock() - since);
+    };
+    frame = (t) => {
+      if (paused || !overlay.hidden) return;
+      const sec = briefing ? t - start : Math.min(t - start, onsets[cue + 1]);
+      paint(Math.max(0, sec));
+      if (!briefing && (resume || sec >= readTime)) brief(t);
+      if (briefing) {
+        const ago = t - tookOff;
+        lesson(tutor, n, ago, opts.reduced);
+        if (!resume && demoCue === 0 && ago >= 1.05) {
+          demoCue = 1;
+          if (setupLine && ago < 1.7) mixer.voice(setupLine);
+        }
+        if (!resume && demoCue === 1 && ago >= 4.54) {
+          demoCue = 2;
+          if (punchLine && ago < 5.05) mixer.voice(punchLine);
+        }
         return;
       }
-      const i = Math.floor(24 * (1 - (1 - t / 1.88) ** 1.6));
-      if (i !== last) {
-        last = i;
-        setName(opts.reduced ? "…" : pool[(i + state.seed) % pool.length].name);
+      if (sec < 0) return;
+      const part = sec < zTime ? 0 : sec < guestTime ? 1 : 2;
+      if (part !== cue) {
+        cue = part;
+        start = clock() - since - sec;
+        titleCard.className = "feature onFilm";
+        subtitle.dataset.speaker = ["", "זיו", ""][part];
+        speak([title, monologue, reply][part]);
+        if (part === 0)
+          mixer.fx(
+            [
+              "funeral",
+              "lock",
+              "dish_1",
+              "clinic",
+              "t_parliament",
+              "leak",
+              "cash",
+              "wedding",
+              "ghost",
+              "tray_bell"
+            ][n - 1]
+          );
       }
-    });
-  }
-  function ranks() {
-    return ordered().map(
-      (p) => `<div class="ranked ${p.id === currentName()?.id ? "playing" : ""}"><strong class="${p.place === 1 ? "first" : ""}">${p.place === 1 ? "★" : p.place || "·"}</strong><bdi style="font-size:${Math.max(21, Math.min(31, 244 / p.name.length))}px">${esc(p.name)}</bdi><strong>${p.turns ? Math.round(p.sum / p.turns) : "—"}</strong></div>`
-    ).join("");
+      if (sec >= zTime + 3.8 && !titleCard.hasAttribute("data-spill")) {
+        titleCard.dataset.spill = "1";
+        mixer.fx(
+          ["cash", "alarm", "dish_2", "spring", "stamp_miss", "honk", "cash", "magnet_act", "dish_3", "spring"][n - 1]
+        );
+      }
+    };
+    frame(clock() - since);
   }
   function rail() {
-    const p = player();
-    return `<div class="current"><bdi style="font-size:${Math.min(40, 360 / p.name.length)}px">${esc(p.name)}</bdi><strong dir="ltr">${total(history())}</strong><span>נק׳</span></div>
-    <div class="ticket"><bdi dir="ltr">${pad(state.order.slice(0, state.stage).filter((i) => i >= 0).length)} / ${pad(state.players.length)}</bdi></div>`;
+    return `<div class="current"><span>פעולה</span><strong dir="ltr">${active2 + 1} / ${actionsPerChapter}</strong></div>
+    <div class="ticket">פרק <bdi dir="ltr">${pad(state.stage)} / ${chapterCount}</bdi></div>`;
   }
   function layout() {
     main2.innerHTML = `<aside id="rail">${rail()}</aside><div class="hud"><span id="clock" dir="ltr"></span><div class="tag">${pad(stage().number)}</div><strong>${stage().title}</strong></div>
@@ -52592,7 +52480,7 @@ void main() {
       console.warn("Chapter preparation", n, err);
       screen(
         "error",
-        '<div class="center stack"><h2>הפרק עדיין לא נטען</h2><p>התור והניקוד נשמרו. אפשר לנסות שוב עם אותו שחקן.</p>' + btn("start", "ניסיון נוסף") + back + "</div>"
+        '<div class="center stack"><h2>הפרק עדיין לא נטען</h2><p>ההתקדמות נשמרה. אפשר לנסות שוב מאותה משימה.</p>' + btn("start", "ניסיון נוסף") + back + "</div>"
       );
       return;
     }
@@ -52609,7 +52497,7 @@ void main() {
     document.body.dataset.screen = "count";
     main2.insertAdjacentHTML(
       "beforeend",
-      '<div class="stack" id="film"><b>3</b><span>' + esc(currentName().name) + "</span></div>"
+      '<div class="stack" id="film"><b>3</b><span>' + esc(stage().title) + "</span></div>"
     );
     since = clock();
     let last = 0;
@@ -52688,10 +52576,11 @@ void main() {
     const track = broadcast_default[s.number - 1];
     if (!stinger) airQueue(now, track[1 + active2 * 2]);
     const last = history().length === actionsPerChapter;
-    const score = $("#rail .current strong");
-    score.textContent = String(total(history()));
+    const progress = $("#rail .current");
+    progress.classList.toggle("miss", !r.success);
+    progress.querySelector("span").textContent = r.success ? "בול!" : "פספוס";
     if (!opts.reduced)
-      score.animate([{ transform: "scale(1.32)" }, { transform: "scale(1)" }], { duration: 350 });
+      progress.animate([{ transform: "scale(1.12)" }, { transform: "scale(1)" }], { duration: 350 });
     if (!(s.number === 3 && active2 === 0) && !(s.number === 5 && active2 === 0 && secondShout))
       airQueue(now, track[2 + active2 * 2]);
     mixer.fx(
@@ -52753,6 +52642,7 @@ void main() {
     const enter = () => {
       if (paused) return;
       game = chapter[active2];
+      $("#rail").innerHTML = rail();
       cut = false;
       stinger = false;
       since = clock();
@@ -52842,38 +52732,38 @@ void main() {
     "רציתי לשמוע אותו פעם אחרונה. יצא לי ״תעביר לי בביט״.",
     "אהוב שלי, בפעם הבאה תגיד שאין לך. חסכנו בור."
   ];
-  var jumpLines = [
-    "המלצר חזר. גם הגופה.",
-    "זיו חיפש ראיות. אמא מצאה קודם את הטלפון של אלון.",
-    "זיו קיבל הודעה מהמנוח. ״שמור לי שני בורקסים בשבעה״.",
-    "במקום תעודת פטירה, הגיע כרטיס טיסה למרפאה בטורקיה.",
-    "זיו דרש ועדת חקירה. הכנסת אישרה רק את הצעקות.",
-    "זיו חיפש תשובות. אמא של אלון שלחה לו הודעה שדורשת מתורגמן.",
-    "זיו קיבל קבלה מהסופר. הרגע מישהו השתמש בכרטיס המועדון של אלון.",
-    "זיו קיבל מגנט בדואר. אלון הצטלם בחתונה, שעה אחרי ההלוויה שלו.",
-    "אלון לא עונה. זיו עובר לשיחה על כוס. עם העולם הבא.",
-    "זיו שמע דפיקות בדלת. כל 66 הגרסאות של אלון באו לקחת עוגה."
+  var headlines = [
+    ["יש דופק!", "נסגר מחוסר דופק"],
+    ["הראיות נמחקו", "אמא ראתה הכול"],
+    ["המנוח ביקש עוד", "נגמרה הגבינה"],
+    ["האף נחת בשלום", "האף נחת בנפרד"],
+    ["אושר פה אחד", "נפל על חוד הצעקה"],
+    ["ההודעה פוענחה", "אמא מקלידה…"],
+    ["נתפס על חם", "ברח בלי שקית"],
+    ["יש לנו מגנט", "יש לנו אליבי"],
+    ["על הקו, המנוח", "הרוח סיננה"],
+    ["חזר לחיים!", "חזר בשביל הקינוח"]
   ];
+  var outcome = (index) => total(state.history[index]) >= 500 ? 0 : 1;
   function report() {
     clearSet();
-    const n = state.stage, next = state.order.findIndex((i, j) => i >= 0 && j >= n);
+    const n = state.stage;
     const gift = n === 4 || n === 8;
     const score = total(history());
-    const twist = developments[n - 1][score >= 500 ? 0 : 1];
+    const twist = developments[n - 1][outcome(n - 1)];
+    const nextLabel = n === chapterCount ? "לחשבון הסופי" : "לפרק הבא";
     screen(
       "report",
-      sparkles(46, true) + mark + `<div class="center row spread"><div class="half stack"><div class="tag">${fmt(player().name)} • סוף הפרק</div>
- <h1 class="accent" dir="ltr">${score} / 1000</h1>
+      sparkles(46, true) + mark + `<div class="center row spread"><div class="half stack"><div class="tag">סוף פרק ${pad(n)} • ${locations[n - 1]}</div>
+ <h1 class="accent" dir="rtl">${headlines[n - 1][outcome(n - 1)]}</h1>
  <div class="zivQuote">${ziv([1, 2, 3, 2, 1, 2, 3, 1, 2, 3][n - 1])}<div><small>זיו • בעלו של ״המנוח״</small><p>״${reportLines[n - 1]}״</p></div></div>
- <div class="row">${rehearsal ? prime("rehearse", "בחירת משחק") + btn("jump" + n, "עוד פעם") : prime("next", next < 0 ? "לתוצאות" : "להגרלה הבאה", "play")}</div><small id="sub"></small></div>
+ <div class="row">${state.practice ? prime("rehearse", "בחירת פרק") + btn("jump" + n, "עוד פעם") : prime("next", nextLabel, "play")}</div><small id="sub"></small></div>
  <div class="afterShot"><div class="reportArt">${gift ? '<div class="souvenir"></div>' : reel(reels[n - 1])}</div><strong>${twist}</strong></div></div>`,
-      rehearsal ? "rehearse" : "next"
+      state.practice ? "rehearse" : "next"
     );
     if (score >= 800) salute();
     if (gift) souvenir(n);
-    const follows = next < 0 ? n === 10 ? 1 : 0 : next + 1;
-    const destination = rehearsal ? n % 10 + 1 : follows;
-    const full = destination === n % 10 + 1;
+    const destination = n % chapterCount + 1;
     const line3 = "cutaway" + n;
     const art = $(".reportArt");
     const cv = document.createElement("canvas");
@@ -52888,8 +52778,9 @@ void main() {
         ready = !!shoot(c2, 8, void 0, 3, 8);
       });
     }
-    if (full) mixer.warm(line3);
-    if (next >= 0 && !rehearsal) mixer.warm(broadcast_default[next][8]);
+    mixer.warm(line3);
+    if (!state.practice && n < chapterCount)
+      mixer.warm(...broadcast_default[n].slice(8, 9).filter(Boolean), "story" + (n + 1));
     const vo = n === 1 ? "zfirst" : n === 6 ? "zmid" : "";
     if (vo) speak(vo);
     else if (broadcast_default[n - 1][7]) speak(broadcast_default[n - 1][7]);
@@ -52909,15 +52800,14 @@ void main() {
       }
       if (!screening) {
         screening = true;
-        const alt = destination ? jumpLines[destination - 1] : "זיו דרש ספירה חוזרת. סופרים את הנקודות לפני שאלון שוב נופל.";
-        const text3 = full ? voiceText(line3) : alt;
+        const text3 = voiceText(line3);
         main2.innerHTML = `<div class="feature onFilm"><div class="lens">${reel(reels[n - 1])}</div>
       <div class="slate"><b>בינתיים</b>${locations[n - 1]}</div>
       <div class="subtitles" id="sub">${esc(text3)}</div>
-      <div id="controls">${rehearsal ? btn("rehearse", "בחירת משחק", "small") + btn("jump" + n, "עוד פעם", "small") : btn("next", next < 0 ? "לתוצאות" : "להגרלה הבאה", "small", "play")}</div>
+      <div id="controls">${state.practice ? btn("rehearse", "בחירת פרק", "small") + btn("jump" + n, "עוד פעם", "small") : btn("next", nextLabel, "small", "play")}</div>
       <div class="take"></div></div>`;
         mixer.music(stage().id + "_loop");
-        length2 = full ? Math.max(7.5, speak(line3) + 0.33) : 6.6;
+        length2 = Math.max(7.5, speak(line3) + 0.33);
       }
       const u = t - hold2;
       if (ready && shoot(c2, u, void 0, -100, score) && !cv.isConnected) {
@@ -52944,7 +52834,7 @@ void main() {
       }
       $(".take").style.transform = "scaleX(" + clamp3(u / length2) + ")";
       if (u >= length2) {
-        if (rehearsal) {
+        if (state.practice) {
           frame = () => {
           };
           mixer.music("");
@@ -52954,12 +52844,12 @@ void main() {
   }
   function nextStage() {
     if (sceneName !== "report") return;
-    const next = state.order.findIndex((i, j) => i >= 0 && j >= state.stage);
-    if (next < 0) {
+    if (state.practice) return;
+    if (state.stage === chapterCount) {
       awardStart();
       return;
     }
-    state.stage = next + 1;
+    state.stage++;
     save();
     handoff();
   }
@@ -52984,47 +52874,47 @@ void main() {
       if (t > 5.2) act("continue");
     };
   }
-  var listNames = (ids) => names(state.players).filter((x) => ids.includes(x.id)).map((p) => fmt(p.name)).join(" · ");
   function awardStart() {
     clearSet();
-    state.winners = ordered().filter((p) => p.place === 1).map((p) => p.id);
     state.finish = "crown";
     save();
     awards();
   }
-  var champ = () => state.winners.length > 3 ? "כתר משותף ל־" + state.winners.length + " מנצחים" : listNames(state.winners);
   function awards() {
-    let best = 0, bestStage = 0;
-    state.history.forEach((arr, i) => {
-      let run = 0;
-      for (const r of arr) {
-        run = r.success ? run + 1 : 0;
-        if (run > best) {
-          best = run;
-          bestStage = i;
-        }
-      }
-    });
-    const who = (n) => fmt(names(state.players)[state.order[n]].name);
-    const score = ordered()[0], stuck = state.history[7].filter((r) => r.extra?.inside).length;
+    const stuck = state.history[7].filter((r) => r.extra?.inside).length;
+    const expenses = [
+      [outcome(0) ? "פתיחת קבר בשעות הלילה" : "ביטול קבר אחרי צ׳ק־אין", 4200],
+      [outcome(2) ? "פינוי בורקס באמבולנס" : "בורקסים לדרך חזרה", 680],
+      [outcome(3) ? "איתור אף במחלקת אבדות" : "מושב נוסף לאף בטיסה", 1200],
+      [stuck ? "מגנטים מפלילים (" + stuck + ")" : "דמי שתיקה לצלם", 580],
+      ["מים מהברז", 6]
+    ];
+    const price = (v) => `<bdi dir="ltr">${v.toLocaleString("en-US")} ₪</bdi>`;
     screen(
       "awards",
       sparkles(90, true) + mark + `<div class="center row spread">
- <div class="half stack"><span class="tag">אליפות הקומבינה</span><h2 class="accent">${champ()}</h2><h3>${Math.round(score.sum / score.turns)} נקודות</h3>
- <p id="sub" class="speech"></p><div class="honors">
- ${state.order[3] >= 0 ? `<div>האף בטיסת המשך • ${who(3)} • ${(Math.abs(Number(worst()?.extra?.dx || 0)) * 100).toFixed(1)}%</div>` : ""}
- ${state.order[7] >= 0 ? `<div>כוכב המקרר • ${who(7)} • ${stuck} תמונות בפנים</div>` : ""}
- <div>שיא הרצף • ${best ? who(bestStage) + " • " + best : "הבית ניצח"}</div></div>
- ${prime("contract", "אלון, זיו מחכה לך", "back")}</div>
- <div class="paper podium"><h3>לוח התוצאות</h3>${ranks()}</div></div>`,
+    <div class="half stack"><span class="tag">תיק 67 • נסגר</span>
+    <h2 class="accent">אלון חי.<br>האשראי של זיו פחות.</h2>
+    <div class="zivQuote">${ziv(1)}<div><small>זיו • מבקש לדבר עם אחראי</small>
+    <p id="sub">${outcome(4) ? "״רגע, העברנו חוק שהוא משלם. מה זאת אומרת רק מההלוויה הבאה?״" : "״על הקבר אני עוד מבין. אבל שישה שקלים על מים מהברז?!״"}</p></div></div>
+    ${prime("contract", "אלון, זיו מחכה לך", "back")}</div>
+    <div class="paper lastBill">
+    <small>אולמי עולם הבא • שולחן 67</small><h3>חשבון סופי בהחלט</h3>
+    ${expenses.map(([item, amount]) => `<div><span>${item}</span>${price(amount)}</div>`).join("")}
+    <div class="billTotal"><b>לתשלום</b>${price(expenses.reduce((sum2, [, amount]) => sum2 + amount, 0))}</div>
+    <strong>הטיפ לא כלול. המנוח כן.</strong></div></div>`,
       "contract"
     );
     mixer.music("crown");
+    mixer.fx("printer_feed");
     salute(true);
-    mixer.fx("win");
-    $("#sub").textContent = "מי שניצח מקבל כבוד. החשבון כבר שולם.";
     since = clock();
+    let stamped = false;
     frame = (t) => {
+      if (!stamped && t >= 1.5) {
+        stamped = true;
+        mixer.fx("cash");
+      }
       if (t >= 10) contract();
     };
   }
@@ -53064,7 +52954,7 @@ void main() {
     screen(
       "end",
       mark + `<div class="center row spread" id="final"><div class="postcard"><img src="assets/ziv/Z01.jpg" alt="אלון וזיו ליד המזרקה"><b>לנצח, עם קבלה או בלי ♥</b></div><div class="half stack">
- <div class="tag">מקום ראשון • ${champ()}</div><p>66 גרסאות של אלון.<br>זיו היה בוחר בך בכל אחת מהן.</p><h1 class="accent">מזל טוב,<br>אלון שלנו ♥</h1>
+ <div class="tag">תיק 67 • סוף טוב</div><p>66 גרסאות של אלון.<br>זיו היה בוחר בך בכל אחת מהן.</p><h1 class="accent">מזל טוב,<br>אלון שלנו ♥</h1>
  <small id="sub"></small><div class="row">${btn("recap", "מזכרות") + btn("credits", "קרדיטים") + back}</div></div></div>`,
       "recap"
     );
@@ -53082,8 +52972,8 @@ void main() {
   function recap() {
     screen(
       "recap",
-      mark + `<div class="center stack"><h2>מה קרה פה הערב?</h2><div class="archive">${show_default.stages.map((s, i) => state.order[i] < 0 ? "" : `<div class="paper ranked">${s.title}<b>${total(state.history[i])}</b>${fmt(names(state.players)[state.order[i]].name)}</div>`).join("")}</div>
- <div class="row">${btn("awards", "לוח התוצאות") + btn("backup", "ייצוא התוצאות") + btn("credits", "קרדיטים") + btn("end", "להקדשה")}</div></div>`,
+      mark + `<div class="center stack"><h2>מה קרה פה הערב?</h2><div class="archive">${show_default.stages.map((s, i) => `<div class="paper memory"><small>פרק ${pad(i + 1)}</small>${s.title}<b>${headlines[i][outcome(i)]}</b></div>`).join("")}</div>
+ <div class="row">${btn("credits", "קרדיטים") + btn("end", "להקדשה")}</div></div>`,
       "credits"
     );
   }
@@ -53100,7 +52990,6 @@ void main() {
   }
   function resumeShow() {
     if (!savedRun) return;
-    rehearsal = false;
     showRun = true;
     state = structuredClone(savedRun);
     if (state.finish === "end") end();
@@ -53112,7 +53001,7 @@ void main() {
     else handoff(true);
   }
   function backup() {
-    const data = rehearsal ? state : savedRun;
+    const data = state.practice ? state : savedRun;
     if (!data) return;
     const url = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: "application/json" }));
     const link = document.createElement("a");
@@ -53156,8 +53045,8 @@ void main() {
     pausePanel(host);
   }
   function pausePanel(host = false) {
-    overlay.innerHTML = `<div class="stack"><span class="tag">${host ? "שליטת מנחה" : "השעון עצור"}</span><h1>${stage().title}</h1><p>${fmt(player().name)} • ${total(history())} נקודות</p>
- <div class="row">${prime("unpause", "להמשיך", "play") + (!host ? btn("host", "מנחה", "", "host") : btn("backup", "ייצוא שמירה")) + btn("home", rehearsal ? "יציאה" : "שמירה ותפריט")}</div>
+    overlay.innerHTML = `<div class="stack"><span class="tag">${host ? "שליטת מנחה" : "השעון עצור"}</span><h1>${stage().title}</h1><p>פרק <bdi dir="ltr">${pad(state.stage)} / ${chapterCount}</bdi> • ${locations[state.stage - 1]}</p>
+ <div class="row">${prime("unpause", "להמשיך", "play") + (!host ? btn("host", "מנחה", "", "host") : btn("backup", "ייצוא שמירה")) + btn("home", state.practice ? "יציאה" : "שמירה ותפריט")}</div>
  ${host ? `<div class="row">${btn("restart", "התחלת הפרק מחדש", "warn") + btn("mute", opts.mute ? "הפעלת שמע" : "השתקה") + btn("full", "מסך מלא")}</div>` : ""}</div>`;
   }
   function unpause() {
@@ -53170,14 +53059,9 @@ void main() {
       releaseOverlay();
     }
   }
-  function rename() {
-    overlay.hidden = false;
-    overlay.innerHTML = `<div class="paper stack settings"><h2>שם לתור הזה</h2><input class="rename" dir="auto" maxlength="17" value="${esc(state.players[state.order[state.stage - 1]].name)}"><div class="row">${prime("setname", "שמירה") + btn("cancelName", "ביטול")}</div></div>`;
-    $(".rename").focus();
-  }
   function startup() {
-    if (savedRun) ask("להתחיל ערב חדש במקום התחרות השמורה?", begin);
-    else begin();
+    if (savedRun && savedRun.finish !== "end") ask("להתחיל מהפתיחה במקום להמשיך את הסיפור השמור?", begin);
+    else void begin();
   }
   function act(id) {
     if (!id) return;
@@ -53228,10 +53112,9 @@ void main() {
       return;
     }
     if (id === "restart") {
-      ask("להתחיל את הפרק הזה מחדש עם אותו שחקן?", () => {
+      ask("להתחיל את הפרק הזה מחדש?", () => {
         state.history[state.stage - 1] = [];
         state.finish = "";
-        state.winners = [];
         state.reveal = 0;
         save();
         handoff(true);
@@ -53240,15 +53123,13 @@ void main() {
     }
     if (paused) return;
     if (id.startsWith("jump")) {
-      rehearsal = true;
-      state = newGame(makePlayers(1), Number(id.slice(4)));
+      state = newGame(Number(id.slice(4)));
       handoff();
       return;
     }
     switch (id) {
       case "new":
-        mixer.music("title");
-        setup(true);
+        startup();
         break;
       case "resume":
         resumeShow();
@@ -53256,38 +53137,14 @@ void main() {
       case "rehearse":
         rehearsalMenu();
         break;
-      case "less":
-        count = Math.max(1, count - 1);
-        setup();
-        break;
-      case "more":
-        count = Math.min(10, count + 1);
-        setup();
-        break;
-      case "confirm":
-        startup();
-        break;
       case "skipIntro":
         if (sceneName === "premiere") handoff();
         break;
-      case "settle":
-        settleDraw();
-        break;
-      case "rename":
-        rename();
-        break;
-      case "cancelName":
-        releaseOverlay();
-        handoff(true);
-        break;
-      case "setname":
-        state.players[state.order[state.stage - 1]].name = clean($(".rename").value);
-        save();
-        releaseOverlay();
-        handoff(true);
+      case "brief":
+        showInstructions?.();
         break;
       case "start":
-        if (sceneName === "error" || sceneName === "handoff" && $("#wheel.selected")) {
+        if (sceneName === "error" || sceneName === "handoff" && $(".feature.ready")) {
           void prepare();
         }
         break;
@@ -53300,9 +53157,6 @@ void main() {
         break;
       case "next":
         nextStage();
-        break;
-      case "awards":
-        awards();
         break;
       case "contract":
         contract();
@@ -53332,19 +53186,6 @@ void main() {
   var pressed = /* @__PURE__ */ new Set();
   document.addEventListener("keydown", (ev) => {
     const k = ev.code;
-    if (ev.target instanceof HTMLInputElement) {
-      if (k === "Enter" || k === "NumpadEnter") {
-        ev.preventDefault();
-        if ($(".rename")) act("setname");
-        else {
-          const fields = [...main2.querySelectorAll(".slots input")];
-          const next = fields[fields.indexOf(ev.target) + 1];
-          if (next) next.focus();
-          else ev.target.blur();
-        }
-      }
-      return;
-    }
     if (ev.altKey || ev.ctrlKey || ev.metaKey || k === "Tab") return;
     if (ev.repeat || pressed.has(k)) {
       ev.preventDefault();
@@ -53375,7 +53216,7 @@ void main() {
       act("full");
       return;
     }
-    if (confirmAction || $(".rename")) return;
+    if (confirmAction) return;
     if (k === "KeyP") {
       act("pause");
       return;
